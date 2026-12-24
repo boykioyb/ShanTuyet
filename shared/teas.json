@@ -1,0 +1,69 @@
+{
+  "types": [
+    {
+      "id": "bach", "slug": "bach-tra", "name": "Bạch trà",
+      "tagline": "Tối giản để giữ nguyên.",
+      "description": "Búp non đầu xuân được hong khô và sấy nhẹ theo cách truyền thống. Không sao, không vò, để giữ nguyên dáng búp và lớp lông tuyết trắng bạc.",
+      "craft": "Ít công đoạn nhất: hái, hong khô, sấy nhẹ.",
+      "path": [
+        { "step": "hai", "note": "Chỉ hái búp non đầu xuân, khi còn phủ lớp lông tơ trắng bạc. Người hái lên núi từ tinh mơ." },
+        { "step": "phoi", "note": "Búp trà được hong khô theo cách truyền thống. Không sao, không vò." },
+        { "step": "say", "name": "Sấy nhẹ", "note": "Sấy nhẹ để giữ búp nguyên vẹn cùng màu trắng bạc của lớp lông tuyết." }
+      ]
+    },
+    {
+      "id": "luc", "slug": "luc-tra", "name": "Lục trà",
+      "tagline": "Sao sớm để giữ màu xanh của lá.",
+      "description": "Lá héo nhẹ được sao diệt men để ngăn oxy hoá, rồi vò thủ công và sấy hoàn thiện. Trà được sao sấy trong vòng hai tiếng kể từ khi hái.",
+      "craft": "Sao diệt men ngay sau khi hái để lá ở lại với màu xanh.",
+      "path": [
+        { "step": "hai" },
+        { "step": "heo", "name": "Héo nhẹ", "note": "Héo nhẹ để búp và lá mềm, dậy hương." },
+        { "step": "sao" },
+        { "step": "vo" },
+        { "step": "say" }
+      ]
+    },
+    {
+      "id": "hong", "slug": "hong-tra", "name": "Hồng trà",
+      "tagline": "Lá chuyển màu trọn vẹn, rồi ủ trong chum sành.",
+      "description": "Lá héo trong bóng râm được vò rồi lên men cho tới khi chuyển màu đỏ nâu, sau đó sao sấy nhiều lần. Hồng trà của Shanvi còn được ủ trong chum gốm, chum sành từ vài tháng đến một năm.",
+      "craft": "Không diệt men sớm: để lá tự chuyển màu, rồi giao cho chum sành và thời gian.",
+      "path": [
+        { "step": "hai", "note": "Hái vào sáng sớm, khi búp trà căng đầy nhựa sống." },
+        { "step": "heo", "note": "Lá trải đều trên nong tre, hong gió nhẹ trong bóng râm nhiều giờ cho mềm dẻo." },
+        { "step": "vo", "note": "Vò bằng tay hoặc máy cho lá cuộn xoắn, lực vừa đủ để lá không nát vụn." },
+        { "step": "len-men" },
+        { "step": "say", "name": "Sao sấy", "note": "Sao sấy nhiều lần: ban đầu nhiệt cao để dừng men, sau đó giảm dần cho trà khô từ từ." },
+        { "step": "u-chum" }
+      ]
+    },
+    {
+      "id": "quyt", "slug": "hong-tra-quyt", "name": "Hồng trà quýt",
+      "tagline": "Hồng trà gặp quýt rừng Hoàng Liên Sơn.",
+      "description": "Quýt hái từ những cây quýt rừng mọc dại trên dãy Hoàng Liên Sơn, được bỏ ruột rồi phơi nắng, phơi sương suốt bảy ngày. Hồng trà nằm trong lòng vỏ quýt, để hương quýt thấm dần vào trà.",
+      "craft": "Bắt đầu từ hồng trà đã làm xong, rồi nhờ quýt rừng và bảy ngày nắng sương.",
+      "path": [ { "step": "quyt" }, { "step": "vao-tra" }, { "step": "phoi-suong" } ]
+    }
+  ],
+  "steps": {
+    "hai":        { "name": "Hái",                   "caption": "Hái thủ công từ những cây trà cổ thụ, vào sáng sớm khi sương còn đọng trên tán." },
+    "heo":        { "name": "Làm héo",               "caption": "Lá trải mỏng trên nong tre, hong gió nhẹ cho bớt nước và mềm lại." },
+    "phoi":       { "name": "Hong khô",              "caption": "Búp trà được hong khô theo phương pháp truyền thống." },
+    "sao":        { "name": "Sao diệt men",          "caption": "Sao trên bếp củi để ngăn oxy hoá, giữ màu xanh tươi của lá." },
+    "vo":         { "name": "Vò",                    "caption": "Vò thủ công cho lá cuộn xoắn, giải phóng hương vị." },
+    "len-men":    { "name": "Lên men",               "caption": "Trà sau khi vò được ủ trong không gian kín, kiểm soát nhiệt độ và độ ẩm. Trong vài giờ, lá chuyển dần sang màu đỏ nâu." },
+    "say":        { "name": "Sấy",                   "caption": "Sấy hoàn thiện bằng nhiệt vừa đủ, lưu giữ hương trà lâu dài." },
+    "u-chum":     { "name": "Ủ chum",                "caption": "Trà được ủ trong chum gốm, chum sành từ vài tháng đến một năm, cho vị dịu và sâu hơn." },
+    "quyt":       { "name": "Quýt rừng",             "caption": "Quýt hái từ những cây mọc dại trên dãy Hoàng Liên Sơn, được bỏ ruột, giữ lại lớp vỏ." },
+    "vao-tra":    { "name": "Vào trà",               "caption": "Hồng trà đã sấy khô được cho vào lòng vỏ quýt." },
+    "phoi-suong": { "name": "Phơi nắng, phơi sương", "caption": "Ngày phơi nắng, đêm phơi sương, suốt bảy ngày, cho hương quýt thấm vào trà." }
+  },
+  "localProducts": [
+    {
+      "id": "hong-tra-quyt", "type": "quyt", "name": "Hồng trà quýt", "kind": "Hồng trà", "pluck": null,
+      "summary": "Hồng trà Shan Tuyết trong vỏ quýt rừng mọc dại trên dãy Hoàng Liên Sơn. Quýt được bỏ ruột, phơi nắng, phơi sương suốt bảy ngày.",
+      "taste": null, "url": null, "photos": [], "packs": [], "priceFrom": null, "onSale": false
+    }
+  ]
+}

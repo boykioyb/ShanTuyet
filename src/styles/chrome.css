@@ -1,0 +1,75 @@
+/* the masthead (logo and page links) and the colophon, identical on all three pages */
+.masthead {
+  position: absolute; z-index: 3; left: var(--edge-x); right: var(--edge-x); top: var(--edge-y);
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; row-gap: .9rem;
+}
+.brand, .nav a { position: relative; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.brand { display: block; }
+.brand-logo { display: block; height: var(--logo-h); width: auto; aspect-ratio: 886 / 424; object-fit: contain; }
+.nav {
+  --gap: 2rem;
+  position: relative; display: flex; align-items: baseline; gap: var(--gap); font: 500 .82rem/1 var(--font-title); text-transform: uppercase;
+}
+/* The middle of the capitals sits on the middle of the lettering, which runs from 38% to 100% of the logo's
+   height (the leaf rises above it). An empty strut sets the baseline half a capital (.63em) below that middle:
+   an empty box's baseline is its bottom edge, so no engine's line metrics come into it */
+.nav::before { content: ''; height: calc(var(--logo-h) * .69 + .315em); margin-right: calc(-1 * var(--gap)); }
+.nav a { letter-spacing: .2em; }
+/* the trailing tracking would pull the last word off the right margin */
+.nav a:last-child { margin-right: -.2em; }
+/* a finger-sized target that leaves the baseline alone */
+.brand::after { content: ''; position: absolute; inset: -.3rem -.45rem; }
+.nav a::before { content: ''; position: absolute; inset: -.9rem -.45rem; }
+.nav a[aria-current]::after { content: ''; position: absolute; left: 0; right: .2em; bottom: -.45rem; height: 1px; background: var(--bronze); }
+.brand:focus-visible, .nav a:focus-visible { outline: 1px solid var(--bronze); outline-offset: .3em; }
+
+/* the two calls to action, painted (art/ui): a loaded stroke that carries its word, and a word left on the paper
+   with a quick stroke under it. One box for both, so their lettering shares a baseline */
+.btn {
+  --btn-h: 66px;
+  --stroke: image-set(url(/ui/ink-wide.webp) 1x, url(/ui/ink-wide@2x.webp) 2x);
+  --pass: image-set(url(/ui/ink-pass-wide.webp) 1x, url(/ui/ink-pass-wide@2x.webp) 2x);
+  position: relative; isolation: isolate; display: flex; justify-content: center; align-items: baseline; flex: none;
+  width: 264px; height: var(--btn-h); color: var(--paper);
+  font: 500 1.375rem/1 var(--font-title); letter-spacing: .02em; text-decoration: none; white-space: nowrap;
+}
+.btn--line {
+  --stroke: image-set(url(/ui/line-wide.webp) 1x, url(/ui/line-wide@2x.webp) 2x);
+  --pass: image-set(url(/ui/line-pass-wide.webp) 1x, url(/ui/line-pass-wide@2x.webp) 2x);
+  color: var(--ink);
+}
+/* as in the nav, an empty strut sets the baseline, so the capitals (.63em) are centred in every engine */
+.btn::before { content: ''; height: calc(var(--btn-h) / 2 + .315em); }
+.btn::after, .btn span::before, .btn span::after { content: ''; position: absolute; pointer-events: none; background: 0 0 / 100% 100% no-repeat; }
+.btn::after { inset: 0; z-index: -2; background-image: var(--stroke); }
+/* hover and focus: the brush goes over it once more */
+.btn span::before { inset: 0; z-index: -1; background-image: var(--pass); clip-path: inset(0 100% 0 0); }
+/* keyboard focus also gets a bronze stroke of its own, under the box */
+.btn span::after { left: 0; right: 0; top: calc(100% - 3px); height: 12px; background-image: image-set(url(/ui/focus.webp) 1x, url(/ui/focus@2x.webp) 2x); clip-path: inset(0 100% 0 0); }
+.btn:hover span::before, .btn:focus-visible span::before, .btn:focus-visible span::after { clip-path: inset(0); }
+.btn:focus-visible { outline: none; }
+.btn:active { translate: 0 1px; }
+@media (prefers-reduced-motion: no-preference) {
+  .btn span::before, .btn span::after { transition: clip-path .35s ease-out; }
+}
+/* forced colours drop the strokes: a plain frame stands in */
+@media (forced-colors: active) {
+  .btn { border: 1px solid; }
+  .btn:focus-visible { outline: 2px solid; }
+}
+
+.foot { font: 400 var(--foot-size)/1 var(--font-body); letter-spacing: .08em; white-space: nowrap; color: var(--ink-soft); }
+
+@media (max-width: 700px) {
+  .nav { --gap: .65rem; font-size: .66rem; }
+  .nav a { letter-spacing: .06em; }
+  .nav a:last-child { margin-right: -.06em; }
+  .nav a[aria-current]::after { right: .06em; }
+  .nav a::before { inset: -.9rem -.3rem; }
+}
+@media (max-width: 374px) {
+  .nav { --gap: .5rem; font-size: .62rem; }
+  .nav a { letter-spacing: .04em; }
+  .nav a:last-child { margin-right: -.04em; }
+  .nav a[aria-current]::after { right: .04em; }
+}

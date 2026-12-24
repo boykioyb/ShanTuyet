@@ -1,0 +1,11 @@
+{
+  "name": "shan-tuyet-art",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "bake": "node bake.mjs",
+    "test-card": "node bake.mjs --only test && node preview.mjs --group test --out review/testcard.png"
+  },
+  "dependencies": { "sharp": "^0.34.0" }
+}

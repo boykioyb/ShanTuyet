@@ -1,0 +1,339 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  /* the chapter rail when it lies along the bottom, and the air above it at the end */
+  --rail-h: calc(2.45rem + 1px + env(safe-area-inset-bottom, 0px));
+  --foot-gap: .75rem;
+}
+html { background: var(--paper, #f1eadb); overflow-x: clip; -webkit-text-size-adjust: 100%; }
+body {
+  color: var(--ink, #1b1a17);
+  font: 400 1.125rem/1.7 var(--font-body);
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ------------------------------------------------ stage */
+.stage { position: relative; height: calc(var(--stage-vh, 1250) * 1svh); }
+.view { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.paint, .veil, .fallback, .copy { position: absolute; inset: 0; width: 100%; height: 100%; }
+.paint, .veil { display: block; }
+.veil { opacity: 0; pointer-events: none; transition: opacity .7s ease; }
+.fallback { display: none; }
+.fallback img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1s ease; }
+.fallback img.on { opacity: 1; }
+.no-gl .paint { display: none; }
+.no-gl .fallback { display: block; }
+.copy { pointer-events: none; }
+/* Mountains, the pine bough and the old tree pass under the two top corners: mist lies there, above the painting
+   and under the words, and leaves with the masthead. Its tint is the paper as the sheet's edge shows it, so it has
+   no outline on bare paper; solid behind the bronze mark, lighter behind the darker links, both with a long tail.
+   The small lobes keep the edge from reading as an ellipse */
+.copy::before {
+  --mist-tint: color-mix(in srgb, var(--veil, var(--paper)) 97.5%, #000);
+  --mist-w: calc(var(--logo-h) * 12);
+  --mist-h: calc(var(--logo-h) * 6.5);
+  content: ''; position: absolute; inset: 0; opacity: var(--head, 1);
+  background:
+    radial-gradient(var(--mist-w) var(--mist-h) at 0 0,
+      var(--mist-tint) 36%,
+      color-mix(in srgb, var(--mist-tint) 88%, transparent) 45%,
+      color-mix(in srgb, var(--mist-tint) 66%, transparent) 55%,
+      color-mix(in srgb, var(--mist-tint) 40%, transparent) 67%,
+      color-mix(in srgb, var(--mist-tint) 18%, transparent) 79%,
+      color-mix(in srgb, var(--mist-tint) 5%, transparent) 90%,
+      transparent),
+    radial-gradient(calc(var(--mist-w) * .55) calc(var(--mist-h) * .5) at 17% 0, color-mix(in srgb, var(--mist-tint) 45%, transparent), transparent),
+    radial-gradient(calc(var(--mist-w) * .4) calc(var(--mist-h) * .7) at 0 17%, color-mix(in srgb, var(--mist-tint) 40%, transparent), transparent),
+    radial-gradient(calc(var(--mist-w) * 1.25) var(--mist-h) at 100% 0,
+      color-mix(in srgb, var(--mist-tint) 94%, transparent) 36%,
+      color-mix(in srgb, var(--mist-tint) 84%, transparent) 50%,
+      color-mix(in srgb, var(--mist-tint) 64%, transparent) 60%,
+      color-mix(in srgb, var(--mist-tint) 40%, transparent) 70%,
+      color-mix(in srgb, var(--mist-tint) 18%, transparent) 81%,
+      color-mix(in srgb, var(--mist-tint) 5%, transparent) 91%,
+      transparent),
+    radial-gradient(calc(var(--mist-w) * .6) calc(var(--mist-h) * .45) at 80% 0, color-mix(in srgb, var(--mist-tint) 35%, transparent), transparent);
+}
+
+/* ------------------------------------------------ chapter block */
+.ch {
+  position: absolute;
+  width: fit-content; /* the veil hugs the words, clear of the subject */
+  max-width: min(23rem, 30vw);
+  visibility: hidden;
+  isolation: isolate;
+}
+.ch::before {
+  content: '';
+  position: absolute;
+  inset: -38% -30%; /* wide enough that the corner lines still sit on paper where strokes pass */
+  z-index: -1;
+  opacity: var(--v, 0);
+  background: radial-gradient(closest-side,
+    color-mix(in srgb, var(--veil, var(--paper)) 90%, transparent) 0%,
+    color-mix(in srgb, var(--veil, var(--paper)) 84%, transparent) 62%,
+    color-mix(in srgb, var(--veil, var(--paper)) 48%, transparent) 82%,
+    transparent 100%);
+}
+.ch:where(#chuong-4)::before { inset: -38% -20%; } /* narrower: the ancient tree stands right beside it */
+.ch--left { left: 7vw; top: 50%; translate: 0 -50%; }
+.ch--right { right: 6.5vw; top: 36%; translate: 0 -50%; } /* clear of the pines below */
+/* chapters 2 and 3: the block ends above the ground line, which sits between 54% and 70% */
+.ch--above-ground { right: 6.5vw; bottom: 49svh; }
+.ch--lower-left { left: 5vw; bottom: 7svh; }
+#chuong-2 { bottom: auto; top: max(6svh, 5.5rem); } /* under the links */
+.ch--upper-left { left: 7vw; top: max(6svh, 5rem); } /* above the terrace strokes, under the logo */
+.ch--top { left: 50%; top: max(5svh, 4.5rem); translate: -50% 0; width: max-content; max-width: min(36rem, 62vw); text-align: center; }
+
+.ch [data-line] { opacity: 0; }
+/* a paper halo keeps small text legible where a stroke passes behind it */
+.ch-meta, .ch-body {
+  text-shadow: 0 0 .35em var(--veil, var(--paper)), 0 0 .7em var(--veil, var(--paper)), 0 0 1.2em var(--veil, var(--paper));
+}
+.ch-meta {
+  display: flex; align-items: baseline; gap: .9rem;
+  font-size: .78rem; letter-spacing: .34em; text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.ch--top .ch-meta { justify-content: center; }
+.ch--top .ch-en { margin-right: -.34em; } /* the trailing tracking would pull the centred line off axis */
+.ch-num { color: var(--bronze); letter-spacing: .12em; font-size: .95rem; }
+.ch-title {
+  font-family: 'Cormorant Garamond', 'EB Garamond', serif;
+  font-weight: 500;
+  font-size: clamp(2rem, 4.2vw, 4rem);
+  line-height: 1.12;
+  margin: .5rem 0 1rem;
+  text-wrap: balance;
+}
+.ch-body { max-width: 34ch; color: var(--ink-soft); text-wrap: pretty; }
+.ch--top .ch-body { margin-inline: auto; max-width: 46ch; }
+
+/* ------------------------------------------------ ending */
+.ending {
+  position: absolute; left: 50%; top: 3svh; translate: -50% 0;
+  width: max-content; max-width: 90vw;
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+  visibility: hidden; opacity: 0; isolation: isolate;
+}
+/* solid out to the corners of the logo (bronze needs bare paper under it), then a long tail */
+.ending::before {
+  content: ''; position: absolute; inset: -32% -34%; z-index: -1;
+  background: radial-gradient(closest-side,
+    var(--veil, var(--paper)) 64%,
+    color-mix(in srgb, var(--veil, var(--paper)) 66%, transparent) 80%,
+    color-mix(in srgb, var(--veil, var(--paper)) 20%, transparent) 90%,
+    transparent);
+}
+.ending-logo { display: block; width: 220px; height: auto; aspect-ratio: 886 / 424; object-fit: contain; margin-bottom: .75rem; }
+.ending-en { font-size: .82rem; letter-spacing: .46em; margin-right: -.46em; text-transform: uppercase; color: var(--ink-soft); }
+.ending-vi { margin-top: .5rem; color: var(--ink-soft); }
+/* two strokes of one size, set well apart from the lines of the name */
+.ending-links { display: flex; gap: 1rem; margin-top: 1.5rem; }
+.ending-links a { pointer-events: auto; }
+/* they are painted as the ending arrives, the loaded stroke first and from its wet head, the lettering soaking in
+   after it (src/ui/text.js holds them back until then). With less motion, or with no live painting, they are just there */
+@media (prefers-reduced-motion: no-preference) {
+  .ending:not(.unpainted) .btn { transition: color .5s ease .45s; }
+  .ending:not(.unpainted) .btn::after { transition: clip-path .7s cubic-bezier(.2, .7, .3, 1); }
+  .ending:not(.unpainted) .btn--line::after { transition-duration: .5s; transition-delay: .65s; }
+  :root:not(.no-gl) .ending.unpainted .btn { color: transparent; }
+  :root:not(.no-gl) .ending.unpainted .btn::after { clip-path: inset(0 100% 0 0); }
+}
+.ending .btn::after { clip-path: inset(0); }
+
+/* ------------------------------------------------ chrome */
+.masthead { position: fixed; pointer-events: none; }
+.masthead a { pointer-events: auto; }
+/* a paper halo keeps the links legible where ink passes behind them */
+.nav a { text-shadow: 0 0 .5em var(--veil, var(--paper)), 0 0 .5em var(--veil, var(--paper)), 0 0 1em var(--veil, var(--paper)); }
+.cue {
+  position: absolute; left: 50%; bottom: 4svh; translate: -50% 0; white-space: nowrap;
+  display: flex; flex-direction: column; align-items: center; gap: .5rem;
+  font-size: .8rem; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-soft);
+  visibility: hidden; opacity: 0;
+}
+.cue i { width: 1px; height: 2.2rem; background: linear-gradient(var(--ink-soft), transparent); }
+
+.rail { position: fixed; z-index: 3; right: clamp(.4rem, 1.6vw, 1.4rem); top: 50%; translate: 0 -50%; }
+.rail ol { list-style: none; display: flex; flex-direction: column; }
+.rail-line { display: none; }
+.rail button {
+  position: relative; display: flex; justify-content: flex-end; align-items: center;
+  width: 2.5rem; height: 1.9rem; background: none; border: 0; cursor: pointer; color: inherit; font: inherit;
+}
+.rail button::after { content: ''; width: .9rem; height: 1px; background: var(--ink); opacity: .45; transition: width .5s ease, opacity .5s ease, background-color .5s ease; }
+.rail button[aria-current]::after { width: 1.8rem; background: var(--bronze); opacity: 1; height: 2px; }
+.rail button:hover::after, .rail button:focus-visible::after { opacity: 1; width: 1.5rem; }
+.rail button[aria-current]:hover::after { width: 1.8rem; }
+.rail button:focus-visible { outline: 1px solid var(--bronze); outline-offset: -2px; }
+.rail button span {
+  position: absolute; right: 100%; white-space: nowrap; padding: .1rem .7rem;
+  font-size: .9rem; opacity: 0; visibility: hidden; transition: opacity .35s ease, visibility .35s;
+  background: radial-gradient(closest-side, var(--paper) 82%, transparent);
+}
+.rail button:hover span, .rail button:focus-visible span { opacity: 1; visibility: visible; }
+
+/* the colophon, one quiet line that arrives with the ending */
+.foot {
+  position: fixed; z-index: 3; left: var(--edge-x); bottom: var(--edge-y);
+  pointer-events: none; visibility: hidden; opacity: 0;
+}
+/* the ground strokes run along this edge: thin them behind the line, as behind the chapter text */
+.foot::before {
+  content: ''; position: absolute; inset: -1.1rem -2.5rem; z-index: -1;
+  background: radial-gradient(closest-side,
+    color-mix(in srgb, var(--veil, var(--paper)) 92%, transparent),
+    color-mix(in srgb, var(--veil, var(--paper)) 84%, transparent) 66%,
+    transparent);
+}
+
+/* ------------------------------------------------ loader */
+.loader {
+  position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2rem;
+  background: var(--paper, #f1eadb); color: var(--ink-soft, #3b3a35);
+  font-size: .95rem; letter-spacing: .12em; transition: opacity 1s ease, visibility 1s;
+}
+.loader-mark { width: 4rem; height: 4rem; fill: none; stroke: var(--ink, #1b1a17); stroke-width: 7; stroke-linecap: round; opacity: .85; }
+.loader-pct { font-variant-numeric: tabular-nums; }
+.ready .loader { opacity: 0; visibility: hidden; }
+
+/* ------------------------------------------------ portrait: the text takes the lower block */
+.portrait .ch {
+  left: 7vw; right: 3rem; top: auto; bottom: calc(3.6rem + env(safe-area-inset-bottom, 0px));
+  width: auto; max-width: none; translate: none; text-align: left;
+}
+.portrait .ch::before { inset: -34% -30% -18%; }
+.portrait .ch-meta { justify-content: flex-start; font-size: .7rem; letter-spacing: .26em; }
+.portrait .ch-title { font-size: clamp(1.9rem, 8vw, 3rem); margin: .35rem 0 .6rem; }
+.portrait .ch-body { font-size: 1rem; line-height: 1.6; margin: 0; }
+/* upright: the colophon is the lockup's last line, with the same air above it as below */
+.portrait .ending { top: auto; bottom: calc(var(--rail-h) + var(--foot-gap) * 2 + var(--foot-size)); }
+.portrait .foot { left: 50%; translate: -50% 0; }
+.portrait .foot::before { display: none; } /* centred on bare paper */
+.portrait #chuong-2 { top: auto; bottom: calc(3.6rem + env(safe-area-inset-bottom, 0px)); }
+.portrait .cue { bottom: calc(3.2rem + env(safe-area-inset-bottom, 0px)); }
+.portrait .ch--left.ch { bottom: calc(8.5rem + env(safe-area-inset-bottom, 0px)); }
+
+/* upright screens crop the landscape posters: keep each subject in frame */
+.portrait .fallback img:nth-child(2), .portrait .fallback img:nth-child(3) { object-position: 33% 50%; }
+.portrait .fallback img:nth-child(5) { object-position: 30% 50%; }
+.portrait .fallback img:nth-child(6) { object-position: 60% 50%; }
+/* the last still is also the ending: it stops above the lockup, so the cup sits clear of the name */
+.portrait .fallback img:nth-child(7) {
+  height: calc(100% - 15rem);
+  -webkit-mask-image: linear-gradient(#000 76%, transparent);
+  mask-image: linear-gradient(#000 76%, transparent);
+}
+
+/* short upright screens: a tighter lockup makes room for the colophon */
+@media (max-width: 700px) {
+  .ending-logo { width: 180px; }
+}
+/* phones side by side, and short landscape screens: the shorter strokes */
+@media (max-width: 480px), (max-height: 560px) and (min-aspect-ratio: 4/5) {
+  .ending-links { gap: .375rem; }
+  .ending-links .btn { --btn-h: 56px; --stroke: image-set(url(/ui/ink-compact.webp) 1x, url(/ui/ink-compact@2x.webp) 2x); --pass: image-set(url(/ui/ink-pass-compact.webp) 1x, url(/ui/ink-pass-compact@2x.webp) 2x); width: calc(var(--btn-h) * 172 / 56); font-size: 1.125rem; }
+  .ending-links .btn--line { --stroke: image-set(url(/ui/line-compact.webp) 1x, url(/ui/line-compact@2x.webp) 2x); --pass: image-set(url(/ui/line-pass-compact.webp) 1x, url(/ui/line-pass-compact@2x.webp) 2x); }
+  .ending-links .btn span::after { background-image: image-set(url(/ui/focus-compact.webp) 1x, url(/ui/focus-compact@2x.webp) 2x); height: auto; aspect-ratio: 172 / 12; }
+}
+/* phones: the pair fills the lockup, each stroke at its own proportions and never too small to tap */
+@media (max-width: 480px) {
+  .ending-links .btn { --btn-h: clamp(48px, (min(94vw, 22rem) - .375rem) / 2 * 56 / 172, 56px); }
+}
+/* the narrowest phones: the strokes are smaller, and the lettering with them */
+@media (max-width: 340px) {
+  .ending-links .btn { font-size: 1.0625rem; }
+}
+@media (max-height: 700px) {
+  .portrait .ending-logo { margin-bottom: .5rem; }
+  .portrait .ending-vi { margin-top: 0; }
+  .portrait .ending-links { margin-top: .5rem; }
+}
+@media (max-height: 600px) {
+  .portrait { --foot-gap: .5rem; }
+  .portrait .ending { line-height: 1.45; }
+  .portrait .ending-logo { width: 124px; margin-bottom: .35rem; }
+  .portrait .ending-links { margin-top: .5rem; }
+}
+
+/* tablets held upright: the lower block can breathe */
+@media (min-width: 700px) {
+  .portrait { --foot-gap: 1.25rem; }
+  .portrait .ch { left: 10vw; right: 10vw; bottom: 9svh; }
+  .portrait .ch-title { font-size: 3.4rem; }
+  .portrait .ch-body { font-size: 1.25rem; max-width: 40ch; }
+  .portrait .ch-meta { font-size: .8rem; }
+  .portrait #chuong-2 { bottom: 9svh; }
+}
+
+/* phones held upright, and other narrow screens with height to spare: progress line and small ticks along the bottom */
+@media (max-aspect-ratio: 4/5), (max-width: 700px) and (min-height: 561px) {
+  .rail { left: 0; right: 0; top: auto; bottom: env(safe-area-inset-bottom, 0px); translate: none; padding: 0 1.2rem .25rem; }
+  .rail ol { flex-direction: row; justify-content: space-between; }
+  .rail button { width: 2.75rem; height: 2.2rem; justify-content: center; }
+  .rail button::after, .rail button:hover::after { width: 1px; height: .55rem; }
+  .rail button[aria-current]::after, .rail button[aria-current]:hover::after { width: 2px; height: .95rem; }
+  .rail button span { display: none; }
+  .rail-line { display: block; height: 1px; background: color-mix(in srgb, var(--ink) 16%, transparent); }
+  .rail-line i { display: block; height: 100%; background: var(--bronze); transform-origin: left; transform: scaleX(var(--p, 0)); }
+  .foot { bottom: calc(var(--rail-h) + var(--foot-gap)); }
+}
+
+/* low landscape screens: the peak climbs towards the lockup, which draws itself up and in */
+@media (min-height: 561px) and (max-height: 820px) and (min-aspect-ratio: 5/4) {
+  .ending { top: .5rem; }
+  .ending-logo { width: 170px; margin-bottom: .35rem; }
+  .ending-links { margin-top: 1.25rem; }
+}
+
+/* very wide screens crop the sky: the lockup steps aside, into the bare paper left of the peak */
+@media (min-aspect-ratio: 19/10) and (min-height: 561px) {
+  .ending { left: 6vw; top: 7svh; translate: none; }
+  /* the tea bushes rise with the camera's relief here: chapter 3 stays above them */
+  #chuong-3 { bottom: max(49svh, min(54svh, 100svh - 21rem)); }
+}
+
+/* short landscape screens */
+@media (max-height: 560px) and (min-aspect-ratio: 4/5) {
+  .ch { max-width: min(21rem, 38vw); }
+  .ch-title { font-size: 1.7rem; margin: .2rem 0 .4rem; }
+  .ch-body { font-size: .92rem; line-height: 1.5; }
+  .ch--upper-left { top: 4.25rem; }
+  /* one line of title and two of body, so the cup stays in sight */
+  .ch--top { top: 3.5rem; max-width: 80vw; }
+  .ch--top .ch-body { max-width: 64ch; }
+  .ch--above-ground, #chuong-2 { top: 3.5rem; bottom: auto; }
+  .ch--lower-left { bottom: 1rem; }
+  /* the rail stays upright, centred under the nav, its ticks ending on the nav's margin. Each is a finger-sized
+     target that reaches the screen's edge; only under 360px of height do the seven have to share less */
+  .rail { right: 0; top: 3.25rem; bottom: env(safe-area-inset-bottom, 0px); translate: none; display: flex; align-items: center; pointer-events: none; }
+  .rail button {
+    width: calc(var(--edge-x) + 2rem); padding-right: var(--edge-x); pointer-events: auto;
+    /* the .05px: Firefox takes an svh share a hair short, and rounding down then loses a whole pixel */
+    height: 2.75rem; height: min(2.75rem, round(down, (100svh - 3.25rem - env(safe-area-inset-bottom, 0px)) / 7 + .05px, 1px));
+  }
+  /* a tapped tick would leave its label lying over the chapter text */
+  @media (hover: none) {
+    .rail button span { display: none; }
+  }
+  /* the text on the right makes way for the rail */
+  .ch--right, .ch--above-ground, #chuong-2 { right: max(6.5vw, var(--edge-x) + 2.25rem); }
+  /* the peak reaches high here: the lockup takes the bare paper to its left, as on very wide screens */
+  .ending { left: .75rem; top: .5rem; translate: none; line-height: 1.35; }
+  .ending-logo { width: 90px; margin-bottom: .15rem; }
+  .ending-vi { margin-top: 0; }
+  .ending-links { margin-top: .25rem; gap: .25rem; }
+  .ending-links .btn { --btn-h: 48px; font-size: 1.0625rem; }
+}
+
+/* ------------------------------------------------ modes */
+.capture .veil, .capture .fallback img, .capture .ending .btn, .capture .ending .btn::after { transition: none !important; }
+.capture .foot { display: none; }
+.capture-clean .copy, .capture-clean .cue, .capture-clean .masthead, .capture-clean .rail { display: none; }
+.reduced .rail button::after { transition: none; }
+.debug {
+  position: fixed; z-index: 20; left: .5rem; bottom: .5rem; padding: .4rem .6rem; pointer-events: none;
+  font: 11px/1.4 ui-monospace, monospace; background: rgba(27, 26, 23, .8); color: #f1eadb;
+}

@@ -1,0 +1,39 @@
+{
+  "note": "Single source of truth for picture and sound. Times in seconds. `p` is the scroll progress of the home page (0..1), `voice` is when a narration file starts. Picture and audio scripts both read this file; never hard-code these numbers elsewhere.",
+  "fps": 30,
+  "size": [1920, 1080],
+  "duration": 84.5,
+  "painting": [
+    { "chapter": 1, "from": 0.0,  "to": 8.4,  "p": [0.000, 0.050], "move": "drift" },
+    { "chapter": 2, "from": 8.4,  "to": 11.4, "p": [0.050, 0.178], "move": "travel" },
+    { "chapter": 2, "from": 11.4, "to": 13.0, "p": [0.178, 0.212], "move": "drift" },
+    { "chapter": 2, "from": 13.0, "to": 18.7, "p": [0.212, 0.277], "move": "drift" },
+    { "chapter": 3, "from": 18.7, "to": 21.7, "p": [0.277, 0.323], "move": "travel" },
+    { "chapter": 3, "from": 21.7, "to": 28.4, "p": [0.323, 0.443], "move": "drift" },
+    { "chapter": 4, "from": 28.4, "to": 31.5, "p": [0.443, 0.538], "move": "travel" },
+    { "chapter": 4, "from": 31.5, "to": 39.8, "p": [0.538, 0.653], "move": "drift" },
+    { "chapter": 5, "from": 39.8, "to": 42.9, "p": [0.653, 0.702], "move": "travel" },
+    { "chapter": 5, "from": 42.9, "to": 51.5, "p": [0.702, 0.742], "move": "drift" },
+    { "chapter": 6, "from": 51.5, "to": 54.6, "p": [0.742, 0.792], "move": "travel" },
+    { "chapter": 6, "from": 54.6, "to": 60.2, "p": [0.792, 0.861], "move": "drift" },
+    { "chapter": 7, "from": 60.2, "to": 63.3, "p": [0.861, 0.910], "move": "travel" },
+    { "chapter": 7, "from": 63.3, "to": 69.3, "p": [0.910, 0.932], "move": "drift" }
+  ],
+  "scenes": [
+    { "id": "open",     "from": 0.0,  "to": 2.0,  "what": "fade in from bare paper onto the painting" },
+    { "id": "painting", "from": 0.0,  "to": 70.5, "what": "home page, chapters 1 to 7" },
+    { "id": "teas",     "from": 69.3, "to": 78.4, "what": "four teas board; dissolves in 69.3-70.5, out 77.2-78.4" },
+    { "id": "end-card", "from": 77.2, "to": 84.5, "what": "logo, tagline, shanvi.vn; fades to paper 83.5-84.5" }
+  ],
+  "voice": [
+    { "id": "s1", "file": "voice/s1.mp3", "start": 2.0,  "duration": 5.97 },
+    { "id": "s2", "file": "voice/s2.mp3", "start": 11.8, "duration": 6.52 },
+    { "id": "s3", "file": "voice/s3.mp3", "start": 22.1, "duration": 6.00 },
+    { "id": "s4", "file": "voice/s4.mp3", "start": 31.9, "duration": 7.59 },
+    { "id": "s5", "file": "voice/s5.mp3", "start": 43.3, "duration": 7.93 },
+    { "id": "s6", "file": "voice/s6.mp3", "start": 55.0, "duration": 4.93 },
+    { "id": "s7", "file": "voice/s7.mp3", "start": 63.7, "duration": 4.82 },
+    { "id": "s8", "file": "voice/s8.mp3", "start": 70.7, "duration": 5.68 },
+    { "id": "s9", "file": "voice/s9.mp3", "start": 78.8, "duration": 2.19 }
+  ]
+}

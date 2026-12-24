@@ -1,0 +1,7335 @@
+{
+ "world": {
+  "w": 8000,
+  "h": 1000
+ },
+ "paper": {
+  "src": "paper.webp",
+  "size": 1024
+ },
+ "sprites": [
+  {
+   "id": "sky.warm",
+   "group": "sky.warm",
+   "layer": "sky",
+   "z": 1,
+   "x": 280,
+   "y": 336,
+   "w": 2256,
+   "h": 320,
+   "d": "sky.warm.d.webp",
+   "t": "sky.warm.t.webp",
+   "dw": 1128,
+   "dh": 160,
+   "tint": "gold",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.2
+  },
+  {
+   "id": "sky.sun",
+   "group": "sky.sun",
+   "layer": "sky",
+   "z": 2,
+   "x": 1716,
+   "y": 148,
+   "w": 208,
+   "h": 208,
+   "d": "sky.sun.d.webp",
+   "t": "sky.sun.t.webp",
+   "dw": 208,
+   "dh": 208,
+   "tint": "gold",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.2
+  },
+  {
+   "id": "far.r2.wash",
+   "group": "far.r2",
+   "layer": "far",
+   "z": 101,
+   "x": 138.66666666666666,
+   "y": 277.3333333333333,
+   "w": 1365.3333333333333,
+   "h": 314.6666666666667,
+   "d": "far.r2.wash.d.webp",
+   "t": "far.r2.wash.t.webp",
+   "dw": 1024,
+   "dh": 236,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.v.wash",
+   "group": "far.v",
+   "layer": "far",
+   "z": 101,
+   "x": 1968,
+   "y": 405.3333333333333,
+   "w": 944,
+   "h": 160,
+   "d": "far.v.wash.d.webp",
+   "t": "far.v.wash.t.webp",
+   "dw": 708,
+   "dh": 120,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.q.wash",
+   "group": "far.q",
+   "layer": "far",
+   "z": 101,
+   "x": 5370.666666666667,
+   "y": 320,
+   "w": 1237.3333333333333,
+   "h": 293.3333333333333,
+   "d": "far.q.wash.d.webp",
+   "t": "far.q.wash.t.webp",
+   "dw": 928,
+   "dh": 220,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.q.bones",
+   "group": "far.q",
+   "layer": "far",
+   "z": 102,
+   "x": 5877.333333333333,
+   "y": 330.6666666666667,
+   "w": 565.3333333333334,
+   "h": 160,
+   "d": "far.q.bones.d.webp",
+   "t": "far.q.bones.t.webp",
+   "dw": 424,
+   "dh": 120,
+   "tint": "mist",
+   "seq": [
+    0.22,
+    0.88
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.wall.wash",
+   "group": "far.wall",
+   "layer": "far",
+   "z": 103,
+   "x": 3328,
+   "y": 176,
+   "w": 1354.6666666666667,
+   "h": 352,
+   "d": "far.wall.wash.d.webp",
+   "t": "far.wall.wash.t.webp",
+   "dw": 1016,
+   "dh": 264,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.wall.bones",
+   "group": "far.wall",
+   "layer": "far",
+   "z": 104,
+   "x": 3594.6666666666665,
+   "y": 181.33333333333334,
+   "w": 976,
+   "h": 202.66666666666666,
+   "d": "far.wall.bones.d.webp",
+   "t": "far.wall.bones.t.webp",
+   "dw": 732,
+   "dh": 152,
+   "tint": "mist",
+   "seq": [
+    0.22,
+    0.88
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.r3.wash",
+   "group": "far.r3",
+   "layer": "far",
+   "z": 106,
+   "x": 1296,
+   "y": 256,
+   "w": 1066.6666666666667,
+   "h": 341.3333333333333,
+   "d": "far.r3.wash.d.webp",
+   "t": "far.r3.wash.t.webp",
+   "dw": 800,
+   "dh": 256,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.k.wash",
+   "group": "far.k",
+   "layer": "far",
+   "z": 109,
+   "x": 2629.3333333333335,
+   "y": 346.6666666666667,
+   "w": 885.3333333333334,
+   "h": 261.3333333333333,
+   "d": "far.k.wash.d.webp",
+   "t": "far.k.wash.t.webp",
+   "dw": 664,
+   "dh": 196,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.t.wash",
+   "group": "far.t",
+   "layer": "far",
+   "z": 109,
+   "x": 4448,
+   "y": 293.3333333333333,
+   "w": 1141.3333333333333,
+   "h": 314.6666666666667,
+   "d": "far.t.wash.d.webp",
+   "t": "far.t.wash.t.webp",
+   "dw": 856,
+   "dh": 236,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.k.bones",
+   "group": "far.k",
+   "layer": "far",
+   "z": 110,
+   "x": 2810.6666666666665,
+   "y": 373.3333333333333,
+   "w": 197.33333333333334,
+   "h": 69.33333333333333,
+   "d": "far.k.bones.d.webp",
+   "t": "far.k.bones.t.webp",
+   "dw": 148,
+   "dh": 52,
+   "tint": "mist",
+   "seq": [
+    0.22,
+    0.88
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.t.bones",
+   "group": "far.t",
+   "layer": "far",
+   "z": 110,
+   "x": 4586.666666666667,
+   "y": 341.3333333333333,
+   "w": 906.6666666666666,
+   "h": 128,
+   "d": "far.t.bones.d.webp",
+   "t": "far.t.bones.t.webp",
+   "dw": 680,
+   "dh": 96,
+   "tint": "mist",
+   "seq": [
+    0.22,
+    0.88
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.m1.knock",
+   "group": "far.m1",
+   "layer": "far",
+   "z": 120,
+   "x": 234.66666666666666,
+   "y": 202.66666666666666,
+   "w": 1546.6666666666667,
+   "h": 522.6666666666666,
+   "d": "far.m1.knock.d.webp",
+   "t": "far.m1.knock.t.webp",
+   "dw": 580,
+   "dh": 196,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.5
+   ],
+   "soft": 0.14,
+   "blend": "knock"
+  },
+  {
+   "id": "far.m1.wash",
+   "group": "far.m1",
+   "layer": "far",
+   "z": 121,
+   "x": 261.3333333333333,
+   "y": 213.33333333333334,
+   "w": 1493.3333333333333,
+   "h": 464,
+   "d": "far.m1.wash.d.webp",
+   "t": "far.m1.wash.t.webp",
+   "dw": 1120,
+   "dh": 348,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.m1.bones",
+   "group": "far.m1",
+   "layer": "far",
+   "z": 122,
+   "x": 896,
+   "y": 218.66666666666666,
+   "w": 581.3333333333334,
+   "h": 229.33333333333334,
+   "d": "far.m1.bones.d.webp",
+   "t": "far.m1.bones.t.webp",
+   "dw": 436,
+   "dh": 172,
+   "tint": "mist",
+   "seq": [
+    0.22,
+    0.88
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "far.m1.dots",
+   "group": "far.m1",
+   "layer": "far",
+   "z": 123,
+   "x": 965.3333333333334,
+   "y": 277.3333333333333,
+   "w": 277.3333333333333,
+   "h": 101.33333333333333,
+   "d": "far.m1.dots.d.webp",
+   "t": "far.m1.dots.t.webp",
+   "dw": 208,
+   "dh": 76,
+   "tint": "mist",
+   "seq": [
+    0.45,
+    1
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "essence.back.wash",
+   "group": "essence.mountain",
+   "layer": "far",
+   "z": 131,
+   "x": 6245.333333333333,
+   "y": 122.66666666666667,
+   "w": 1669.3333333333333,
+   "h": 544,
+   "d": "essence.back.wash.d.webp",
+   "t": "essence.back.wash.t.webp",
+   "dw": 1252,
+   "dh": 408,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.74
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "essence.back.bones",
+   "group": "essence.mountain",
+   "layer": "far",
+   "z": 132,
+   "x": 6592,
+   "y": 133.33333333333334,
+   "w": 1061.3333333333333,
+   "h": 298.6666666666667,
+   "d": "essence.back.bones.d.webp",
+   "t": "essence.back.bones.t.webp",
+   "dw": 796,
+   "dh": 224,
+   "tint": "mist",
+   "seq": [
+    0.3,
+    0.94
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "essence.back.dots",
+   "group": "essence.mountain",
+   "layer": "far",
+   "z": 133,
+   "x": 6672,
+   "y": 218.66666666666666,
+   "w": 890.6666666666666,
+   "h": 144,
+   "d": "essence.back.dots.d.webp",
+   "t": "essence.back.dots.t.webp",
+   "dw": 668,
+   "dh": 108,
+   "tint": "mist",
+   "seq": [
+    0.55,
+    1
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "sky.birds",
+   "group": "sky.birds",
+   "layer": "sky",
+   "z": 196,
+   "x": 960,
+   "y": 235,
+   "w": 165,
+   "h": 62.5,
+   "d": "sky.birds.d.webp",
+   "t": "sky.birds.t.webp",
+   "dw": 264,
+   "dh": 100,
+   "tint": "inkSoft",
+   "seq": [
+    0.3,
+    1
+   ],
+   "soft": 0.06
+  },
+  {
+   "id": "mid.v.wash",
+   "group": "mid.v",
+   "layer": "mid",
+   "z": 203,
+   "x": 2104,
+   "y": 508,
+   "w": 692,
+   "h": 156,
+   "d": "mid.v.wash.d.webp",
+   "t": "mid.v.wash.t.webp",
+   "dw": 692,
+   "dh": 156,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.low.wash",
+   "group": "mid.low",
+   "layer": "mid",
+   "z": 205,
+   "x": 3304,
+   "y": 508,
+   "w": 1480,
+   "h": 188,
+   "d": "mid.low.wash.d.webp",
+   "t": "mid.low.wash.t.webp",
+   "dw": 1480,
+   "dh": 188,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.l.wash",
+   "group": "mid.l",
+   "layer": "mid",
+   "z": 206,
+   "x": 776,
+   "y": 492,
+   "w": 680,
+   "h": 252,
+   "d": "mid.l.wash.d.webp",
+   "t": "mid.l.wash.t.webp",
+   "dw": 680,
+   "dh": 252,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.low.dots",
+   "group": "mid.low",
+   "layer": "mid",
+   "z": 207,
+   "x": 3660,
+   "y": 512,
+   "w": 928,
+   "h": 52,
+   "d": "mid.low.dots.d.webp",
+   "t": "mid.low.dots.t.webp",
+   "dw": 928,
+   "dh": 52,
+   "tint": "mist",
+   "seq": [
+    0.45,
+    1
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.q.wash",
+   "group": "mid.q",
+   "layer": "mid",
+   "z": 207,
+   "x": 5840,
+   "y": 472,
+   "w": 748,
+   "h": 208,
+   "d": "mid.q.wash.d.webp",
+   "t": "mid.q.wash.t.webp",
+   "dw": 748,
+   "dh": 208,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.l.dots",
+   "group": "mid.l",
+   "layer": "mid",
+   "z": 208,
+   "x": 1068,
+   "y": 508,
+   "w": 216,
+   "h": 68,
+   "d": "mid.l.dots.d.webp",
+   "t": "mid.l.dots.t.webp",
+   "dw": 216,
+   "dh": 68,
+   "tint": "mist",
+   "seq": [
+    0.45,
+    1
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.q.bones",
+   "group": "mid.q",
+   "layer": "mid",
+   "z": 208,
+   "x": 6076,
+   "y": 472,
+   "w": 368,
+   "h": 100,
+   "d": "mid.q.bones.d.webp",
+   "t": "mid.q.bones.t.webp",
+   "dw": 368,
+   "dh": 100,
+   "tint": "mist",
+   "seq": [
+    0.22,
+    0.88
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.q.dots",
+   "group": "mid.q",
+   "layer": "mid",
+   "z": 209,
+   "x": 6064,
+   "y": 480,
+   "w": 292,
+   "h": 44,
+   "d": "mid.q.dots.d.webp",
+   "t": "mid.q.dots.t.webp",
+   "dw": 292,
+   "dh": 44,
+   "tint": "mist",
+   "seq": [
+    0.45,
+    1
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.m1.knock",
+   "group": "mid.m1",
+   "layer": "mid",
+   "z": 220,
+   "x": 1264,
+   "y": 328,
+   "w": 936,
+   "h": 496,
+   "d": "mid.m1.knock.d.webp",
+   "t": "mid.m1.knock.t.webp",
+   "dw": 468,
+   "dh": 248,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.5
+   ],
+   "soft": 0.14,
+   "blend": "knock"
+  },
+  {
+   "id": "mid.m1.wash",
+   "group": "mid.m1",
+   "layer": "mid",
+   "z": 221,
+   "x": 1260,
+   "y": 336,
+   "w": 932,
+   "h": 472,
+   "d": "mid.m1.wash.d.webp",
+   "t": "mid.m1.wash.t.webp",
+   "dw": 932,
+   "dh": 472,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.m1.bones",
+   "group": "mid.m1",
+   "layer": "mid",
+   "z": 222,
+   "x": 1400,
+   "y": 340,
+   "w": 632,
+   "h": 328,
+   "d": "mid.m1.bones.d.webp",
+   "t": "mid.m1.bones.t.webp",
+   "dw": 632,
+   "dh": 328,
+   "tint": "inkSoft",
+   "seq": [
+    0.22,
+    0.88
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.m1.dots",
+   "group": "mid.m1",
+   "layer": "mid",
+   "z": 223,
+   "x": 1328,
+   "y": 336,
+   "w": 688,
+   "h": 332,
+   "d": "mid.m1.dots.d.webp",
+   "t": "mid.m1.dots.t.webp",
+   "dw": 688,
+   "dh": 332,
+   "tint": "inkSoft",
+   "seq": [
+    0.45,
+    1
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.k.knock",
+   "group": "mid.k",
+   "layer": "mid",
+   "z": 225,
+   "x": 2736,
+   "y": 440,
+   "w": 848,
+   "h": 328,
+   "d": "mid.k.knock.d.webp",
+   "t": "mid.k.knock.t.webp",
+   "dw": 424,
+   "dh": 164,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.5
+   ],
+   "soft": 0.14,
+   "blend": "knock"
+  },
+  {
+   "id": "mid.k.wash",
+   "group": "mid.k",
+   "layer": "mid",
+   "z": 226,
+   "x": 2740,
+   "y": 444,
+   "w": 836,
+   "h": 284,
+   "d": "mid.k.wash.d.webp",
+   "t": "mid.k.wash.t.webp",
+   "dw": 836,
+   "dh": 284,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.k.bones",
+   "group": "mid.k",
+   "layer": "mid",
+   "z": 227,
+   "x": 2916,
+   "y": 448,
+   "w": 488,
+   "h": 116,
+   "d": "mid.k.bones.d.webp",
+   "t": "mid.k.bones.t.webp",
+   "dw": 488,
+   "dh": 116,
+   "tint": "inkSoft",
+   "seq": [
+    0.22,
+    0.88
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.k.dots",
+   "group": "mid.k",
+   "layer": "mid",
+   "z": 228,
+   "x": 2860,
+   "y": 448,
+   "w": 472,
+   "h": 124,
+   "d": "mid.k.dots.d.webp",
+   "t": "mid.k.dots.t.webp",
+   "dw": 472,
+   "dh": 124,
+   "tint": "inkSoft",
+   "seq": [
+    0.45,
+    1
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.terr.knock",
+   "group": "mid.terr",
+   "layer": "mid",
+   "z": 228,
+   "x": 4816,
+   "y": 416,
+   "w": 976,
+   "h": 328,
+   "d": "mid.terr.knock.d.webp",
+   "t": "mid.terr.knock.t.webp",
+   "dw": 488,
+   "dh": 164,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.5
+   ],
+   "soft": 0.14,
+   "blend": "knock"
+  },
+  {
+   "id": "mid.terr.wash",
+   "group": "mid.terr",
+   "layer": "mid",
+   "z": 229,
+   "x": 4832,
+   "y": 424,
+   "w": 936,
+   "h": 280,
+   "d": "mid.terr.wash.d.webp",
+   "t": "mid.terr.wash.t.webp",
+   "dw": 936,
+   "dh": 280,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "essence.left.knock",
+   "group": "essence.mountain",
+   "layer": "mid",
+   "z": 230,
+   "x": 6320,
+   "y": 408,
+   "w": 624,
+   "h": 336,
+   "d": "essence.left.knock.d.webp",
+   "t": "essence.left.knock.t.webp",
+   "dw": 312,
+   "dh": 168,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.5
+   ],
+   "soft": 0.14,
+   "blend": "knock"
+  },
+  {
+   "id": "mid.terr.bones",
+   "group": "mid.terr",
+   "layer": "mid",
+   "z": 230,
+   "x": 5304,
+   "y": 444,
+   "w": 132,
+   "h": 36,
+   "d": "mid.terr.bones.d.webp",
+   "t": "mid.terr.bones.t.webp",
+   "dw": 132,
+   "dh": 36,
+   "tint": "inkSoft",
+   "seq": [
+    0.22,
+    0.88
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "essence.left.wash",
+   "group": "essence.mountain",
+   "layer": "mid",
+   "z": 231,
+   "x": 6332,
+   "y": 416,
+   "w": 596,
+   "h": 300,
+   "d": "essence.left.wash.d.webp",
+   "t": "essence.left.wash.t.webp",
+   "dw": 596,
+   "dh": 300,
+   "tint": "inkSoft",
+   "seq": [
+    0.04,
+    0.76
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.terr.dots",
+   "group": "mid.terr",
+   "layer": "mid",
+   "z": 231,
+   "x": 4988,
+   "y": 408,
+   "w": 456,
+   "h": 116,
+   "d": "mid.terr.dots.d.webp",
+   "t": "mid.terr.dots.t.webp",
+   "dw": 456,
+   "dh": 116,
+   "tint": "inkSoft",
+   "seq": [
+    0.45,
+    1
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "essence.left.bones",
+   "group": "essence.mountain",
+   "layer": "mid",
+   "z": 232,
+   "x": 6480,
+   "y": 416,
+   "w": 332,
+   "h": 140,
+   "d": "essence.left.bones.d.webp",
+   "t": "essence.left.bones.t.webp",
+   "dw": 332,
+   "dh": 140,
+   "tint": "inkSoft",
+   "seq": [
+    0.3,
+    0.94
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.terr.moss",
+   "group": "mid.terr",
+   "layer": "mid",
+   "z": 232,
+   "x": 4888,
+   "y": 464,
+   "w": 808,
+   "h": 200,
+   "d": "mid.terr.moss.d.webp",
+   "t": "mid.terr.moss.t.webp",
+   "dw": 808,
+   "dh": 200,
+   "tint": "moss",
+   "seq": [
+    0.35,
+    0.9
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "essence.left.dots",
+   "group": "essence.mountain",
+   "layer": "mid",
+   "z": 233,
+   "x": 6452,
+   "y": 416,
+   "w": 348,
+   "h": 140,
+   "d": "essence.left.dots.d.webp",
+   "t": "essence.left.dots.t.webp",
+   "dw": 348,
+   "dh": 140,
+   "tint": "inkSoft",
+   "seq": [
+    0.55,
+    1
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "mid.terr.terraces",
+   "group": "mid.terr",
+   "layer": "mid",
+   "z": 233,
+   "x": 4864,
+   "y": 452,
+   "w": 836,
+   "h": 204,
+   "d": "mid.terr.terraces.d.webp",
+   "t": "mid.terr.terraces.t.webp",
+   "dw": 836,
+   "dh": 204,
+   "tint": "inkSoft",
+   "seq": [
+    0.3,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "essence.right.knock",
+   "group": "essence.mountain",
+   "layer": "mid",
+   "z": 234,
+   "x": 7256,
+   "y": 488,
+   "w": 672,
+   "h": 280,
+   "d": "essence.right.knock.d.webp",
+   "t": "essence.right.knock.t.webp",
+   "dw": 336,
+   "dh": 140,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.5
+   ],
+   "soft": 0.14,
+   "blend": "knock"
+  },
+  {
+   "id": "essence.right.wash",
+   "group": "essence.mountain",
+   "layer": "mid",
+   "z": 235,
+   "x": 7272,
+   "y": 496,
+   "w": 656,
+   "h": 220,
+   "d": "essence.right.wash.d.webp",
+   "t": "essence.right.wash.t.webp",
+   "dw": 656,
+   "dh": 220,
+   "tint": "inkSoft",
+   "seq": [
+    0.06,
+    0.78
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "essence.right.bones",
+   "group": "essence.mountain",
+   "layer": "mid",
+   "z": 236,
+   "x": 7348,
+   "y": 500,
+   "w": 360,
+   "h": 128,
+   "d": "essence.right.bones.d.webp",
+   "t": "essence.right.bones.t.webp",
+   "dw": 360,
+   "dh": 128,
+   "tint": "inkSoft",
+   "seq": [
+    0.3,
+    0.94
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "essence.right.dots",
+   "group": "essence.mountain",
+   "layer": "mid",
+   "z": 237,
+   "x": 7360,
+   "y": 496,
+   "w": 412,
+   "h": 160,
+   "d": "essence.right.dots.d.webp",
+   "t": "essence.right.dots.t.webp",
+   "dw": 412,
+   "dh": 160,
+   "tint": "inkSoft",
+   "seq": [
+    0.55,
+    1
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "near.h0.wash",
+   "group": "near.h0",
+   "layer": "near",
+   "z": 301,
+   "x": 371.2,
+   "y": 678.4,
+   "w": 502.4,
+   "h": 134.4,
+   "d": "near.h0.wash.d.webp",
+   "t": "near.h0.wash.t.webp",
+   "dw": 628,
+   "dh": 168,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "ancient-b-knock",
+   "group": "ancient.trunk",
+   "layer": "near",
+   "z": 302,
+   "x": 4256,
+   "y": 320,
+   "w": 320,
+   "h": 457.6,
+   "d": "ancient-b-knock.d.webp",
+   "t": "ancient-b-knock.t.webp",
+   "dw": 400,
+   "dh": 572,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.7
+   ],
+   "soft": 0.1,
+   "blend": "knock"
+  },
+  {
+   "id": "near.h0.moss",
+   "group": "near.h0",
+   "layer": "near",
+   "z": 304,
+   "x": 444.8,
+   "y": 688,
+   "w": 432,
+   "h": 89.6,
+   "d": "near.h0.moss.d.webp",
+   "t": "near.h0.moss.t.webp",
+   "dw": 540,
+   "dh": 112,
+   "tint": "moss",
+   "seq": [
+    0.3,
+    0.8
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.h0.shade",
+   "group": "near.h0",
+   "layer": "near",
+   "z": 305,
+   "x": 528,
+   "y": 668.8,
+   "w": 268.8,
+   "h": 57.6,
+   "d": "near.h0.shade.d.webp",
+   "t": "near.h0.shade.t.webp",
+   "dw": 336,
+   "dh": 72,
+   "tint": "mossDeep",
+   "seq": [
+    0.3,
+    0.75
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.h0.wood",
+   "group": "near.h0",
+   "layer": "near",
+   "z": 306,
+   "x": 537.6,
+   "y": 675.2,
+   "w": 246.4,
+   "h": 60.8,
+   "d": "near.h0.wood.d.webp",
+   "t": "near.h0.wood.t.webp",
+   "dw": 308,
+   "dh": 76,
+   "tint": "ink",
+   "seq": [
+    0.35,
+    0.85
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.h0.leaf",
+   "group": "near.h0",
+   "layer": "near",
+   "z": 307,
+   "x": 467.2,
+   "y": 665.6,
+   "w": 400,
+   "h": 96,
+   "d": "near.h0.leaf.d.webp",
+   "t": "near.h0.leaf.t.webp",
+   "dw": 500,
+   "dh": 120,
+   "tint": "ink",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.h1.knock",
+   "group": "near.h1",
+   "layer": "near",
+   "z": 310,
+   "x": 121.6,
+   "y": 569.6,
+   "w": 704,
+   "h": 320,
+   "d": "near.h1.knock.d.webp",
+   "t": "near.h1.knock.t.webp",
+   "dw": 440,
+   "dh": 200,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.5
+   ],
+   "soft": 0.14,
+   "blend": "knock"
+  },
+  {
+   "id": "ancient-b-wash",
+   "group": "ancient.trunk",
+   "layer": "near",
+   "z": 310,
+   "x": 4259.2,
+   "y": 323.2,
+   "w": 316.8,
+   "h": 454.4,
+   "d": "ancient-b-wash.d.webp",
+   "t": "ancient-b-wash.t.webp",
+   "dw": 396,
+   "dh": 568,
+   "tint": "inkSoft",
+   "seq": [
+    0.2,
+    0.85
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.h1.wash",
+   "group": "near.h1",
+   "layer": "near",
+   "z": 311,
+   "x": 131.2,
+   "y": 572.8,
+   "w": 668.8,
+   "h": 256,
+   "d": "near.h1.wash.d.webp",
+   "t": "near.h1.wash.t.webp",
+   "dw": 836,
+   "dh": 320,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "near.h1.bones",
+   "group": "near.h1",
+   "layer": "near",
+   "z": 312,
+   "x": 265.6,
+   "y": 576,
+   "w": 108.8,
+   "h": 115.2,
+   "d": "near.h1.bones.d.webp",
+   "t": "near.h1.bones.t.webp",
+   "dw": 136,
+   "dh": 144,
+   "tint": "inkSoft",
+   "seq": [
+    0.22,
+    0.88
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "ancient-b-lines",
+   "group": "ancient.trunk",
+   "layer": "near",
+   "z": 312,
+   "x": 4265.6,
+   "y": 332.8,
+   "w": 304,
+   "h": 396.8,
+   "d": "ancient-b-lines.d.webp",
+   "t": "ancient-b-lines.t.webp",
+   "dw": 380,
+   "dh": 496,
+   "tint": "inkSoft",
+   "seq": [
+    0.05,
+    0.9
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.h1.moss",
+   "group": "near.h1",
+   "layer": "near",
+   "z": 314,
+   "x": 57.6,
+   "y": 585.6,
+   "w": 662.4,
+   "h": 220.8,
+   "d": "near.h1.moss.d.webp",
+   "t": "near.h1.moss.t.webp",
+   "dw": 828,
+   "dh": 276,
+   "tint": "moss",
+   "seq": [
+    0.3,
+    0.8
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "ancient-b-twigs",
+   "group": "ancient.canopy",
+   "layer": "near",
+   "z": 314,
+   "x": 4211.2,
+   "y": 300.8,
+   "w": 396.8,
+   "h": 201.6,
+   "d": "ancient-b-twigs.d.webp",
+   "t": "ancient-b-twigs.t.webp",
+   "dw": 496,
+   "dh": 252,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.55
+   ],
+   "soft": 0.1,
+   "pivot": [
+    4420,
+    560
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "near.h1.shade",
+   "group": "near.h1",
+   "layer": "near",
+   "z": 315,
+   "x": 134.4,
+   "y": 515.2,
+   "w": 499.2,
+   "h": 220.8,
+   "d": "near.h1.shade.d.webp",
+   "t": "near.h1.shade.t.webp",
+   "dw": 624,
+   "dh": 276,
+   "tint": "mossDeep",
+   "seq": [
+    0.3,
+    0.75
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.h1.wood",
+   "group": "near.h1",
+   "layer": "near",
+   "z": 316,
+   "x": 163.2,
+   "y": 544,
+   "w": 460.8,
+   "h": 211.2,
+   "d": "near.h1.wood.d.webp",
+   "t": "near.h1.wood.t.webp",
+   "dw": 576,
+   "dh": 264,
+   "tint": "ink",
+   "seq": [
+    0.35,
+    0.85
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.h1.leaf",
+   "group": "near.h1",
+   "layer": "near",
+   "z": 317,
+   "x": 144,
+   "y": 524.8,
+   "w": 592,
+   "h": 246.4,
+   "d": "near.h1.leaf.d.webp",
+   "t": "near.h1.leaf.t.webp",
+   "dw": 740,
+   "dh": 308,
+   "tint": "ink",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.h2.knock",
+   "group": "near.h2",
+   "layer": "near",
+   "z": 320,
+   "x": 563.2,
+   "y": 582.4,
+   "w": 851.2,
+   "h": 268.8,
+   "d": "near.h2.knock.d.webp",
+   "t": "near.h2.knock.t.webp",
+   "dw": 532,
+   "dh": 168,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.5
+   ],
+   "soft": 0.14,
+   "blend": "knock"
+  },
+  {
+   "id": "ancient-b-crownwash",
+   "group": "ancient.canopy",
+   "layer": "near",
+   "z": 320,
+   "x": 4240,
+   "y": 281.6,
+   "w": 355.2,
+   "h": 214.4,
+   "d": "ancient-b-crownwash.d.webp",
+   "t": "ancient-b-crownwash.t.webp",
+   "dw": 444,
+   "dh": 268,
+   "tint": "mist",
+   "seq": [
+    0.1,
+    0.7
+   ],
+   "soft": 0.1,
+   "pivot": [
+    4420,
+    560
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "near.h2.wash",
+   "group": "near.h2",
+   "layer": "near",
+   "z": 321,
+   "x": 569.6,
+   "y": 592,
+   "w": 841.6,
+   "h": 240,
+   "d": "near.h2.wash.d.webp",
+   "t": "near.h2.wash.t.webp",
+   "dw": 1052,
+   "dh": 300,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "near.h2.bones",
+   "group": "near.h2",
+   "layer": "near",
+   "z": 322,
+   "x": 918.4,
+   "y": 592,
+   "w": 230.4,
+   "h": 105.6,
+   "d": "near.h2.bones.d.webp",
+   "t": "near.h2.bones.t.webp",
+   "dw": 288,
+   "dh": 132,
+   "tint": "inkSoft",
+   "seq": [
+    0.22,
+    0.88
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "near.h2.moss",
+   "group": "near.h2",
+   "layer": "near",
+   "z": 324,
+   "x": 736,
+   "y": 588.8,
+   "w": 697.6,
+   "h": 198.4,
+   "d": "near.h2.moss.d.webp",
+   "t": "near.h2.moss.t.webp",
+   "dw": 872,
+   "dh": 248,
+   "tint": "moss",
+   "seq": [
+    0.3,
+    0.8
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "ancient-b-leaves",
+   "group": "ancient.canopy",
+   "layer": "near",
+   "z": 324,
+   "x": 4236.8,
+   "y": 262.4,
+   "w": 380.8,
+   "h": 240,
+   "d": "ancient-b-leaves.d.webp",
+   "t": "ancient-b-leaves.t.webp",
+   "dw": 476,
+   "dh": 300,
+   "tint": "mist",
+   "seq": [
+    0.2,
+    0.8
+   ],
+   "soft": 0.1,
+   "pivot": [
+    4420,
+    560
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "near.h2.shade",
+   "group": "near.h2",
+   "layer": "near",
+   "z": 325,
+   "x": 825.6,
+   "y": 521.6,
+   "w": 521.6,
+   "h": 217.6,
+   "d": "near.h2.shade.d.webp",
+   "t": "near.h2.shade.t.webp",
+   "dw": 652,
+   "dh": 272,
+   "tint": "mossDeep",
+   "seq": [
+    0.3,
+    0.75
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.h2.wood",
+   "group": "near.h2",
+   "layer": "near",
+   "z": 326,
+   "x": 838.4,
+   "y": 550.4,
+   "w": 499.2,
+   "h": 201.6,
+   "d": "near.h2.wood.d.webp",
+   "t": "near.h2.wood.t.webp",
+   "dw": 624,
+   "dh": 252,
+   "tint": "ink",
+   "seq": [
+    0.35,
+    0.85
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "ancient-b-leaves-mid",
+   "group": "ancient.canopy",
+   "layer": "near",
+   "z": 326,
+   "x": 4224,
+   "y": 265.6,
+   "w": 390.4,
+   "h": 220.8,
+   "d": "ancient-b-leaves-mid.d.webp",
+   "t": "ancient-b-leaves-mid.t.webp",
+   "dw": 488,
+   "dh": 276,
+   "tint": "mist",
+   "seq": [
+    0.3,
+    0.9
+   ],
+   "soft": 0.1,
+   "pivot": [
+    4420,
+    560
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "near.h2.leaf",
+   "group": "near.h2",
+   "layer": "near",
+   "z": 327,
+   "x": 745.6,
+   "y": 524.8,
+   "w": 601.6,
+   "h": 220.8,
+   "d": "near.h2.leaf.d.webp",
+   "t": "near.h2.leaf.t.webp",
+   "dw": 752,
+   "dh": 276,
+   "tint": "ink",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "ancient-b-leaves-moss",
+   "group": "ancient.canopy",
+   "layer": "near",
+   "z": 327,
+   "x": 4220.8,
+   "y": 275.2,
+   "w": 384,
+   "h": 195.2,
+   "d": "ancient-b-leaves-moss.d.webp",
+   "t": "ancient-b-leaves-moss.t.webp",
+   "dw": 480,
+   "dh": 244,
+   "tint": "mist",
+   "seq": [
+    0.3,
+    0.9
+   ],
+   "soft": 0.1,
+   "pivot": [
+    4420,
+    560
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "ancient-b-leaves-dark",
+   "group": "ancient.canopy",
+   "layer": "near",
+   "z": 328,
+   "x": 4224,
+   "y": 281.6,
+   "w": 390.4,
+   "h": 233.6,
+   "d": "ancient-b-leaves-dark.d.webp",
+   "t": "ancient-b-leaves-dark.t.webp",
+   "dw": 488,
+   "dh": 292,
+   "tint": "mist",
+   "seq": [
+    0.45,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    4420,
+    560
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "near.knoll.wash",
+   "group": "near.knoll",
+   "layer": "near",
+   "z": 331,
+   "x": 2758.4,
+   "y": 617.6,
+   "w": 403.2,
+   "h": 176,
+   "d": "near.knoll.wash.d.webp",
+   "t": "near.knoll.wash.t.webp",
+   "dw": 504,
+   "dh": 220,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "near.knoll.bones",
+   "group": "near.knoll",
+   "layer": "near",
+   "z": 332,
+   "x": 2736,
+   "y": 601.6,
+   "w": 9.6,
+   "h": 9.6,
+   "d": "near.knoll.bones.d.webp",
+   "t": "near.knoll.bones.t.webp",
+   "dw": 12,
+   "dh": 12,
+   "tint": "inkSoft",
+   "seq": [
+    0.22,
+    0.88
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "ancient-b-moss",
+   "group": "ancient.moss",
+   "layer": "near",
+   "z": 332,
+   "x": 4236.8,
+   "y": 288,
+   "w": 361.6,
+   "h": 204.8,
+   "d": "ancient-b-moss.d.webp",
+   "t": "ancient-b-moss.t.webp",
+   "dw": 452,
+   "dh": 256,
+   "tint": "moss",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.2,
+   "pivot": [
+    4420,
+    560
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "near.edge.wash",
+   "group": "near.edge",
+   "layer": "near",
+   "z": 333,
+   "x": 4928,
+   "y": 640,
+   "w": 489.6,
+   "h": 166.4,
+   "d": "near.edge.wash.d.webp",
+   "t": "near.edge.wash.t.webp",
+   "dw": 612,
+   "dh": 208,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.65
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "near.knoll.moss",
+   "group": "near.knoll",
+   "layer": "near",
+   "z": 334,
+   "x": 2803.2,
+   "y": 617.6,
+   "w": 332.8,
+   "h": 134.4,
+   "d": "near.knoll.moss.d.webp",
+   "t": "near.knoll.moss.t.webp",
+   "dw": 416,
+   "dh": 168,
+   "tint": "moss",
+   "seq": [
+    0.3,
+    0.8
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.knoll.shade",
+   "group": "near.knoll",
+   "layer": "near",
+   "z": 335,
+   "x": 2864,
+   "y": 585.6,
+   "w": 176,
+   "h": 70.4,
+   "d": "near.knoll.shade.d.webp",
+   "t": "near.knoll.shade.t.webp",
+   "dw": 220,
+   "dh": 88,
+   "tint": "mossDeep",
+   "seq": [
+    0.3,
+    0.75
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.knoll.wood",
+   "group": "near.knoll",
+   "layer": "near",
+   "z": 336,
+   "x": 2873.6,
+   "y": 598.4,
+   "w": 153.6,
+   "h": 70.4,
+   "d": "near.knoll.wood.d.webp",
+   "t": "near.knoll.wood.t.webp",
+   "dw": 192,
+   "dh": 88,
+   "tint": "ink",
+   "seq": [
+    0.35,
+    0.85
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.edge.moss",
+   "group": "near.edge",
+   "layer": "near",
+   "z": 336,
+   "x": 4937.6,
+   "y": 646.4,
+   "w": 454.4,
+   "h": 140.8,
+   "d": "near.edge.moss.d.webp",
+   "t": "near.edge.moss.t.webp",
+   "dw": 568,
+   "dh": 176,
+   "tint": "moss",
+   "seq": [
+    0.3,
+    0.8
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.knoll.leaf",
+   "group": "near.knoll",
+   "layer": "near",
+   "z": 337,
+   "x": 2838.4,
+   "y": 585.6,
+   "w": 236.8,
+   "h": 118.4,
+   "d": "near.knoll.leaf.d.webp",
+   "t": "near.knoll.leaf.t.webp",
+   "dw": 296,
+   "dh": 148,
+   "tint": "ink",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.edge.shade",
+   "group": "near.edge",
+   "layer": "near",
+   "z": 337,
+   "x": 5008,
+   "y": 601.6,
+   "w": 329.6,
+   "h": 92.8,
+   "d": "near.edge.shade.d.webp",
+   "t": "near.edge.shade.t.webp",
+   "dw": 412,
+   "dh": 116,
+   "tint": "mossDeep",
+   "seq": [
+    0.3,
+    0.75
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.edge.wood",
+   "group": "near.edge",
+   "layer": "near",
+   "z": 338,
+   "x": 5024,
+   "y": 624,
+   "w": 297.6,
+   "h": 102.4,
+   "d": "near.edge.wood.d.webp",
+   "t": "near.edge.wood.t.webp",
+   "dw": 372,
+   "dh": 128,
+   "tint": "ink",
+   "seq": [
+    0.35,
+    0.85
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near.edge.leaf",
+   "group": "near.edge",
+   "layer": "near",
+   "z": 339,
+   "x": 5001.6,
+   "y": 601.6,
+   "w": 371.2,
+   "h": 156.8,
+   "d": "near.edge.leaf.d.webp",
+   "t": "near.edge.leaf.t.webp",
+   "dw": 464,
+   "dh": 196,
+   "tint": "ink",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "craft-house-knock",
+   "group": "craft.house",
+   "layer": "near",
+   "z": 344,
+   "x": 5373.333333333333,
+   "y": 613.3333333333334,
+   "w": 266.6666666666667,
+   "h": 162.66666666666666,
+   "d": "craft-house-knock.d.webp",
+   "t": "craft-house-knock.t.webp",
+   "dw": 400,
+   "dh": 244,
+   "tint": "paper",
+   "seq": [
+    0,
+    0.6
+   ],
+   "soft": 0.15,
+   "blend": "knock"
+  },
+  {
+   "id": "craft-house-wash",
+   "group": "craft.house",
+   "layer": "near",
+   "z": 345,
+   "x": 5392,
+   "y": 629.3333333333334,
+   "w": 237.33333333333334,
+   "h": 141.33333333333334,
+   "d": "craft-house-wash.d.webp",
+   "t": "craft-house-wash.t.webp",
+   "dw": 356,
+   "dh": 212,
+   "tint": "mist",
+   "seq": [
+    0,
+    0.75
+   ],
+   "soft": 0.15
+  },
+  {
+   "id": "craft-house-line",
+   "group": "craft.house",
+   "layer": "near",
+   "z": 346,
+   "x": 5378.666666666667,
+   "y": 629.3333333333334,
+   "w": 274.6666666666667,
+   "h": 141.33333333333334,
+   "d": "craft-house-line.d.webp",
+   "t": "craft-house-line.t.webp",
+   "dw": 412,
+   "dh": 212,
+   "tint": "inkSoft",
+   "seq": [
+    0.15,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.g1.wash",
+   "group": "ground.g1",
+   "layer": "main",
+   "z": 388,
+   "x": 224,
+   "y": 725.3333333333334,
+   "w": 1738.6666666666667,
+   "h": 245.33333333333334,
+   "d": "ground.g1.wash.d.webp",
+   "t": "ground.g1.wash.t.webp",
+   "dw": 1304,
+   "dh": 184,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.78
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.g2.wash",
+   "group": "ground.g2",
+   "layer": "main",
+   "z": 388,
+   "x": 1312,
+   "y": 693.3333333333334,
+   "w": 1701.3333333333333,
+   "h": 256,
+   "d": "ground.g2.wash.d.webp",
+   "t": "ground.g2.wash.t.webp",
+   "dw": 1276,
+   "dh": 192,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.78
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.g3.wash",
+   "group": "ground.g3",
+   "layer": "main",
+   "z": 388,
+   "x": 2576,
+   "y": 688,
+   "w": 1445.3333333333333,
+   "h": 277.3333333333333,
+   "d": "ground.g3.wash.d.webp",
+   "t": "ground.g3.wash.t.webp",
+   "dw": 1084,
+   "dh": 208,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.78
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.g4.wash",
+   "group": "ground.g4",
+   "layer": "main",
+   "z": 388,
+   "x": 3701.3333333333335,
+   "y": 730.6666666666666,
+   "w": 1301.3333333333333,
+   "h": 229.33333333333334,
+   "d": "ground.g4.wash.d.webp",
+   "t": "ground.g4.wash.t.webp",
+   "dw": 976,
+   "dh": 172,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.78
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.g5.wash",
+   "group": "ground.g5",
+   "layer": "main",
+   "z": 388,
+   "x": 4960,
+   "y": 725.3333333333334,
+   "w": 1392,
+   "h": 234.66666666666666,
+   "d": "ground.g5.wash.d.webp",
+   "t": "ground.g5.wash.t.webp",
+   "dw": 1044,
+   "dh": 176,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.78
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.g6.wash",
+   "group": "ground.g6",
+   "layer": "main",
+   "z": 388,
+   "x": 6037.333333333333,
+   "y": 730.6666666666666,
+   "w": 1258.6666666666667,
+   "h": 234.66666666666666,
+   "d": "ground.g6.wash.d.webp",
+   "t": "ground.g6.wash.t.webp",
+   "dw": 944,
+   "dh": 176,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.78
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.g7.wash",
+   "group": "ground.g7",
+   "layer": "main",
+   "z": 388,
+   "x": 7205.333333333333,
+   "y": 720,
+   "w": 597.3333333333334,
+   "h": 240,
+   "d": "ground.g7.wash.d.webp",
+   "t": "ground.g7.wash.t.webp",
+   "dw": 448,
+   "dh": 180,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.78
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.tea.wash",
+   "group": "ground.tea",
+   "layer": "main",
+   "z": 388.5,
+   "x": 2613.3333333333335,
+   "y": 656,
+   "w": 522.6666666666666,
+   "h": 149.33333333333334,
+   "d": "ground.tea.wash.d.webp",
+   "t": "ground.tea.wash.t.webp",
+   "dw": 392,
+   "dh": 112,
+   "tint": "moss",
+   "seq": [
+    0,
+    0.7
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "ground.tea.leaf",
+   "group": "ground.tea",
+   "layer": "main",
+   "z": 389,
+   "x": 2620,
+   "y": 664,
+   "w": 424,
+   "h": 128,
+   "d": "ground.tea.leaf.d.webp",
+   "t": "ground.tea.leaf.t.webp",
+   "dw": 424,
+   "dh": 128,
+   "tint": "mossDeep",
+   "seq": [
+    0.25,
+    0.9
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "ground.tea.line",
+   "group": "ground.tea",
+   "layer": "main",
+   "z": 389.5,
+   "x": 2605.3333333333335,
+   "y": 664,
+   "w": 501.3333333333333,
+   "h": 141.33333333333334,
+   "d": "ground.tea.line.d.webp",
+   "t": "ground.tea.line.t.webp",
+   "dw": 752,
+   "dh": 212,
+   "tint": "inkSoft",
+   "seq": [
+    0.15,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "ground.path.wash",
+   "group": "ground.path",
+   "layer": "main",
+   "z": 389.8,
+   "x": 4960,
+   "y": 778.6666666666666,
+   "w": 592,
+   "h": 197.33333333333334,
+   "d": "ground.path.wash.d.webp",
+   "t": "ground.path.wash.t.webp",
+   "dw": 444,
+   "dh": 148,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.8
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "ground.g1.line~0",
+   "group": "ground.g1",
+   "layer": "main",
+   "z": 391,
+   "x": 242.66666666666666,
+   "y": 733.3333333333334,
+   "w": 840,
+   "h": 221.33333333333334,
+   "d": "ground.g1.line~0.d.webp",
+   "t": "ground.g1.line~0.t.webp",
+   "dw": 1260,
+   "dh": 332,
+   "tint": "ink",
+   "seq": [
+    0.18,
+    1
+   ],
+   "soft": 0.08,
+   "seam": true
+  },
+  {
+   "id": "ground.g1.line~1",
+   "group": "ground.g1",
+   "layer": "main",
+   "z": 391,
+   "x": 1082.6666666666667,
+   "y": 733.3333333333334,
+   "w": 837.3333333333334,
+   "h": 221.33333333333334,
+   "d": "ground.g1.line~1.d.webp",
+   "t": "ground.g1.line~1.t.webp",
+   "dw": 1256,
+   "dh": 332,
+   "tint": "ink",
+   "seq": [
+    0.18,
+    1
+   ],
+   "soft": 0.08,
+   "seam": true
+  },
+  {
+   "id": "ground.g2.line~0",
+   "group": "ground.g2",
+   "layer": "main",
+   "z": 391,
+   "x": 1288,
+   "y": 693.3333333333334,
+   "w": 856,
+   "h": 213.33333333333334,
+   "d": "ground.g2.line~0.d.webp",
+   "t": "ground.g2.line~0.t.webp",
+   "dw": 1284,
+   "dh": 320,
+   "tint": "ink",
+   "seq": [
+    0.18,
+    1
+   ],
+   "soft": 0.08,
+   "seam": true
+  },
+  {
+   "id": "ground.g2.line~1",
+   "group": "ground.g2",
+   "layer": "main",
+   "z": 391,
+   "x": 2144,
+   "y": 693.3333333333334,
+   "w": 856,
+   "h": 213.33333333333334,
+   "d": "ground.g2.line~1.d.webp",
+   "t": "ground.g2.line~1.t.webp",
+   "dw": 1284,
+   "dh": 320,
+   "tint": "ink",
+   "seq": [
+    0.18,
+    1
+   ],
+   "soft": 0.08,
+   "seam": true
+  },
+  {
+   "id": "ground.g3.line",
+   "group": "ground.g3",
+   "layer": "main",
+   "z": 391,
+   "x": 2562.6666666666665,
+   "y": 693.3333333333334,
+   "w": 1256,
+   "h": 226.66666666666666,
+   "d": "ground.g3.line.d.webp",
+   "t": "ground.g3.line.t.webp",
+   "dw": 1884,
+   "dh": 340,
+   "tint": "ink",
+   "seq": [
+    0.18,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.g4.line",
+   "group": "ground.g4",
+   "layer": "main",
+   "z": 391,
+   "x": 3712,
+   "y": 722.6666666666666,
+   "w": 1288,
+   "h": 208,
+   "d": "ground.g4.line.d.webp",
+   "t": "ground.g4.line.t.webp",
+   "dw": 1932,
+   "dh": 312,
+   "tint": "ink",
+   "seq": [
+    0.18,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.g5.line",
+   "group": "ground.g5",
+   "layer": "main",
+   "z": 391,
+   "x": 4978.666666666667,
+   "y": 733.3333333333334,
+   "w": 1165.3333333333333,
+   "h": 224,
+   "d": "ground.g5.line.d.webp",
+   "t": "ground.g5.line.t.webp",
+   "dw": 1748,
+   "dh": 336,
+   "tint": "ink",
+   "seq": [
+    0.18,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.g6.line",
+   "group": "ground.g6",
+   "layer": "main",
+   "z": 391,
+   "x": 6053.333333333333,
+   "y": 712,
+   "w": 1232,
+   "h": 232,
+   "d": "ground.g6.line.d.webp",
+   "t": "ground.g6.line.t.webp",
+   "dw": 1848,
+   "dh": 348,
+   "tint": "ink",
+   "seq": [
+    0.18,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.g7.line",
+   "group": "ground.g7",
+   "layer": "main",
+   "z": 391,
+   "x": 7224,
+   "y": 722.6666666666666,
+   "w": 541.3333333333334,
+   "h": 205.33333333333334,
+   "d": "ground.g7.line.d.webp",
+   "t": "ground.g7.line.t.webp",
+   "dw": 812,
+   "dh": 308,
+   "tint": "ink",
+   "seq": [
+    0.18,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ground.rock1.paper",
+   "group": "ground.rock1",
+   "layer": "main",
+   "z": 392,
+   "x": 501.3333333333333,
+   "y": 784,
+   "w": 144,
+   "h": 80,
+   "d": "ground.rock1.paper.d.webp",
+   "t": "ground.rock1.paper.t.webp",
+   "dw": 108,
+   "dh": 60,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "ground.rock2.paper",
+   "group": "ground.rock2",
+   "layer": "main",
+   "z": 392,
+   "x": 1141.3333333333333,
+   "y": 778.6666666666666,
+   "w": 117.33333333333333,
+   "h": 53.333333333333336,
+   "d": "ground.rock2.paper.d.webp",
+   "t": "ground.rock2.paper.t.webp",
+   "dw": 88,
+   "dh": 40,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "ground.rock3.paper",
+   "group": "ground.rock3",
+   "layer": "main",
+   "z": 392,
+   "x": 1482.6666666666667,
+   "y": 709.3333333333334,
+   "w": 240,
+   "h": 106.66666666666667,
+   "d": "ground.rock3.paper.d.webp",
+   "t": "ground.rock3.paper.t.webp",
+   "dw": 180,
+   "dh": 80,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "ground.rock4.paper",
+   "group": "ground.rock4",
+   "layer": "main",
+   "z": 392,
+   "x": 1856,
+   "y": 800,
+   "w": 117.33333333333333,
+   "h": 74.66666666666667,
+   "d": "ground.rock4.paper.d.webp",
+   "t": "ground.rock4.paper.t.webp",
+   "dw": 88,
+   "dh": 56,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "ground.rock5.paper",
+   "group": "ground.rock5",
+   "layer": "main",
+   "z": 392,
+   "x": 3152,
+   "y": 730.6666666666666,
+   "w": 192,
+   "h": 85.33333333333333,
+   "d": "ground.rock5.paper.d.webp",
+   "t": "ground.rock5.paper.t.webp",
+   "dw": 144,
+   "dh": 64,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "ground.rock6.paper",
+   "group": "ground.rock6",
+   "layer": "main",
+   "z": 392,
+   "x": 4176,
+   "y": 746.6666666666666,
+   "w": 128,
+   "h": 58.666666666666664,
+   "d": "ground.rock6.paper.d.webp",
+   "t": "ground.rock6.paper.t.webp",
+   "dw": 96,
+   "dh": 44,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "ground.rock7.paper",
+   "group": "ground.rock7",
+   "layer": "main",
+   "z": 392,
+   "x": 5077.333333333333,
+   "y": 784,
+   "w": 85.33333333333333,
+   "h": 58.666666666666664,
+   "d": "ground.rock7.paper.d.webp",
+   "t": "ground.rock7.paper.t.webp",
+   "dw": 64,
+   "dh": 44,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "ground.rock8.paper",
+   "group": "ground.rock8",
+   "layer": "main",
+   "z": 392,
+   "x": 6309.333333333333,
+   "y": 752,
+   "w": 224,
+   "h": 74.66666666666667,
+   "d": "ground.rock8.paper.d.webp",
+   "t": "ground.rock8.paper.t.webp",
+   "dw": 168,
+   "dh": 56,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "ground.rock9.paper",
+   "group": "ground.rock9",
+   "layer": "main",
+   "z": 392,
+   "x": 6789.333333333333,
+   "y": 805.3333333333334,
+   "w": 90.66666666666667,
+   "h": 64,
+   "d": "ground.rock9.paper.d.webp",
+   "t": "ground.rock9.paper.t.webp",
+   "dw": 68,
+   "dh": 48,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "ground.rock10.paper",
+   "group": "ground.rock10",
+   "layer": "main",
+   "z": 392,
+   "x": 7381.333333333333,
+   "y": 746.6666666666666,
+   "w": 160,
+   "h": 85.33333333333333,
+   "d": "ground.rock10.paper.d.webp",
+   "t": "ground.rock10.paper.t.webp",
+   "dw": 120,
+   "dh": 64,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "ground.path.line",
+   "group": "ground.path",
+   "layer": "main",
+   "z": 392,
+   "x": 5029.333333333333,
+   "y": 786.6666666666666,
+   "w": 509.3333333333333,
+   "h": 168,
+   "d": "ground.path.line.d.webp",
+   "t": "ground.path.line.t.webp",
+   "dw": 764,
+   "dh": 252,
+   "tint": "inkSoft",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "ground.rock1.tone",
+   "group": "ground.rock1",
+   "layer": "main",
+   "z": 392.4,
+   "x": 504,
+   "y": 788,
+   "w": 136,
+   "h": 72,
+   "d": "ground.rock1.tone.d.webp",
+   "t": "ground.rock1.tone.t.webp",
+   "dw": 136,
+   "dh": 72,
+   "tint": "inkSoft",
+   "seq": [
+    0.1,
+    0.7
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock2.tone",
+   "group": "ground.rock2",
+   "layer": "main",
+   "z": 392.4,
+   "x": 1148,
+   "y": 784,
+   "w": 104,
+   "h": 44,
+   "d": "ground.rock2.tone.d.webp",
+   "t": "ground.rock2.tone.t.webp",
+   "dw": 104,
+   "dh": 44,
+   "tint": "inkSoft",
+   "seq": [
+    0.1,
+    0.7
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock3.tone",
+   "group": "ground.rock3",
+   "layer": "main",
+   "z": 392.4,
+   "x": 1488,
+   "y": 716,
+   "w": 228,
+   "h": 96,
+   "d": "ground.rock3.tone.d.webp",
+   "t": "ground.rock3.tone.t.webp",
+   "dw": 228,
+   "dh": 96,
+   "tint": "inkSoft",
+   "seq": [
+    0.1,
+    0.7
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock4.tone",
+   "group": "ground.rock4",
+   "layer": "main",
+   "z": 392.4,
+   "x": 1860,
+   "y": 804,
+   "w": 108,
+   "h": 68,
+   "d": "ground.rock4.tone.d.webp",
+   "t": "ground.rock4.tone.t.webp",
+   "dw": 108,
+   "dh": 68,
+   "tint": "inkSoft",
+   "seq": [
+    0.1,
+    0.7
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock5.tone",
+   "group": "ground.rock5",
+   "layer": "main",
+   "z": 392.4,
+   "x": 3156,
+   "y": 732,
+   "w": 184,
+   "h": 80,
+   "d": "ground.rock5.tone.d.webp",
+   "t": "ground.rock5.tone.t.webp",
+   "dw": 184,
+   "dh": 80,
+   "tint": "inkSoft",
+   "seq": [
+    0.1,
+    0.7
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock6.tone",
+   "group": "ground.rock6",
+   "layer": "main",
+   "z": 392.4,
+   "x": 4176,
+   "y": 748,
+   "w": 124,
+   "h": 56,
+   "d": "ground.rock6.tone.d.webp",
+   "t": "ground.rock6.tone.t.webp",
+   "dw": 124,
+   "dh": 56,
+   "tint": "inkSoft",
+   "seq": [
+    0.1,
+    0.7
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock7.tone",
+   "group": "ground.rock7",
+   "layer": "main",
+   "z": 392.4,
+   "x": 5080,
+   "y": 788,
+   "w": 80,
+   "h": 52,
+   "d": "ground.rock7.tone.d.webp",
+   "t": "ground.rock7.tone.t.webp",
+   "dw": 80,
+   "dh": 52,
+   "tint": "inkSoft",
+   "seq": [
+    0.1,
+    0.7
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock8.tone",
+   "group": "ground.rock8",
+   "layer": "main",
+   "z": 392.4,
+   "x": 6312,
+   "y": 756,
+   "w": 216,
+   "h": 68,
+   "d": "ground.rock8.tone.d.webp",
+   "t": "ground.rock8.tone.t.webp",
+   "dw": 216,
+   "dh": 68,
+   "tint": "inkSoft",
+   "seq": [
+    0.1,
+    0.7
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock9.tone",
+   "group": "ground.rock9",
+   "layer": "main",
+   "z": 392.4,
+   "x": 6792,
+   "y": 812,
+   "w": 84,
+   "h": 52,
+   "d": "ground.rock9.tone.d.webp",
+   "t": "ground.rock9.tone.t.webp",
+   "dw": 84,
+   "dh": 52,
+   "tint": "inkSoft",
+   "seq": [
+    0.1,
+    0.7
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock10.tone",
+   "group": "ground.rock10",
+   "layer": "main",
+   "z": 392.4,
+   "x": 7388,
+   "y": 752,
+   "w": 148,
+   "h": 76,
+   "d": "ground.rock10.tone.d.webp",
+   "t": "ground.rock10.tone.t.webp",
+   "dw": 148,
+   "dh": 76,
+   "tint": "inkSoft",
+   "seq": [
+    0.1,
+    0.7
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock1.moss",
+   "group": "ground.rock1",
+   "layer": "main",
+   "z": 392.6,
+   "x": 538.6666666666666,
+   "y": 794.6666666666666,
+   "w": 53.333333333333336,
+   "h": 42.666666666666664,
+   "d": "ground.rock1.moss.d.webp",
+   "t": "ground.rock1.moss.t.webp",
+   "dw": 40,
+   "dh": 32,
+   "tint": "mossDeep",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock3.moss",
+   "group": "ground.rock3",
+   "layer": "main",
+   "z": 392.6,
+   "x": 1509.3333333333333,
+   "y": 725.3333333333334,
+   "w": 112,
+   "h": 74.66666666666667,
+   "d": "ground.rock3.moss.d.webp",
+   "t": "ground.rock3.moss.t.webp",
+   "dw": 84,
+   "dh": 56,
+   "tint": "mossDeep",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock4.moss",
+   "group": "ground.rock4",
+   "layer": "main",
+   "z": 392.6,
+   "x": 1893.3333333333333,
+   "y": 810.6666666666666,
+   "w": 74.66666666666667,
+   "h": 42.666666666666664,
+   "d": "ground.rock4.moss.d.webp",
+   "t": "ground.rock4.moss.t.webp",
+   "dw": 56,
+   "dh": 32,
+   "tint": "mossDeep",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock5.moss",
+   "group": "ground.rock5",
+   "layer": "main",
+   "z": 392.6,
+   "x": 3200,
+   "y": 752,
+   "w": 90.66666666666667,
+   "h": 37.333333333333336,
+   "d": "ground.rock5.moss.d.webp",
+   "t": "ground.rock5.moss.t.webp",
+   "dw": 68,
+   "dh": 28,
+   "tint": "mossDeep",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock6.moss",
+   "group": "ground.rock6",
+   "layer": "main",
+   "z": 392.6,
+   "x": 4202.666666666667,
+   "y": 752,
+   "w": 64,
+   "h": 37.333333333333336,
+   "d": "ground.rock6.moss.d.webp",
+   "t": "ground.rock6.moss.t.webp",
+   "dw": 48,
+   "dh": 28,
+   "tint": "mossDeep",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock8.moss",
+   "group": "ground.rock8",
+   "layer": "main",
+   "z": 392.6,
+   "x": 6336,
+   "y": 757.3333333333334,
+   "w": 117.33333333333333,
+   "h": 64,
+   "d": "ground.rock8.moss.d.webp",
+   "t": "ground.rock8.moss.t.webp",
+   "dw": 88,
+   "dh": 48,
+   "tint": "mossDeep",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock10.moss",
+   "group": "ground.rock10",
+   "layer": "main",
+   "z": 392.6,
+   "x": 7402.666666666667,
+   "y": 757.3333333333334,
+   "w": 74.66666666666667,
+   "h": 53.333333333333336,
+   "d": "ground.rock10.moss.d.webp",
+   "t": "ground.rock10.moss.t.webp",
+   "dw": 56,
+   "dh": 40,
+   "tint": "mossDeep",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock1.line",
+   "group": "ground.rock1",
+   "layer": "main",
+   "z": 393,
+   "x": 506.6666666666667,
+   "y": 792,
+   "w": 130.66666666666666,
+   "h": 64,
+   "d": "ground.rock1.line.d.webp",
+   "t": "ground.rock1.line.t.webp",
+   "dw": 196,
+   "dh": 96,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock2.line",
+   "group": "ground.rock2",
+   "layer": "main",
+   "z": 393,
+   "x": 1152,
+   "y": 786.6666666666666,
+   "w": 98.66666666666667,
+   "h": 34.666666666666664,
+   "d": "ground.rock2.line.d.webp",
+   "t": "ground.rock2.line.t.webp",
+   "dw": 148,
+   "dh": 52,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock3.line",
+   "group": "ground.rock3",
+   "layer": "main",
+   "z": 393,
+   "x": 1493.3333333333333,
+   "y": 720,
+   "w": 221.33333333333334,
+   "h": 88,
+   "d": "ground.rock3.line.d.webp",
+   "t": "ground.rock3.line.t.webp",
+   "dw": 332,
+   "dh": 132,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock4.line",
+   "group": "ground.rock4",
+   "layer": "main",
+   "z": 393,
+   "x": 1861.3333333333333,
+   "y": 808,
+   "w": 109.33333333333333,
+   "h": 58.666666666666664,
+   "d": "ground.rock4.line.d.webp",
+   "t": "ground.rock4.line.t.webp",
+   "dw": 164,
+   "dh": 88,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock5.line",
+   "group": "ground.rock5",
+   "layer": "main",
+   "z": 393,
+   "x": 3157.3333333333335,
+   "y": 733.3333333333334,
+   "w": 178.66666666666666,
+   "h": 74.66666666666667,
+   "d": "ground.rock5.line.d.webp",
+   "t": "ground.rock5.line.t.webp",
+   "dw": 268,
+   "dh": 112,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock6.line",
+   "group": "ground.rock6",
+   "layer": "main",
+   "z": 393,
+   "x": 4181.333333333333,
+   "y": 754.6666666666666,
+   "w": 117.33333333333333,
+   "h": 42.666666666666664,
+   "d": "ground.rock6.line.d.webp",
+   "t": "ground.rock6.line.t.webp",
+   "dw": 176,
+   "dh": 64,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock7.line",
+   "group": "ground.rock7",
+   "layer": "main",
+   "z": 393,
+   "x": 5080,
+   "y": 792,
+   "w": 74.66666666666667,
+   "h": 45.333333333333336,
+   "d": "ground.rock7.line.d.webp",
+   "t": "ground.rock7.line.t.webp",
+   "dw": 112,
+   "dh": 68,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock8.line",
+   "group": "ground.rock8",
+   "layer": "main",
+   "z": 393,
+   "x": 6314.666666666667,
+   "y": 760,
+   "w": 210.66666666666666,
+   "h": 61.333333333333336,
+   "d": "ground.rock8.line.d.webp",
+   "t": "ground.rock8.line.t.webp",
+   "dw": 316,
+   "dh": 92,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock9.line",
+   "group": "ground.rock9",
+   "layer": "main",
+   "z": 393,
+   "x": 6789.333333333333,
+   "y": 816,
+   "w": 82.66666666666667,
+   "h": 42.666666666666664,
+   "d": "ground.rock9.line.d.webp",
+   "t": "ground.rock9.line.t.webp",
+   "dw": 124,
+   "dh": 64,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "ground.rock10.line",
+   "group": "ground.rock10",
+   "layer": "main",
+   "z": 393,
+   "x": 7389.333333333333,
+   "y": 757.3333333333334,
+   "w": 141.33333333333334,
+   "h": 69.33333333333333,
+   "d": "ground.rock10.line.d.webp",
+   "t": "ground.rock10.line.t.webp",
+   "dw": 212,
+   "dh": 104,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "people-tree-stand-knock",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 397,
+   "x": 4640,
+   "y": 540,
+   "w": 256,
+   "h": 102,
+   "d": "people-tree-stand-knock.d.webp",
+   "t": "people-tree-stand-knock.t.webp",
+   "dw": 512,
+   "dh": 204,
+   "tint": "ink",
+   "seq": [
+    0.34,
+    0.54
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "people-tree-limb-knock",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 397,
+   "x": 4548,
+   "y": 288,
+   "w": 348,
+   "h": 356,
+   "d": "people-tree-limb-knock.d.webp",
+   "t": "people-tree-limb-knock.t.webp",
+   "dw": 696,
+   "dh": 712,
+   "tint": "ink",
+   "seq": [
+    0.35,
+    0.6
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "ancient-a-limb-knock",
+   "group": "ancient.branch",
+   "layer": "main",
+   "z": 397,
+   "x": 3526,
+   "y": 112,
+   "w": 552,
+   "h": 516,
+   "d": "ancient-a-limb-knock.d.webp",
+   "t": "ancient-a-limb-knock.t.webp",
+   "dw": 1104,
+   "dh": 1032,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.72
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "tree-crown~s4-trunk-knock",
+   "group": "tree.s4",
+   "layer": "main",
+   "z": 398,
+   "x": 2281.3333333333335,
+   "y": 662.6666666666666,
+   "w": 34.666666666666664,
+   "h": 122.66666666666667,
+   "d": "tree-crown~s4-trunk-knock.d.webp",
+   "t": "tree-crown~s4-trunk-knock.t.webp",
+   "dw": 104,
+   "dh": 368,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.2
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35,
+   "blend": "knock"
+  },
+  {
+   "id": "people-tree-rock-knock",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 398,
+   "x": 4548,
+   "y": 744,
+   "w": 226,
+   "h": 74,
+   "d": "people-tree-rock-knock.d.webp",
+   "t": "people-tree-rock-knock.t.webp",
+   "dw": 452,
+   "dh": 148,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.15
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "ancient-rock-knock",
+   "group": "ancient.rock",
+   "layer": "main",
+   "z": 398,
+   "x": 3538,
+   "y": 656,
+   "w": 744,
+   "h": 186,
+   "d": "ancient-rock-knock.d.webp",
+   "t": "ancient-rock-knock.t.webp",
+   "dw": 1488,
+   "dh": 372,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.55
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "seed-soil-wash",
+   "group": "seed.soil",
+   "layer": "main",
+   "z": 401,
+   "x": 2054.6666666666665,
+   "y": 768,
+   "w": 486.6666666666667,
+   "h": 214.66666666666666,
+   "d": "seed-soil-wash.d.webp",
+   "t": "seed-soil-wash.t.webp",
+   "dw": 1460,
+   "dh": 644,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.7
+   ],
+   "soft": 0.2
+  },
+  {
+   "id": "tree-crown~s2-stem-wash",
+   "group": "tree.s2",
+   "layer": "main",
+   "z": 402,
+   "x": 2285.3333333333335,
+   "y": 664,
+   "w": 28,
+   "h": 121.33333333333333,
+   "d": "tree-crown~s2-stem-wash.d.webp",
+   "t": "tree-crown~s2-stem-wash.t.webp",
+   "dw": 84,
+   "dh": 364,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.14,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "seed-soil-damp",
+   "group": "seed.soil",
+   "layer": "main",
+   "z": 402,
+   "x": 2058.6666666666665,
+   "y": 768,
+   "w": 512,
+   "h": 70.66666666666667,
+   "d": "seed-soil-damp.d.webp",
+   "t": "seed-soil-damp.t.webp",
+   "dw": 1536,
+   "dh": 212,
+   "tint": "ink",
+   "seq": [
+    0.12,
+    0.8
+   ],
+   "soft": 0.2
+  },
+  {
+   "id": "people-tree-rock-wash",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 402,
+   "x": 4592,
+   "y": 756,
+   "w": 182,
+   "h": 62,
+   "d": "people-tree-rock-wash.d.webp",
+   "t": "people-tree-rock-wash.t.webp",
+   "dw": 364,
+   "dh": 124,
+   "tint": "ink",
+   "seq": [
+    0.02,
+    0.2
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-rock-wash",
+   "group": "ancient.rock",
+   "layer": "main",
+   "z": 402,
+   "x": 3564,
+   "y": 668,
+   "w": 718,
+   "h": 170,
+   "d": "ancient-rock-wash.d.webp",
+   "t": "ancient-rock-wash.t.webp",
+   "dw": 1436,
+   "dh": 340,
+   "tint": "ink",
+   "seq": [
+    0.12,
+    0.8
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "tree-crown~s3-trunk-wash",
+   "group": "tree.s3",
+   "layer": "main",
+   "z": 403,
+   "x": 2281.3333333333335,
+   "y": 661.3333333333334,
+   "w": 36,
+   "h": 126.66666666666667,
+   "d": "tree-crown~s3-trunk-wash.d.webp",
+   "t": "tree-crown~s3-trunk-wash.t.webp",
+   "dw": 108,
+   "dh": 380,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.3
+   ],
+   "soft": 0.14,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "seed-soil-pools",
+   "group": "seed.soil",
+   "layer": "main",
+   "z": 403,
+   "x": 2122.6666666666665,
+   "y": 772,
+   "w": 365.3333333333333,
+   "h": 156,
+   "d": "seed-soil-pools.d.webp",
+   "t": "seed-soil-pools.t.webp",
+   "dw": 1096,
+   "dh": 468,
+   "tint": "ink",
+   "seq": [
+    0.15,
+    0.85
+   ],
+   "soft": 0.2
+  },
+  {
+   "id": "tree-crown~s4-trunk-wash",
+   "group": "tree.s4",
+   "layer": "main",
+   "z": 403.5,
+   "x": 2277.3333333333335,
+   "y": 661.3333333333334,
+   "w": 44,
+   "h": 125.33333333333333,
+   "d": "tree-crown~s4-trunk-wash.d.webp",
+   "t": "tree-crown~s4-trunk-wash.t.webp",
+   "dw": 132,
+   "dh": 376,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.3
+   ],
+   "soft": 0.14,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "people-tree-rock-lines",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 404,
+   "x": 4548,
+   "y": 744,
+   "w": 238,
+   "h": 84,
+   "d": "people-tree-rock-lines.d.webp",
+   "t": "people-tree-rock-lines.t.webp",
+   "dw": 476,
+   "dh": 168,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.22
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-rock-lines",
+   "group": "ancient.rock",
+   "layer": "main",
+   "z": 404,
+   "x": 3540,
+   "y": 650,
+   "w": 740,
+   "h": 198,
+   "d": "ancient-rock-lines.d.webp",
+   "t": "ancient-rock-lines.t.webp",
+   "dw": 1480,
+   "dh": 396,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "tree-s4-damp",
+   "group": "tree.s4",
+   "layer": "main",
+   "z": 404.8,
+   "x": 2148,
+   "y": 774.6666666666666,
+   "w": 284,
+   "h": 156,
+   "d": "tree-s4-damp.d.webp",
+   "t": "tree-s4-damp.t.webp",
+   "dw": 852,
+   "dh": 468,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.6
+   ],
+   "soft": 0.25
+  },
+  {
+   "id": "ancient-rock-grass",
+   "group": "ancient.rock",
+   "layer": "main",
+   "z": 406,
+   "x": 3528,
+   "y": 762,
+   "w": 790,
+   "h": 88,
+   "d": "ancient-rock-grass.d.webp",
+   "t": "ancient-rock-grass.t.webp",
+   "dw": 1580,
+   "dh": 176,
+   "tint": "ink",
+   "seq": [
+    0.35,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-tree-root-knock",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 407,
+   "x": 4568,
+   "y": 720,
+   "w": 176,
+   "h": 78,
+   "d": "people-tree-root-knock.d.webp",
+   "t": "people-tree-root-knock.t.webp",
+   "dw": 352,
+   "dh": 156,
+   "tint": "ink",
+   "seq": [
+    0.03,
+    0.2
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "people-tree-trunk-knock",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 407,
+   "x": 4590,
+   "y": 568,
+   "w": 124,
+   "h": 222,
+   "d": "people-tree-trunk-knock.d.webp",
+   "t": "people-tree-trunk-knock.t.webp",
+   "dw": 248,
+   "dh": 444,
+   "tint": "ink",
+   "seq": [
+    0.04,
+    0.32
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "ancient-root-knock",
+   "group": "ancient.root",
+   "layer": "main",
+   "z": 407,
+   "x": 3644,
+   "y": 694,
+   "w": 404,
+   "h": 126,
+   "d": "ancient-root-knock.d.webp",
+   "t": "ancient-root-knock.t.webp",
+   "dw": 808,
+   "dh": 252,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.8
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "ancient-a-trunk-knock",
+   "group": "ancient.trunk",
+   "layer": "main",
+   "z": 407,
+   "x": 3672,
+   "y": 400,
+   "w": 304,
+   "h": 376,
+   "d": "ancient-a-trunk-knock.d.webp",
+   "t": "ancient-a-trunk-knock.t.webp",
+   "dw": 608,
+   "dh": 752,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.66
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "people-tree-root-wash",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 408,
+   "x": 4570,
+   "y": 722,
+   "w": 172,
+   "h": 76,
+   "d": "people-tree-root-wash.d.webp",
+   "t": "people-tree-root-wash.t.webp",
+   "dw": 344,
+   "dh": 152,
+   "tint": "ink",
+   "seq": [
+    0.05,
+    0.24
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-tree-root-lines",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 408,
+   "x": 4576,
+   "y": 730,
+   "w": 162,
+   "h": 62,
+   "d": "people-tree-root-lines.d.webp",
+   "t": "people-tree-root-lines.t.webp",
+   "dw": 324,
+   "dh": 124,
+   "tint": "ink",
+   "seq": [
+    0.04,
+    0.22
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-root-wash",
+   "group": "ancient.root",
+   "layer": "main",
+   "z": 408,
+   "x": 3644,
+   "y": 696,
+   "w": 400,
+   "h": 124,
+   "d": "ancient-root-wash.d.webp",
+   "t": "ancient-root-wash.t.webp",
+   "dw": 800,
+   "dh": 248,
+   "tint": "ink",
+   "seq": [
+    0.15,
+    0.95
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-root-lines",
+   "group": "ancient.root",
+   "layer": "main",
+   "z": 408,
+   "x": 3652,
+   "y": 696,
+   "w": 388,
+   "h": 120,
+   "d": "ancient-root-lines.d.webp",
+   "t": "ancient-root-lines.t.webp",
+   "dw": 776,
+   "dh": 240,
+   "tint": "ink",
+   "seq": [
+    0.04,
+    0.9
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-root-bark",
+   "group": "ancient.root",
+   "layer": "main",
+   "z": 409,
+   "x": 3650,
+   "y": 706,
+   "w": 378,
+   "h": 106,
+   "d": "ancient-root-bark.d.webp",
+   "t": "ancient-root-bark.t.webp",
+   "dw": 756,
+   "dh": 212,
+   "tint": "ink",
+   "seq": [
+    0.3,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "seed-soil-surface",
+   "group": "seed.soil",
+   "layer": "main",
+   "z": 410,
+   "x": 2074,
+   "y": 767,
+   "w": 449,
+   "h": 25,
+   "d": "seed-soil-surface.d.webp",
+   "t": "seed-soil-surface.t.webp",
+   "dw": 1796,
+   "dh": 100,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    0.8
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "people-tree-trunk-wash",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 410,
+   "x": 4602,
+   "y": 570,
+   "w": 110,
+   "h": 218,
+   "d": "people-tree-trunk-wash.d.webp",
+   "t": "people-tree-trunk-wash.t.webp",
+   "dw": 220,
+   "dh": 436,
+   "tint": "ink",
+   "seq": [
+    0.08,
+    0.38
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-a-trunk-wash",
+   "group": "ancient.trunk",
+   "layer": "main",
+   "z": 410,
+   "x": 3710,
+   "y": 434,
+   "w": 232,
+   "h": 360,
+   "d": "ancient-a-trunk-wash.d.webp",
+   "t": "ancient-a-trunk-wash.t.webp",
+   "dw": 464,
+   "dh": 720,
+   "tint": "ink",
+   "seq": [
+    0.14,
+    0.86
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "seed-soil-grass",
+   "group": "seed.soil",
+   "layer": "main",
+   "z": 410.5,
+   "x": 2102,
+   "y": 747,
+   "w": 408,
+   "h": 74,
+   "d": "seed-soil-grass.d.webp",
+   "t": "seed-soil-grass.t.webp",
+   "dw": 1632,
+   "dh": 296,
+   "tint": "ink",
+   "seq": [
+    0.4,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "tree-crown~s2-wood",
+   "group": "tree.s2",
+   "layer": "main",
+   "z": 411,
+   "x": 2284,
+   "y": 660,
+   "w": 28,
+   "h": 125.33333333333333,
+   "d": "tree-crown~s2-wood.d.webp",
+   "t": "tree-crown~s2-wood.t.webp",
+   "dw": 84,
+   "dh": 376,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "seed-root-wash",
+   "group": "seed.root",
+   "layer": "main",
+   "z": 411,
+   "x": 2282,
+   "y": 850,
+   "w": 35,
+   "h": 116,
+   "d": "seed-root-wash.d.webp",
+   "t": "seed-root-wash.t.webp",
+   "dw": 140,
+   "dh": 464,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.55
+   ],
+   "soft": 0.14
+  },
+  {
+   "id": "seed-sprout-wash",
+   "group": "seed.sprout",
+   "layer": "main",
+   "z": 411.5,
+   "x": 2291,
+   "y": 724,
+   "w": 24,
+   "h": 111,
+   "d": "seed-sprout-wash.d.webp",
+   "t": "seed-sprout-wash.t.webp",
+   "dw": 96,
+   "dh": 444,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.55
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "tree-crown~s3-wood",
+   "group": "tree.s3",
+   "layer": "main",
+   "z": 412,
+   "x": 2186.6666666666665,
+   "y": 570.6666666666666,
+   "w": 198.66666666666666,
+   "h": 214.66666666666666,
+   "d": "tree-crown~s3-wood.d.webp",
+   "t": "tree-crown~s3-wood.t.webp",
+   "dw": 596,
+   "dh": 644,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "seed-soil-line",
+   "group": "seed.soil",
+   "layer": "main",
+   "z": 412,
+   "x": 2109,
+   "y": 762,
+   "w": 401,
+   "h": 184,
+   "d": "seed-soil-line.d.webp",
+   "t": "seed-soil-line.t.webp",
+   "dw": 1604,
+   "dh": 736,
+   "tint": "ink",
+   "seq": [
+    0.3,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "people-tree-trunk-contour",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 412,
+   "x": 4592,
+   "y": 594,
+   "w": 120,
+   "h": 158,
+   "d": "people-tree-trunk-contour.d.webp",
+   "t": "people-tree-trunk-contour.t.webp",
+   "dw": 240,
+   "dh": 316,
+   "tint": "ink",
+   "seq": [
+    0.04,
+    0.34
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-a-trunk-contour",
+   "group": "ancient.trunk",
+   "layer": "main",
+   "z": 412,
+   "x": 3680,
+   "y": 422,
+   "w": 288,
+   "h": 304,
+   "d": "ancient-a-trunk-contour.d.webp",
+   "t": "ancient-a-trunk-contour.t.webp",
+   "dw": 576,
+   "dh": 608,
+   "tint": "ink",
+   "seq": [
+    0.02,
+    0.74
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "tree-crown~s4-wood",
+   "group": "tree.s4",
+   "layer": "main",
+   "z": 412.5,
+   "x": 2168,
+   "y": 462.6666666666667,
+   "w": 276,
+   "h": 265.3333333333333,
+   "d": "tree-crown~s4-wood.d.webp",
+   "t": "tree-crown~s4-wood.t.webp",
+   "dw": 828,
+   "dh": 796,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "seed-sprout-stem",
+   "group": "seed.sprout",
+   "layer": "main",
+   "z": 412.5,
+   "x": 2292,
+   "y": 731,
+   "w": 22,
+   "h": 104,
+   "d": "seed-sprout-stem.d.webp",
+   "t": "seed-sprout-stem.t.webp",
+   "dw": 88,
+   "dh": 416,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.6
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "seed-root-side",
+   "group": "seed.root",
+   "layer": "main",
+   "z": 413,
+   "x": 2267,
+   "y": 861,
+   "w": 68,
+   "h": 102,
+   "d": "seed-root-side.d.webp",
+   "t": "seed-root-side.t.webp",
+   "dw": 272,
+   "dh": 408,
+   "tint": "ink",
+   "seq": [
+    0.12,
+    0.9142895068921894
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "tree-s3-roots",
+   "group": "tree.s3",
+   "layer": "main",
+   "z": 414,
+   "x": 2234.6666666666665,
+   "y": 777.3333333333334,
+   "w": 124,
+   "h": 58.666666666666664,
+   "d": "tree-s3-roots.d.webp",
+   "t": "tree-s3-roots.t.webp",
+   "dw": 372,
+   "dh": 176,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "seed-root-hair",
+   "group": "seed.root",
+   "layer": "main",
+   "z": 414,
+   "x": 2268,
+   "y": 866,
+   "w": 62,
+   "h": 92,
+   "d": "seed-root-hair.d.webp",
+   "t": "seed-root-hair.t.webp",
+   "dw": 248,
+   "dh": 368,
+   "tint": "ink",
+   "seq": [
+    0.12,
+    0.9142895068921894
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "people-tree-trunk-bark",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 414,
+   "x": 4600,
+   "y": 598,
+   "w": 92,
+   "h": 156,
+   "d": "people-tree-trunk-bark.d.webp",
+   "t": "people-tree-trunk-bark.t.webp",
+   "dw": 184,
+   "dh": 312,
+   "tint": "ink",
+   "seq": [
+    0.16,
+    0.42
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-a-trunk-bark",
+   "group": "ancient.trunk",
+   "layer": "main",
+   "z": 414,
+   "x": 3704,
+   "y": 438,
+   "w": 202,
+   "h": 298,
+   "d": "ancient-a-trunk-bark.d.webp",
+   "t": "ancient-a-trunk-bark.t.webp",
+   "dw": 404,
+   "dh": 596,
+   "tint": "ink",
+   "seq": [
+    0.22,
+    0.92
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "tree-s3-root-hairs",
+   "group": "tree.s3",
+   "layer": "main",
+   "z": 414.1,
+   "x": 2244,
+   "y": 773.3333333333334,
+   "w": 116,
+   "h": 73.33333333333333,
+   "d": "tree-s3-root-hairs.d.webp",
+   "t": "tree-s3-root-hairs.t.webp",
+   "dw": 348,
+   "dh": 220,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "tree-s4-roots",
+   "group": "tree.s4",
+   "layer": "main",
+   "z": 414.2,
+   "x": 2160,
+   "y": 778.6666666666666,
+   "w": 256,
+   "h": 106.66666666666667,
+   "d": "tree-s4-roots.d.webp",
+   "t": "tree-s4-roots.t.webp",
+   "dw": 768,
+   "dh": 320,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "tree-s4-root-hairs",
+   "group": "tree.s4",
+   "layer": "main",
+   "z": 414.3,
+   "x": 2161.3333333333335,
+   "y": 780,
+   "w": 238.66666666666666,
+   "h": 102.66666666666667,
+   "d": "tree-s4-root-hairs.d.webp",
+   "t": "tree-s4-root-hairs.t.webp",
+   "dw": 716,
+   "dh": 308,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "tree-crown~s4-trunk",
+   "group": "tree.s4",
+   "layer": "main",
+   "z": 414.5,
+   "x": 2225.3333333333335,
+   "y": 662.6666666666666,
+   "w": 130.66666666666666,
+   "h": 142.66666666666666,
+   "d": "tree-crown~s4-trunk.d.webp",
+   "t": "tree-crown~s4-trunk.t.webp",
+   "dw": 392,
+   "dh": 428,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "people-tree-trunk-dark",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 415,
+   "x": 4618,
+   "y": 602,
+   "w": 78,
+   "h": 170,
+   "d": "people-tree-trunk-dark.d.webp",
+   "t": "people-tree-trunk-dark.t.webp",
+   "dw": 156,
+   "dh": 340,
+   "tint": "ink",
+   "seq": [
+    0.26,
+    0.48
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-tree-trunk-lichen",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 415,
+   "x": 4604,
+   "y": 628,
+   "w": 80,
+   "h": 138,
+   "d": "people-tree-trunk-lichen.d.webp",
+   "t": "people-tree-trunk-lichen.t.webp",
+   "dw": 160,
+   "dh": 276,
+   "tint": "ink",
+   "seq": [
+    0.3,
+    0.5
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-a-trunk-dark",
+   "group": "ancient.trunk",
+   "layer": "main",
+   "z": 415,
+   "x": 3768,
+   "y": 534,
+   "w": 116,
+   "h": 250,
+   "d": "ancient-a-trunk-dark.d.webp",
+   "t": "ancient-a-trunk-dark.t.webp",
+   "dw": 232,
+   "dh": 500,
+   "tint": "ink",
+   "seq": [
+    0.42,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-a-trunk-lichen",
+   "group": "ancient.trunk",
+   "layer": "main",
+   "z": 415,
+   "x": 3770,
+   "y": 454,
+   "w": 144,
+   "h": 290,
+   "d": "ancient-a-trunk-lichen.d.webp",
+   "t": "ancient-a-trunk-lichen.t.webp",
+   "dw": 288,
+   "dh": 580,
+   "tint": "ink",
+   "seq": [
+    0.55,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "seed-seed-knock",
+   "group": "seed.seed",
+   "layer": "main",
+   "z": 416,
+   "x": 2279,
+   "y": 821,
+   "w": 44,
+   "h": 39,
+   "d": "seed-seed-knock.d.webp",
+   "t": "seed-seed-knock.t.webp",
+   "dw": 176,
+   "dh": 156,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.2
+   ],
+   "soft": 0.3,
+   "blend": "knock"
+  },
+  {
+   "id": "people-tree-stand-wash",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 416,
+   "x": 4644,
+   "y": 542,
+   "w": 250,
+   "h": 96,
+   "d": "people-tree-stand-wash.d.webp",
+   "t": "people-tree-stand-wash.t.webp",
+   "dw": 500,
+   "dh": 192,
+   "tint": "ink",
+   "seq": [
+    0.4,
+    0.6000000000000001
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-tree-limb-wash",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 416,
+   "x": 4550,
+   "y": 290,
+   "w": 344,
+   "h": 350,
+   "d": "people-tree-limb-wash.d.webp",
+   "t": "people-tree-limb-wash.t.webp",
+   "dw": 688,
+   "dh": 700,
+   "tint": "ink",
+   "seq": [
+    0.41,
+    0.6599999999999999
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-a-limb-wash",
+   "group": "ancient.branch",
+   "layer": "main",
+   "z": 416,
+   "x": 3534,
+   "y": 112,
+   "w": 542,
+   "h": 504,
+   "d": "ancient-a-limb-wash.d.webp",
+   "t": "ancient-a-limb-wash.t.webp",
+   "dw": 1084,
+   "dh": 1008,
+   "tint": "ink",
+   "seq": [
+    0.08,
+    0.86
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "seed-seed-wash",
+   "group": "seed.seed",
+   "layer": "main",
+   "z": 417,
+   "x": 2280,
+   "y": 822,
+   "w": 42,
+   "h": 37,
+   "d": "seed-seed-wash.d.webp",
+   "t": "seed-seed-wash.t.webp",
+   "dw": 168,
+   "dh": 148,
+   "tint": "ink",
+   "seq": [
+    0.05,
+    0.4
+   ],
+   "soft": 0.25
+  },
+  {
+   "id": "people-tree-stand-contour",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 417,
+   "x": 4670,
+   "y": 544,
+   "w": 214,
+   "h": 74,
+   "d": "people-tree-stand-contour.d.webp",
+   "t": "people-tree-stand-contour.t.webp",
+   "dw": 428,
+   "dh": 148,
+   "tint": "ink",
+   "seq": [
+    0.34,
+    0.54
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-tree-limb-contour",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 417,
+   "x": 4556,
+   "y": 302,
+   "w": 336,
+   "h": 318,
+   "d": "people-tree-limb-contour.d.webp",
+   "t": "people-tree-limb-contour.t.webp",
+   "dw": 672,
+   "dh": 636,
+   "tint": "ink",
+   "seq": [
+    0.35,
+    0.6
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-a-limb-contour",
+   "group": "ancient.branch",
+   "layer": "main",
+   "z": 417,
+   "x": 3538,
+   "y": 126,
+   "w": 532,
+   "h": 432,
+   "d": "ancient-a-limb-contour.d.webp",
+   "t": "ancient-a-limb-contour.t.webp",
+   "dw": 1064,
+   "dh": 864,
+   "tint": "ink",
+   "seq": [
+    0.02,
+    0.8
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "seed-seed-turns",
+   "group": "seed.seed",
+   "layer": "main",
+   "z": 417.4,
+   "x": 2281,
+   "y": 825,
+   "w": 41,
+   "h": 34,
+   "d": "seed-seed-turns.d.webp",
+   "t": "seed-seed-turns.t.webp",
+   "dw": 164,
+   "dh": 136,
+   "tint": "ink",
+   "seq": [
+    0.25,
+    0.62
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "seed-seed-line",
+   "group": "seed.seed",
+   "layer": "main",
+   "z": 418,
+   "x": 2281,
+   "y": 822,
+   "w": 41,
+   "h": 38,
+   "d": "seed-seed-line.d.webp",
+   "t": "seed-seed-line.t.webp",
+   "dw": 164,
+   "dh": 152,
+   "tint": "ink",
+   "seq": [
+    0.45,
+    0.78
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "people-tree-stand-bark",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 418,
+   "x": 4664,
+   "y": 550,
+   "w": 196,
+   "h": 66,
+   "d": "people-tree-stand-bark.d.webp",
+   "t": "people-tree-stand-bark.t.webp",
+   "dw": 392,
+   "dh": 132,
+   "tint": "ink",
+   "seq": [
+    0.44000000000000006,
+    0.64
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-tree-limb-bark",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 418,
+   "x": 4556,
+   "y": 352,
+   "w": 136,
+   "h": 264,
+   "d": "people-tree-limb-bark.d.webp",
+   "t": "people-tree-limb-bark.t.webp",
+   "dw": 272,
+   "dh": 528,
+   "tint": "ink",
+   "seq": [
+    0.44999999999999996,
+    0.7
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-tree-tips",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 418,
+   "x": 4498,
+   "y": 278,
+   "w": 440,
+   "h": 232,
+   "d": "people-tree-tips.d.webp",
+   "t": "people-tree-tips.t.webp",
+   "dw": 880,
+   "dh": 464,
+   "tint": "ink",
+   "seq": [
+    0.5,
+    0.72
+   ],
+   "soft": 0.08,
+   "pivot": [
+    4664,
+    600
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "ancient-a-limb-bark",
+   "group": "ancient.branch",
+   "layer": "main",
+   "z": 418,
+   "x": 3542,
+   "y": 184,
+   "w": 506,
+   "h": 368,
+   "d": "ancient-a-limb-bark.d.webp",
+   "t": "ancient-a-limb-bark.t.webp",
+   "dw": 1012,
+   "dh": 736,
+   "tint": "ink",
+   "seq": [
+    0.25,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-sapling-wood",
+   "group": "ancient.branch",
+   "layer": "main",
+   "z": 418,
+   "x": 3542,
+   "y": 688,
+   "w": 62,
+   "h": 90,
+   "d": "ancient-sapling-wood.d.webp",
+   "t": "ancient-sapling-wood.t.webp",
+   "dw": 124,
+   "dh": 180,
+   "tint": "ink",
+   "seq": [
+    0.3,
+    0.8
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "seed-seed-scar",
+   "group": "seed.seed",
+   "layer": "main",
+   "z": 418.3,
+   "x": 2291,
+   "y": 825,
+   "w": 17,
+   "h": 11,
+   "d": "seed-seed-scar.d.webp",
+   "t": "seed-seed-scar.t.webp",
+   "dw": 68,
+   "dh": 44,
+   "tint": "ink",
+   "seq": [
+    0.7,
+    0.86
+   ],
+   "soft": 0.1,
+   "blend": "knock"
+  },
+  {
+   "id": "seed-seed-lip",
+   "group": "seed.seed",
+   "layer": "main",
+   "z": 418.6,
+   "x": 2290,
+   "y": 830,
+   "w": 16,
+   "h": 8,
+   "d": "seed-seed-lip.d.webp",
+   "t": "seed-seed-lip.t.webp",
+   "dw": 64,
+   "dh": 32,
+   "tint": "ink",
+   "seq": [
+    0.84,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "tree-crown~s3-leaves-wash",
+   "group": "tree.s3",
+   "layer": "main",
+   "z": 419,
+   "x": 2157.3333333333335,
+   "y": 545.3333333333334,
+   "w": 265.3333333333333,
+   "h": 112,
+   "d": "tree-crown~s3-leaves-wash.d.webp",
+   "t": "tree-crown~s3-leaves-wash.t.webp",
+   "dw": 796,
+   "dh": 336,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.3,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "people-tree-spray-stem",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 419,
+   "x": 4876,
+   "y": 568,
+   "w": 24,
+   "h": 62,
+   "d": "people-tree-spray-stem.d.webp",
+   "t": "people-tree-spray-stem.t.webp",
+   "dw": 48,
+   "dh": 124,
+   "tint": "ink",
+   "seq": [
+    0.68,
+    0.8
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-a-twigs",
+   "group": "ancient.canopy",
+   "layer": "main",
+   "z": 419,
+   "x": 3502,
+   "y": 54,
+   "w": 596,
+   "h": 376,
+   "d": "ancient-a-twigs.d.webp",
+   "t": "ancient-a-twigs.t.webp",
+   "dw": 1192,
+   "dh": 752,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.45
+   ],
+   "soft": 0.08,
+   "pivot": [
+    3830,
+    560
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "tree-crown~s2-leaves-pale",
+   "group": "tree.s2",
+   "layer": "main",
+   "z": 420,
+   "x": 2273.3333333333335,
+   "y": 656,
+   "w": 56,
+   "h": 76,
+   "d": "tree-crown~s2-leaves-pale.d.webp",
+   "t": "tree-crown~s2-leaves-pale.t.webp",
+   "dw": 168,
+   "dh": 228,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "tree-crown~s3-leaves-pale",
+   "group": "tree.s3",
+   "layer": "main",
+   "z": 420,
+   "x": 2152,
+   "y": 557.3333333333334,
+   "w": 276,
+   "h": 98.66666666666667,
+   "d": "tree-crown~s3-leaves-pale.d.webp",
+   "t": "tree-crown~s3-leaves-pale.t.webp",
+   "dw": 828,
+   "dh": 296,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "seed-root-main",
+   "group": "seed.root",
+   "layer": "main",
+   "z": 420,
+   "x": 2286,
+   "y": 850,
+   "w": 29,
+   "h": 116,
+   "d": "seed-root-main.d.webp",
+   "t": "seed-root-main.t.webp",
+   "dw": 116,
+   "dh": 464,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.55
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "people-tree-crownwash",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 420,
+   "x": 4494,
+   "y": 282,
+   "w": 432,
+   "h": 216,
+   "d": "people-tree-crownwash.d.webp",
+   "t": "people-tree-crownwash.t.webp",
+   "dw": 864,
+   "dh": 432,
+   "tint": "ink",
+   "seq": [
+    0.6,
+    0.82
+   ],
+   "soft": 0.08,
+   "pivot": [
+    4664,
+    600
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "ancient-a-crownwash",
+   "group": "ancient.canopy",
+   "layer": "main",
+   "z": 420,
+   "x": 3534,
+   "y": 72,
+   "w": 558,
+   "h": 354,
+   "d": "ancient-a-crownwash.d.webp",
+   "t": "ancient-a-crownwash.t.webp",
+   "dw": 1116,
+   "dh": 708,
+   "tint": "ink",
+   "seq": [
+    0.08,
+    0.65
+   ],
+   "soft": 0.08,
+   "pivot": [
+    3830,
+    560
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "tree-crown~s2-leaves-mid",
+   "group": "tree.s2",
+   "layer": "main",
+   "z": 421,
+   "x": 2272,
+   "y": 648,
+   "w": 53.333333333333336,
+   "h": 109.33333333333333,
+   "d": "tree-crown~s2-leaves-mid.d.webp",
+   "t": "tree-crown~s2-leaves-mid.t.webp",
+   "dw": 160,
+   "dh": 328,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "tree-crown~s3-leaves-mid",
+   "group": "tree.s3",
+   "layer": "main",
+   "z": 421,
+   "x": 2149.3333333333335,
+   "y": 541.3333333333334,
+   "w": 241.33333333333334,
+   "h": 120,
+   "d": "tree-crown~s3-leaves-mid.d.webp",
+   "t": "tree-crown~s3-leaves-mid.t.webp",
+   "dw": 724,
+   "dh": 360,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "seed-sprout-leaves",
+   "group": "seed.sprout",
+   "layer": "main",
+   "z": 421,
+   "x": 2271,
+   "y": 713,
+   "w": 53,
+   "h": 32,
+   "d": "seed-sprout-leaves.d.webp",
+   "t": "seed-sprout-leaves.t.webp",
+   "dw": 212,
+   "dh": 128,
+   "tint": "ink",
+   "seq": [
+    0.55,
+    0.92
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "tree-crown~s3-leaves-dark",
+   "group": "tree.s3",
+   "layer": "main",
+   "z": 422,
+   "x": 2201.3333333333335,
+   "y": 588,
+   "w": 217.33333333333334,
+   "h": 33.333333333333336,
+   "d": "tree-crown~s3-leaves-dark.d.webp",
+   "t": "tree-crown~s3-leaves-dark.t.webp",
+   "dw": 652,
+   "dh": 100,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "tree-crown~s4-leaves-wash",
+   "group": "tree.s4",
+   "layer": "main",
+   "z": 422,
+   "x": 2148,
+   "y": 456,
+   "w": 309.3333333333333,
+   "h": 224,
+   "d": "tree-crown~s4-leaves-wash.d.webp",
+   "t": "tree-crown~s4-leaves-wash.t.webp",
+   "dw": 928,
+   "dh": 672,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.3,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "tree-crown~s4-leaves-pale",
+   "group": "tree.s4",
+   "layer": "main",
+   "z": 423,
+   "x": 2157.3333333333335,
+   "y": 449.3333333333333,
+   "w": 304,
+   "h": 242.66666666666666,
+   "d": "tree-crown~s4-leaves-pale.d.webp",
+   "t": "tree-crown~s4-leaves-pale.t.webp",
+   "dw": 912,
+   "dh": 728,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "tree-crown~s4-leaves-mid",
+   "group": "tree.s4",
+   "layer": "main",
+   "z": 424,
+   "x": 2145.3333333333335,
+   "y": 450.6666666666667,
+   "w": 318.6666666666667,
+   "h": 228,
+   "d": "tree-crown~s4-leaves-mid.d.webp",
+   "t": "tree-crown~s4-leaves-mid.t.webp",
+   "dw": 956,
+   "dh": 684,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "people-tree-leaf-pale",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 424,
+   "x": 4528,
+   "y": 256,
+   "w": 398,
+   "h": 264,
+   "d": "people-tree-leaf-pale.d.webp",
+   "t": "people-tree-leaf-pale.t.webp",
+   "dw": 796,
+   "dh": 528,
+   "tint": "inkSoft",
+   "seq": [
+    0.62,
+    0.88
+   ],
+   "soft": 0.08,
+   "pivot": [
+    4664,
+    600
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "ancient-a-leaf-pale",
+   "group": "ancient.canopy",
+   "layer": "main",
+   "z": 424,
+   "x": 3510,
+   "y": 44,
+   "w": 596,
+   "h": 394,
+   "d": "ancient-a-leaf-pale.d.webp",
+   "t": "ancient-a-leaf-pale.t.webp",
+   "dw": 1192,
+   "dh": 788,
+   "tint": "inkSoft",
+   "seq": [
+    0.14,
+    0.75
+   ],
+   "soft": 0.08,
+   "pivot": [
+    3830,
+    560
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "tree-crown~s4-leaves-dark",
+   "group": "tree.s4",
+   "layer": "main",
+   "z": 425,
+   "x": 2205.3333333333335,
+   "y": 480,
+   "w": 253.33333333333334,
+   "h": 193.33333333333334,
+   "d": "tree-crown~s4-leaves-dark.d.webp",
+   "t": "tree-crown~s4-leaves-dark.t.webp",
+   "dw": 760,
+   "dh": 580,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "people-tree-leaf-mid",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 425,
+   "x": 4478,
+   "y": 246,
+   "w": 460,
+   "h": 260,
+   "d": "people-tree-leaf-mid.d.webp",
+   "t": "people-tree-leaf-mid.t.webp",
+   "dw": 920,
+   "dh": 520,
+   "tint": "ink",
+   "seq": [
+    0.66,
+    0.92
+   ],
+   "soft": 0.08,
+   "pivot": [
+    4664,
+    600
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "ancient-a-leaf-mid",
+   "group": "ancient.canopy",
+   "layer": "main",
+   "z": 425,
+   "x": 3478,
+   "y": 36,
+   "w": 640,
+   "h": 418,
+   "d": "ancient-a-leaf-mid.d.webp",
+   "t": "ancient-a-leaf-mid.t.webp",
+   "dw": 1280,
+   "dh": 836,
+   "tint": "ink",
+   "seq": [
+    0.24,
+    0.86
+   ],
+   "soft": 0.08,
+   "pivot": [
+    3830,
+    560
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "people-tree-spray",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 426,
+   "x": 4870,
+   "y": 586,
+   "w": 42,
+   "h": 46,
+   "d": "people-tree-spray.d.webp",
+   "t": "people-tree-spray.t.webp",
+   "dw": 84,
+   "dh": 92,
+   "tint": "mossDeep",
+   "seq": [
+    0.72,
+    0.88
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-tree-leaf-moss",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 426,
+   "x": 4492,
+   "y": 314,
+   "w": 454,
+   "h": 208,
+   "d": "people-tree-leaf-moss.d.webp",
+   "t": "people-tree-leaf-moss.t.webp",
+   "dw": 908,
+   "dh": 416,
+   "tint": "mossDeep",
+   "seq": [
+    0.68,
+    0.93
+   ],
+   "soft": 0.08,
+   "pivot": [
+    4664,
+    600
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "ancient-a-leaf-moss",
+   "group": "ancient.canopy",
+   "layer": "main",
+   "z": 426,
+   "x": 3516,
+   "y": 90,
+   "w": 608,
+   "h": 344,
+   "d": "ancient-a-leaf-moss.d.webp",
+   "t": "ancient-a-leaf-moss.t.webp",
+   "dw": 1216,
+   "dh": 688,
+   "tint": "mossDeep",
+   "seq": [
+    0.28,
+    0.9
+   ],
+   "soft": 0.08,
+   "pivot": [
+    3830,
+    560
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "ancient-sapling-leaves",
+   "group": "ancient.canopy",
+   "layer": "main",
+   "z": 427,
+   "x": 3526,
+   "y": 670,
+   "w": 94,
+   "h": 48,
+   "d": "ancient-sapling-leaves.d.webp",
+   "t": "ancient-sapling-leaves.t.webp",
+   "dw": 188,
+   "dh": 96,
+   "tint": "ink",
+   "seq": [
+    0.4,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    3574,
+    772
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "tree-crown~green-moss",
+   "group": "tree.green",
+   "layer": "main",
+   "z": 428,
+   "x": 2162.6666666666665,
+   "y": 454.6666666666667,
+   "w": 305.3333333333333,
+   "h": 217.33333333333334,
+   "d": "tree-crown~green-moss.d.webp",
+   "t": "tree-crown~green-moss.t.webp",
+   "dw": 916,
+   "dh": 652,
+   "tint": "moss",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.3,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "people-tree-spray-dark",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 428,
+   "x": 4868,
+   "y": 578,
+   "w": 42,
+   "h": 60,
+   "d": "people-tree-spray-dark.d.webp",
+   "t": "people-tree-spray-dark.t.webp",
+   "dw": 84,
+   "dh": 120,
+   "tint": "ink",
+   "seq": [
+    0.74,
+    0.9
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-tree-leaf-dark",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 428,
+   "x": 4480,
+   "y": 260,
+   "w": 472,
+   "h": 264,
+   "d": "people-tree-leaf-dark.d.webp",
+   "t": "people-tree-leaf-dark.t.webp",
+   "dw": 944,
+   "dh": 528,
+   "tint": "ink",
+   "seq": [
+    0.72,
+    0.97
+   ],
+   "soft": 0.08,
+   "pivot": [
+    4664,
+    600
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "ancient-a-leaf-dark",
+   "group": "ancient.canopy",
+   "layer": "main",
+   "z": 428,
+   "x": 3484,
+   "y": 34,
+   "w": 640,
+   "h": 416,
+   "d": "ancient-a-leaf-dark.d.webp",
+   "t": "ancient-a-leaf-dark.t.webp",
+   "dw": 1280,
+   "dh": 832,
+   "tint": "ink",
+   "seq": [
+    0.36,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    3830,
+    560
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "tree-crown~green-deep",
+   "group": "tree.green",
+   "layer": "main",
+   "z": 429,
+   "x": 2173.3333333333335,
+   "y": 517.3333333333334,
+   "w": 265.3333333333333,
+   "h": 154.66666666666666,
+   "d": "tree-crown~green-deep.d.webp",
+   "t": "tree-crown~green-deep.t.webp",
+   "dw": 796,
+   "dh": 464,
+   "tint": "mossDeep",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.3,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "tree-crown~green-shoot-stems",
+   "group": "tree.green",
+   "layer": "main",
+   "z": 430,
+   "x": 2154.6666666666665,
+   "y": 456,
+   "w": 301.3333333333333,
+   "h": 217.33333333333334,
+   "d": "tree-crown~green-shoot-stems.d.webp",
+   "t": "tree-crown~green-shoot-stems.t.webp",
+   "dw": 904,
+   "dh": 652,
+   "tint": "ink",
+   "seq": [
+    0.55,
+    0.95
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "people-tree-crownmoss",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 430,
+   "x": 4484,
+   "y": 266,
+   "w": 438,
+   "h": 240,
+   "d": "people-tree-crownmoss.d.webp",
+   "t": "people-tree-crownmoss.t.webp",
+   "dw": 876,
+   "dh": 480,
+   "tint": "moss",
+   "seq": [
+    0.74,
+    0.96
+   ],
+   "soft": 0.2,
+   "pivot": [
+    4664,
+    600
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "ancient-a-crownmoss",
+   "group": "ancient.moss",
+   "layer": "main",
+   "z": 430,
+   "x": 3530,
+   "y": 62,
+   "w": 560,
+   "h": 352,
+   "d": "ancient-a-crownmoss.d.webp",
+   "t": "ancient-a-crownmoss.t.webp",
+   "dw": 1120,
+   "dh": 704,
+   "tint": "moss",
+   "seq": [
+    0.05,
+    0.85
+   ],
+   "soft": 0.2,
+   "pivot": [
+    3830,
+    560
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "tree-crown~green-shoots",
+   "group": "tree.green",
+   "layer": "main",
+   "z": 431,
+   "x": 2146.6666666666665,
+   "y": 446.6666666666667,
+   "w": 320,
+   "h": 217.33333333333334,
+   "d": "tree-crown~green-shoots.d.webp",
+   "t": "tree-crown~green-shoots.t.webp",
+   "dw": 960,
+   "dh": 652,
+   "tint": "mossDeep",
+   "seq": [
+    0.6,
+    1
+   ],
+   "soft": 0.1,
+   "pivot": [
+    2300,
+    781
+   ],
+   "sway": 0.35
+  },
+  {
+   "id": "people-tree-moss-wash",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 431,
+   "x": 4564,
+   "y": 614,
+   "w": 186,
+   "h": 178,
+   "d": "people-tree-moss-wash.d.webp",
+   "t": "people-tree-moss-wash.t.webp",
+   "dw": 372,
+   "dh": 356,
+   "tint": "moss",
+   "seq": [
+    0.72,
+    0.92
+   ],
+   "soft": 0.2
+  },
+  {
+   "id": "ancient-moss-wash",
+   "group": "ancient.moss",
+   "layer": "main",
+   "z": 431,
+   "x": 3558,
+   "y": 448,
+   "w": 656,
+   "h": 362,
+   "d": "ancient-moss-wash.d.webp",
+   "t": "ancient-moss-wash.t.webp",
+   "dw": 1312,
+   "dh": 724,
+   "tint": "moss",
+   "seq": [
+    0,
+    0.8
+   ],
+   "soft": 0.2
+  },
+  {
+   "id": "people-tree-moss-dots",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 433,
+   "x": 4560,
+   "y": 626,
+   "w": 180,
+   "h": 158,
+   "d": "people-tree-moss-dots.d.webp",
+   "t": "people-tree-moss-dots.t.webp",
+   "dw": 360,
+   "dh": 316,
+   "tint": "mossDeep",
+   "seq": [
+    0.78,
+    0.96
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "ancient-moss-dots",
+   "group": "ancient.moss",
+   "layer": "main",
+   "z": 433,
+   "x": 3558,
+   "y": 446,
+   "w": 646,
+   "h": 360,
+   "d": "ancient-moss-dots.d.webp",
+   "t": "ancient-moss-dots.t.webp",
+   "dw": 1292,
+   "dh": 720,
+   "tint": "mossDeep",
+   "seq": [
+    0.35,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-tree-buds",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 436,
+   "x": 4498,
+   "y": 248,
+   "w": 424,
+   "h": 210,
+   "d": "people-tree-buds.d.webp",
+   "t": "people-tree-buds.t.webp",
+   "dw": 848,
+   "dh": 420,
+   "tint": "gold",
+   "seq": [
+    0.92,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    4664,
+    600
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "ancient-a-buds",
+   "group": "ancient.bud",
+   "layer": "main",
+   "z": 436,
+   "x": 3508,
+   "y": 36,
+   "w": 596,
+   "h": 336,
+   "d": "ancient-a-buds.d.webp",
+   "t": "ancient-a-buds.t.webp",
+   "dw": 1192,
+   "dh": 672,
+   "tint": "gold",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    3830,
+    560
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "essence-cup-slab-knock",
+   "group": "essence.cup",
+   "layer": "main",
+   "z": 438,
+   "x": 6963,
+   "y": 755,
+   "w": 277,
+   "h": 69,
+   "d": "essence-cup-slab-knock.d.webp",
+   "t": "essence-cup-slab-knock.t.webp",
+   "dw": 1108,
+   "dh": 276,
+   "tint": "paper",
+   "seq": [
+    0,
+    0.22
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "craft-tray-knock",
+   "group": "craft.tray",
+   "layer": "main",
+   "z": 438,
+   "x": 5658.666666666667,
+   "y": 740,
+   "w": 154.66666666666666,
+   "h": 76,
+   "d": "craft-tray-knock.d.webp",
+   "t": "craft-tray-knock.t.webp",
+   "dw": 464,
+   "dh": 228,
+   "tint": "paper",
+   "seq": [
+    0,
+    0.3
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "craft-wok-knock",
+   "group": "craft.wok",
+   "layer": "main",
+   "z": 438,
+   "x": 5816,
+   "y": 716,
+   "w": 149.33333333333334,
+   "h": 105.33333333333333,
+   "d": "craft-wok-knock.d.webp",
+   "t": "craft-wok-knock.t.webp",
+   "dw": 448,
+   "dh": 316,
+   "tint": "paper",
+   "seq": [
+    0,
+    0.2
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "craft-fig-a-knock",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 438,
+   "x": 5948,
+   "y": 706.6666666666666,
+   "w": 68,
+   "h": 106.66666666666667,
+   "d": "craft-fig-a-knock.d.webp",
+   "t": "craft-fig-a-knock.t.webp",
+   "dw": 204,
+   "dh": 320,
+   "tint": "paper",
+   "seq": [
+    0,
+    0.321
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "craft-fig-b-tray-knock",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 438,
+   "x": 6012,
+   "y": 790.6666666666666,
+   "w": 117.33333333333333,
+   "h": 40,
+   "d": "craft-fig-b-tray-knock.d.webp",
+   "t": "craft-fig-b-tray-knock.t.webp",
+   "dw": 352,
+   "dh": 120,
+   "tint": "paper",
+   "seq": [
+    0.4,
+    0.52
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "craft-fig-b-knock",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 438,
+   "x": 6068,
+   "y": 724,
+   "w": 84,
+   "h": 97.33333333333333,
+   "d": "craft-fig-b-knock.d.webp",
+   "t": "craft-fig-b-knock.t.webp",
+   "dw": 252,
+   "dh": 292,
+   "tint": "paper",
+   "seq": [
+    0.5,
+    0.799
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "craft-tea-knock",
+   "group": "craft.tea",
+   "layer": "main",
+   "z": 438,
+   "x": 6146.666666666667,
+   "y": 748,
+   "w": 130.66666666666666,
+   "h": 80,
+   "d": "craft-tea-knock.d.webp",
+   "t": "craft-tea-knock.t.webp",
+   "dw": 392,
+   "dh": 240,
+   "tint": "paper",
+   "seq": [
+    0,
+    0.25
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "people-p1-knock",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 438,
+   "x": 4718.666666666667,
+   "y": 454.6666666666667,
+   "w": 41.333333333333336,
+   "h": 114.66666666666667,
+   "d": "people-p1-knock.d.webp",
+   "t": "people-p1-knock.t.webp",
+   "dw": 124,
+   "dh": 344,
+   "tint": "paper",
+   "seq": [
+    0.04,
+    0.36
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "people-p1-basket-knock",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 438,
+   "x": 4704,
+   "y": 482.6666666666667,
+   "w": 37.333333333333336,
+   "h": 49.333333333333336,
+   "d": "people-p1-basket-knock.d.webp",
+   "t": "people-p1-basket-knock.t.webp",
+   "dw": 112,
+   "dh": 148,
+   "tint": "paper",
+   "seq": [
+    0.232,
+    0.31
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "people-p2-knock",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 438,
+   "x": 4825.333333333333,
+   "y": 661.3333333333334,
+   "w": 61.333333333333336,
+   "h": 118.66666666666667,
+   "d": "people-p2-knock.d.webp",
+   "t": "people-p2-knock.t.webp",
+   "dw": 184,
+   "dh": 356,
+   "tint": "paper",
+   "seq": [
+    0.28,
+    0.716
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "people-p2-basket-knock",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 438,
+   "x": 4812,
+   "y": 690.6666666666666,
+   "w": 38.666666666666664,
+   "h": 54.666666666666664,
+   "d": "people-p2-basket-knock.d.webp",
+   "t": "people-p2-basket-knock.t.webp",
+   "dw": 116,
+   "dh": 164,
+   "tint": "paper",
+   "seq": [
+    0.491,
+    0.577
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "people-p3-knock",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 438,
+   "x": 4456,
+   "y": 658.6666666666666,
+   "w": 69.33333333333333,
+   "h": 112,
+   "d": "people-p3-knock.d.webp",
+   "t": "people-p3-knock.t.webp",
+   "dw": 208,
+   "dh": 336,
+   "tint": "paper",
+   "seq": [
+    0.5,
+    0.935
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "people-p3-basket-knock",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 438,
+   "x": 4442.666666666667,
+   "y": 664,
+   "w": 46.666666666666664,
+   "h": 73.33333333333333,
+   "d": "people-p3-basket-knock.d.webp",
+   "t": "people-p3-basket-knock.t.webp",
+   "dw": 140,
+   "dh": 220,
+   "tint": "paper",
+   "seq": [
+    0.71,
+    0.874
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "essence-cup-slab-wash",
+   "group": "essence.cup",
+   "layer": "main",
+   "z": 439,
+   "x": 6960,
+   "y": 754,
+   "w": 295,
+   "h": 80,
+   "d": "essence-cup-slab-wash.d.webp",
+   "t": "essence-cup-slab-wash.t.webp",
+   "dw": 1180,
+   "dh": 320,
+   "tint": "ink",
+   "seq": [
+    0.02,
+    0.34
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-tea-jar-wash",
+   "group": "craft.tea",
+   "layer": "main",
+   "z": 439,
+   "x": 6224,
+   "y": 757.3333333333334,
+   "w": 48,
+   "h": 54.666666666666664,
+   "d": "craft-tea-jar-wash.d.webp",
+   "t": "craft-tea-jar-wash.t.webp",
+   "dw": 144,
+   "dh": 164,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.35
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "essence-cup-knock",
+   "group": "essence.cup",
+   "layer": "main",
+   "z": 440,
+   "x": 7021,
+   "y": 668,
+   "w": 160,
+   "h": 118,
+   "d": "essence-cup-knock.d.webp",
+   "t": "essence-cup-knock.t.webp",
+   "dw": 640,
+   "dh": 472,
+   "tint": "paper",
+   "seq": [
+    0.34,
+    0.68
+   ],
+   "soft": 0.08,
+   "blend": "knock"
+  },
+  {
+   "id": "craft-tray-gui-wash",
+   "group": "craft.tray",
+   "layer": "main",
+   "z": 440,
+   "x": 5661.333333333333,
+   "y": 753.3333333333334,
+   "w": 38.666666666666664,
+   "h": 54.666666666666664,
+   "d": "craft-tray-gui-wash.d.webp",
+   "t": "craft-tray-gui-wash.t.webp",
+   "dw": 116,
+   "dh": 164,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-wok-clay",
+   "group": "craft.wok",
+   "layer": "main",
+   "z": 440,
+   "x": 5830.666666666667,
+   "y": 738.6666666666666,
+   "w": 133.33333333333334,
+   "h": 80,
+   "d": "craft-wok-clay.d.webp",
+   "t": "craft-wok-clay.t.webp",
+   "dw": 400,
+   "dh": 240,
+   "tint": "ink",
+   "seq": [
+    0.02,
+    0.45
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-fig-b-tray-wash",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 440,
+   "x": 6018.666666666667,
+   "y": 794.6666666666666,
+   "w": 77.33333333333333,
+   "h": 26.666666666666668,
+   "d": "craft-fig-b-tray-wash.d.webp",
+   "t": "craft-fig-b-tray-wash.t.webp",
+   "dw": 232,
+   "dh": 80,
+   "tint": "ink",
+   "seq": [
+    0.42,
+    0.62
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p1-basket",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 440,
+   "x": 4709.333333333333,
+   "y": 488,
+   "w": 29.333333333333332,
+   "h": 38.666666666666664,
+   "d": "people-p1-basket.d.webp",
+   "t": "people-p1-basket.t.webp",
+   "dw": 88,
+   "dh": 116,
+   "tint": "ink",
+   "seq": [
+    0.232,
+    0.263
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p2-basket",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 440,
+   "x": 4816,
+   "y": 694.6666666666666,
+   "w": 32,
+   "h": 45.333333333333336,
+   "d": "people-p2-basket.d.webp",
+   "t": "people-p2-basket.t.webp",
+   "dw": 96,
+   "dh": 136,
+   "tint": "ink",
+   "seq": [
+    0.491,
+    0.526
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p3-basket",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 440,
+   "x": 4448,
+   "y": 665.3333333333334,
+   "w": 38.666666666666664,
+   "h": 68,
+   "d": "people-p3-basket.d.webp",
+   "t": "people-p3-basket.t.webp",
+   "dw": 116,
+   "dh": 204,
+   "tint": "ink",
+   "seq": [
+    0.71,
+    0.839
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "essence-cup-glaze",
+   "group": "essence.cup",
+   "layer": "main",
+   "z": 441,
+   "x": 7045,
+   "y": 692,
+   "w": 134,
+   "h": 85,
+   "d": "essence-cup-glaze.d.webp",
+   "t": "essence-cup-glaze.t.webp",
+   "dw": 536,
+   "dh": 340,
+   "tint": "ink",
+   "seq": [
+    0.3,
+    0.68
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-tray-wash",
+   "group": "craft.tray",
+   "layer": "main",
+   "z": 441,
+   "x": 5692,
+   "y": 745.3333333333334,
+   "w": 120,
+   "h": 56,
+   "d": "craft-tray-wash.d.webp",
+   "t": "craft-tray-wash.t.webp",
+   "dw": 360,
+   "dh": 168,
+   "tint": "ink",
+   "seq": [
+    0.02,
+    0.45
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-wok-wash",
+   "group": "craft.wok",
+   "layer": "main",
+   "z": 441,
+   "x": 5840,
+   "y": 720,
+   "w": 110.66666666666667,
+   "h": 44,
+   "d": "craft-wok-wash.d.webp",
+   "t": "craft-wok-wash.t.webp",
+   "dw": 332,
+   "dh": 132,
+   "tint": "ink",
+   "seq": [
+    0.05,
+    0.55
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-tea-wash",
+   "group": "craft.tea",
+   "layer": "main",
+   "z": 441,
+   "x": 6154.666666666667,
+   "y": 798.6666666666666,
+   "w": 80,
+   "h": 24,
+   "d": "craft-tea-wash.d.webp",
+   "t": "craft-tea-wash.t.webp",
+   "dw": 240,
+   "dh": 72,
+   "tint": "ink",
+   "seq": [
+    0.02,
+    0.4
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p1-wash",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 441,
+   "x": 4720,
+   "y": 466.6666666666667,
+   "w": 38.666666666666664,
+   "h": 101.33333333333333,
+   "d": "people-p1-wash.d.webp",
+   "t": "people-p1-wash.t.webp",
+   "dw": 116,
+   "dh": 304,
+   "tint": "ink",
+   "seq": [
+    0.04,
+    0.24
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p2-wash",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 441,
+   "x": 4826.666666666667,
+   "y": 670.6666666666666,
+   "w": 58.666666666666664,
+   "h": 108,
+   "d": "people-p2-wash.d.webp",
+   "t": "people-p2-wash.t.webp",
+   "dw": 176,
+   "dh": 324,
+   "tint": "ink",
+   "seq": [
+    0.28,
+    0.716
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p3-wash",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 441,
+   "x": 4457.333333333333,
+   "y": 670.6666666666666,
+   "w": 58.666666666666664,
+   "h": 98.66666666666667,
+   "d": "people-p3-wash.d.webp",
+   "t": "people-p3-wash.t.webp",
+   "dw": 176,
+   "dh": 296,
+   "tint": "ink",
+   "seq": [
+    0.5,
+    0.73
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "essence-cup-shade",
+   "group": "essence.cup",
+   "layer": "main",
+   "z": 442,
+   "x": 7035,
+   "y": 670,
+   "w": 136,
+   "h": 98,
+   "d": "essence-cup-shade.d.webp",
+   "t": "essence-cup-shade.t.webp",
+   "dw": 544,
+   "dh": 392,
+   "tint": "ink",
+   "seq": [
+    0.42,
+    0.78
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-fig-a-wash",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 442,
+   "x": 5949.333333333333,
+   "y": 717.3333333333334,
+   "w": 69.33333333333333,
+   "h": 94.66666666666667,
+   "d": "craft-fig-a-wash.d.webp",
+   "t": "craft-fig-a-wash.t.webp",
+   "dw": 208,
+   "dh": 284,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.225
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-fig-b-wash",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 442,
+   "x": 6078.666666666667,
+   "y": 736,
+   "w": 72,
+   "h": 82.66666666666667,
+   "d": "craft-fig-b-wash.d.webp",
+   "t": "craft-fig-b-wash.t.webp",
+   "dw": 216,
+   "dh": 248,
+   "tint": "ink",
+   "seq": [
+    0.5,
+    0.702
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "essence-cup-slab-line",
+   "group": "essence.cup",
+   "layer": "main",
+   "z": 444,
+   "x": 6959,
+   "y": 751,
+   "w": 259,
+   "h": 80,
+   "d": "essence-cup-slab-line.d.webp",
+   "t": "essence-cup-slab-line.t.webp",
+   "dw": 1036,
+   "dh": 320,
+   "tint": "ink",
+   "seq": [
+    0.1,
+    0.46
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-tray-gui-line",
+   "group": "craft.tray",
+   "layer": "main",
+   "z": 444,
+   "x": 5660,
+   "y": 750.6666666666666,
+   "w": 45.333333333333336,
+   "h": 60,
+   "d": "craft-tray-gui-line.d.webp",
+   "t": "craft-tray-gui-line.t.webp",
+   "dw": 136,
+   "dh": 180,
+   "tint": "ink",
+   "seq": [
+    0.05,
+    0.5
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-fig-b-tray-line",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 444,
+   "x": 6013.333333333333,
+   "y": 793.3333333333334,
+   "w": 125.33333333333333,
+   "h": 34.666666666666664,
+   "d": "craft-fig-b-tray-line.d.webp",
+   "t": "craft-fig-b-tray-line.t.webp",
+   "dw": 376,
+   "dh": 104,
+   "tint": "ink",
+   "seq": [
+    0.45,
+    0.7
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-tea-jar-line",
+   "group": "craft.tea",
+   "layer": "main",
+   "z": 444,
+   "x": 6222.666666666667,
+   "y": 749.3333333333334,
+   "w": 52,
+   "h": 60,
+   "d": "craft-tea-jar-line.d.webp",
+   "t": "craft-tea-jar-line.t.webp",
+   "dw": 156,
+   "dh": 180,
+   "tint": "ink",
+   "seq": [
+    0.08,
+    0.5
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "essence-cup-line",
+   "group": "essence.cup",
+   "layer": "main",
+   "z": 445,
+   "x": 7021,
+   "y": 668,
+   "w": 160,
+   "h": 121,
+   "d": "essence-cup-line.d.webp",
+   "t": "essence-cup-line.t.webp",
+   "dw": 640,
+   "dh": 484,
+   "tint": "ink",
+   "seq": [
+    0.46,
+    0.92
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-tray-line",
+   "group": "craft.tray",
+   "layer": "main",
+   "z": 445,
+   "x": 5676,
+   "y": 741.3333333333334,
+   "w": 136,
+   "h": 73.33333333333333,
+   "d": "craft-tray-line.d.webp",
+   "t": "craft-tray-line.t.webp",
+   "dw": 408,
+   "dh": 220,
+   "tint": "ink",
+   "seq": [
+    0.1,
+    0.7
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-wok-line",
+   "group": "craft.wok",
+   "layer": "main",
+   "z": 445,
+   "x": 5816,
+   "y": 717.3333333333334,
+   "w": 144,
+   "h": 105.33333333333333,
+   "d": "craft-wok-line.d.webp",
+   "t": "craft-wok-line.t.webp",
+   "dw": 432,
+   "dh": 316,
+   "tint": "ink",
+   "seq": [
+    0.12,
+    0.75
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-tea-line",
+   "group": "craft.tea",
+   "layer": "main",
+   "z": 445,
+   "x": 6146.666666666667,
+   "y": 784,
+   "w": 128,
+   "h": 41.333333333333336,
+   "d": "craft-tea-line.d.webp",
+   "t": "craft-tea-line.t.webp",
+   "dw": 384,
+   "dh": 124,
+   "tint": "ink",
+   "seq": [
+    0.1,
+    0.65
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p1-line",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 445,
+   "x": 4705.333333333333,
+   "y": 485.3333333333333,
+   "w": 34.666666666666664,
+   "h": 44,
+   "d": "people-p1-line.d.webp",
+   "t": "people-p1-line.t.webp",
+   "dw": 104,
+   "dh": 132,
+   "tint": "ink",
+   "seq": [
+    0.264,
+    0.31
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p2-line",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 445,
+   "x": 4813.333333333333,
+   "y": 692,
+   "w": 37.333333333333336,
+   "h": 50.666666666666664,
+   "d": "people-p2-line.d.webp",
+   "t": "people-p2-line.t.webp",
+   "dw": 112,
+   "dh": 152,
+   "tint": "ink",
+   "seq": [
+    0.526,
+    0.577
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p3-line",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 445,
+   "x": 4444,
+   "y": 668,
+   "w": 44,
+   "h": 68,
+   "d": "people-p3-line.d.webp",
+   "t": "people-p3-line.t.webp",
+   "dw": 132,
+   "dh": 204,
+   "tint": "ink",
+   "seq": [
+    0.754,
+    0.874
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "essence-cup-specks",
+   "group": "essence.cup",
+   "layer": "main",
+   "z": 446,
+   "x": 7042,
+   "y": 716,
+   "w": 123,
+   "h": 52,
+   "d": "essence-cup-specks.d.webp",
+   "t": "essence-cup-specks.t.webp",
+   "dw": 492,
+   "dh": 208,
+   "tint": "ink",
+   "seq": [
+    0.82,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-fig-a-head",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 446,
+   "x": 5954.666666666667,
+   "y": 708,
+   "w": 50.666666666666664,
+   "h": 76,
+   "d": "craft-fig-a-head.d.webp",
+   "t": "craft-fig-a-head.t.webp",
+   "dw": 152,
+   "dh": 228,
+   "tint": "ink",
+   "seq": [
+    0.156,
+    0.321
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-fig-b-head",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 446,
+   "x": 6068,
+   "y": 725.3333333333334,
+   "w": 68,
+   "h": 70.66666666666667,
+   "d": "craft-fig-b-head.d.webp",
+   "t": "craft-fig-b-head.t.webp",
+   "dw": 204,
+   "dh": 212,
+   "tint": "ink",
+   "seq": [
+    0.632,
+    0.799
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p1-head",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 446,
+   "x": 4724,
+   "y": 456,
+   "w": 34.666666666666664,
+   "h": 82.66666666666667,
+   "d": "people-p1-head.d.webp",
+   "t": "people-p1-head.t.webp",
+   "dw": 104,
+   "dh": 248,
+   "tint": "ink",
+   "seq": [
+    0.172,
+    0.36
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p1-arm",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 446,
+   "x": 4741.333333333333,
+   "y": 444,
+   "w": 34.666666666666664,
+   "h": 48,
+   "d": "people-p1-arm.d.webp",
+   "t": "people-p1-arm.t.webp",
+   "dw": 104,
+   "dh": 144,
+   "tint": "ink",
+   "seq": [
+    0.203,
+    0.432
+   ],
+   "soft": 0.08,
+   "pivot": [
+    4747,
+    487
+   ],
+   "sway": 1.8
+  },
+  {
+   "id": "people-p2-head",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 446,
+   "x": 4830.666666666667,
+   "y": 662.6666666666666,
+   "w": 34.666666666666664,
+   "h": 88,
+   "d": "people-p2-head.d.webp",
+   "t": "people-p2-head.t.webp",
+   "dw": 104,
+   "dh": 264,
+   "tint": "ink",
+   "seq": [
+    0.425,
+    0.632
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p2-arm",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 446,
+   "x": 4849.333333333333,
+   "y": 630.6666666666666,
+   "w": 41.333333333333336,
+   "h": 66.66666666666667,
+   "d": "people-p2-arm.d.webp",
+   "t": "people-p2-arm.t.webp",
+   "dw": 124,
+   "dh": 200,
+   "tint": "ink",
+   "seq": [
+    0.463,
+    0.711
+   ],
+   "soft": 0.08,
+   "pivot": [
+    4854,
+    695
+   ],
+   "sway": 1.8
+  },
+  {
+   "id": "people-p3-head",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 446,
+   "x": 4469.333333333333,
+   "y": 660,
+   "w": 54.666666666666664,
+   "h": 106.66666666666667,
+   "d": "people-p3-head.d.webp",
+   "t": "people-p3-head.t.webp",
+   "dw": 164,
+   "dh": 320,
+   "tint": "ink",
+   "seq": [
+    0.62,
+    0.935
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "essence-cup-slab-leaves",
+   "group": "essence.cup",
+   "layer": "main",
+   "z": 447,
+   "x": 6985,
+   "y": 771,
+   "w": 237,
+   "h": 19,
+   "d": "essence-cup-slab-leaves.d.webp",
+   "t": "essence-cup-slab-leaves.t.webp",
+   "dw": 948,
+   "dh": 76,
+   "tint": "ink",
+   "seq": [
+    0.86,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "essence-tea-gold",
+   "group": "essence.tea",
+   "layer": "main",
+   "z": 447,
+   "x": 7034,
+   "y": 680,
+   "w": 134,
+   "h": 28,
+   "d": "essence-tea-gold.d.webp",
+   "t": "essence-tea-gold.t.webp",
+   "dw": 536,
+   "dh": 112,
+   "tint": "gold",
+   "seq": [
+    0,
+    0.8
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "craft-tray-leaves",
+   "group": "craft.tray",
+   "layer": "main",
+   "z": 447,
+   "x": 5662.666666666667,
+   "y": 742.6666666666666,
+   "w": 133.33333333333334,
+   "h": 72,
+   "d": "craft-tray-leaves.d.webp",
+   "t": "craft-tray-leaves.t.webp",
+   "dw": 400,
+   "dh": 216,
+   "tint": "mossDeep",
+   "seq": [
+    0.5,
+    0.95
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-wok-leaves",
+   "group": "craft.wok",
+   "layer": "main",
+   "z": 447,
+   "x": 5852,
+   "y": 709.3333333333334,
+   "w": 70.66666666666667,
+   "h": 36,
+   "d": "craft-wok-leaves.d.webp",
+   "t": "craft-wok-leaves.t.webp",
+   "dw": 212,
+   "dh": 108,
+   "tint": "mossDeep",
+   "seq": [
+    0.65,
+    0.9
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-wok-fire",
+   "group": "craft.wok",
+   "layer": "main",
+   "z": 447,
+   "x": 5876,
+   "y": 786.6666666666666,
+   "w": 25.333333333333332,
+   "h": 24,
+   "d": "craft-wok-fire.d.webp",
+   "t": "craft-wok-fire.t.webp",
+   "dw": 76,
+   "dh": 72,
+   "tint": "gold",
+   "seq": [
+    0.78,
+    0.96
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-fig-b-leaves",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 447,
+   "x": 6021.333333333333,
+   "y": 797.3333333333334,
+   "w": 52,
+   "h": 20,
+   "d": "craft-fig-b-leaves.d.webp",
+   "t": "craft-fig-b-leaves.t.webp",
+   "dw": 156,
+   "dh": 60,
+   "tint": "mossDeep",
+   "seq": [
+    0.87,
+    0.935
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-tea-leaf",
+   "group": "craft.tea",
+   "layer": "main",
+   "z": 447,
+   "x": 6146.666666666667,
+   "y": 782.6666666666666,
+   "w": 166.66666666666666,
+   "h": 41.333333333333336,
+   "d": "craft-tea-leaf.d.webp",
+   "t": "craft-tea-leaf.t.webp",
+   "dw": 500,
+   "dh": 124,
+   "tint": "ink",
+   "seq": [
+    0.45,
+    0.95
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p1-buds",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 447,
+   "x": 4710.666666666667,
+   "y": 440,
+   "w": 70.66666666666667,
+   "h": 54.666666666666664,
+   "d": "people-p1-buds.d.webp",
+   "t": "people-p1-buds.t.webp",
+   "dw": 212,
+   "dh": 164,
+   "tint": "moss",
+   "seq": [
+    0.288,
+    0.44
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p2-buds",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 447,
+   "x": 4818.666666666667,
+   "y": 684,
+   "w": 26.666666666666668,
+   "h": 16,
+   "d": "people-p2-buds.d.webp",
+   "t": "people-p2-buds.t.webp",
+   "dw": 80,
+   "dh": 48,
+   "tint": "moss",
+   "seq": [
+    0.553,
+    0.588
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-p3-buds",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 447,
+   "x": 4448,
+   "y": 666.6666666666666,
+   "w": 38.666666666666664,
+   "h": 21.333333333333332,
+   "d": "people-p3-buds.d.webp",
+   "t": "people-p3-buds.t.webp",
+   "dw": 116,
+   "dh": 64,
+   "tint": "moss",
+   "seq": [
+    0.823,
+    0.873
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "essence-tea-edge",
+   "group": "essence.tea",
+   "layer": "main",
+   "z": 448,
+   "x": 7037,
+   "y": 680,
+   "w": 126,
+   "h": 29,
+   "d": "essence-tea-edge.d.webp",
+   "t": "essence-tea-edge.t.webp",
+   "dw": 504,
+   "dh": 116,
+   "tint": "bronze",
+   "seq": [
+    0.35,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "craft-tray-leaves-dark",
+   "group": "craft.tray",
+   "layer": "main",
+   "z": 448,
+   "x": 5709.333333333333,
+   "y": 748,
+   "w": 68,
+   "h": 45.333333333333336,
+   "d": "craft-tray-leaves-dark.d.webp",
+   "t": "craft-tray-leaves-dark.t.webp",
+   "dw": 204,
+   "dh": 136,
+   "tint": "inkSoft",
+   "seq": [
+    0.65,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-wok-ember",
+   "group": "craft.wok",
+   "layer": "main",
+   "z": 448,
+   "x": 5874.666666666667,
+   "y": 797.3333333333334,
+   "w": 22.666666666666668,
+   "h": 13.333333333333334,
+   "d": "craft-wok-ember.d.webp",
+   "t": "craft-wok-ember.t.webp",
+   "dw": 68,
+   "dh": 40,
+   "tint": "bronze",
+   "seq": [
+    0.82,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-fig-a-arms",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 448,
+   "x": 5925.333333333333,
+   "y": 721.3333333333334,
+   "w": 62.666666666666664,
+   "h": 41.333333333333336,
+   "d": "craft-fig-a-arms.d.webp",
+   "t": "craft-fig-a-arms.t.webp",
+   "dw": 188,
+   "dh": 124,
+   "tint": "ink",
+   "seq": [
+    0.184,
+    0.46
+   ],
+   "soft": 0.08,
+   "pivot": [
+    5979,
+    743
+   ],
+   "sway": 2.2
+  },
+  {
+   "id": "craft-fig-b-arms",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 448,
+   "x": 6054.666666666667,
+   "y": 750.6666666666666,
+   "w": 54.666666666666664,
+   "h": 60,
+   "d": "craft-fig-b-arms.d.webp",
+   "t": "craft-fig-b-arms.t.webp",
+   "dw": 164,
+   "dh": 180,
+   "tint": "ink",
+   "seq": [
+    0.649,
+    0.914
+   ],
+   "soft": 0.08,
+   "pivot": [
+    6101,
+    757
+   ],
+   "sway": 1.8
+  },
+  {
+   "id": "craft-tea-fresh",
+   "group": "craft.tea",
+   "layer": "main",
+   "z": 448,
+   "x": 6148,
+   "y": 798.6666666666666,
+   "w": 157.33333333333334,
+   "h": 18.666666666666668,
+   "d": "craft-tea-fresh.d.webp",
+   "t": "craft-tea-fresh.t.webp",
+   "dw": 472,
+   "dh": 56,
+   "tint": "mossDeep",
+   "seq": [
+    0.85,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "fore.bough.wash",
+   "group": "fore.bough",
+   "layer": "fore",
+   "z": 510,
+   "x": 1578.6666666666667,
+   "y": -26.666666666666668,
+   "w": 576,
+   "h": 309.3333333333333,
+   "d": "fore.bough.wash.d.webp",
+   "t": "fore.bough.wash.t.webp",
+   "dw": 432,
+   "dh": 232,
+   "tint": "mossDeep",
+   "seq": [
+    0.3,
+    0.8
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "fore.bough.wood",
+   "group": "fore.bough",
+   "layer": "fore",
+   "z": 511,
+   "x": 1672,
+   "y": -69.33333333333333,
+   "w": 541.3333333333334,
+   "h": 328,
+   "d": "fore.bough.wood.d.webp",
+   "t": "fore.bough.wood.t.webp",
+   "dw": 812,
+   "dh": 492,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.6
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "fore.bough.needles",
+   "group": "fore.bough",
+   "layer": "fore",
+   "z": 512,
+   "x": 1586.6666666666667,
+   "y": -24,
+   "w": 562.6666666666666,
+   "h": 301.3333333333333,
+   "d": "fore.bough.needles.d.webp",
+   "t": "fore.bough.needles.t.webp",
+   "dw": 844,
+   "dh": 452,
+   "tint": "ink",
+   "seq": [
+    0.35,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "fore.f1.paper",
+   "group": "fore.f1",
+   "layer": "fore",
+   "z": 513,
+   "x": 474.6666666666667,
+   "y": 885.3333333333334,
+   "w": 282.6666666666667,
+   "h": 138.66666666666666,
+   "d": "fore.f1.paper.d.webp",
+   "t": "fore.f1.paper.t.webp",
+   "dw": 212,
+   "dh": 104,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "fore.f4.paper",
+   "group": "fore.f4",
+   "layer": "fore",
+   "z": 513,
+   "x": 4170.666666666667,
+   "y": 890.6666666666666,
+   "w": 234.66666666666666,
+   "h": 128,
+   "d": "fore.f4.paper.d.webp",
+   "t": "fore.f4.paper.t.webp",
+   "dw": 176,
+   "dh": 96,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "fore.f6.paper",
+   "group": "fore.f6",
+   "layer": "fore",
+   "z": 513,
+   "x": 6576,
+   "y": 906.6666666666666,
+   "w": 272,
+   "h": 117.33333333333333,
+   "d": "fore.f6.paper.d.webp",
+   "t": "fore.f6.paper.t.webp",
+   "dw": 204,
+   "dh": 88,
+   "tint": "ink",
+   "seq": [
+    0,
+    0.4
+   ],
+   "soft": 0.12,
+   "blend": "knock"
+  },
+  {
+   "id": "fore.f1.tone",
+   "group": "fore.f1",
+   "layer": "fore",
+   "z": 514,
+   "x": 405.3333333333333,
+   "y": 885.3333333333334,
+   "w": 352,
+   "h": 138.66666666666666,
+   "d": "fore.f1.tone.d.webp",
+   "t": "fore.f1.tone.t.webp",
+   "dw": 264,
+   "dh": 104,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.6
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f2.tone",
+   "group": "fore.f2",
+   "layer": "fore",
+   "z": 514,
+   "x": 1856,
+   "y": 938.6666666666666,
+   "w": 154.66666666666666,
+   "h": 74.66666666666667,
+   "d": "fore.f2.tone.d.webp",
+   "t": "fore.f2.tone.t.webp",
+   "dw": 116,
+   "dh": 56,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.6
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f3.tone",
+   "group": "fore.f3",
+   "layer": "fore",
+   "z": 514,
+   "x": 2634.6666666666665,
+   "y": 688,
+   "w": 16,
+   "h": 16,
+   "d": "fore.f3.tone.d.webp",
+   "t": "fore.f3.tone.t.webp",
+   "dw": 12,
+   "dh": 12,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.6
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f4.tone",
+   "group": "fore.f4",
+   "layer": "fore",
+   "z": 514,
+   "x": 4117.333333333333,
+   "y": 890.6666666666666,
+   "w": 293.3333333333333,
+   "h": 133.33333333333334,
+   "d": "fore.f4.tone.d.webp",
+   "t": "fore.f4.tone.t.webp",
+   "dw": 220,
+   "dh": 100,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.6
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f5.tone",
+   "group": "fore.f5",
+   "layer": "fore",
+   "z": 514,
+   "x": 5248,
+   "y": 954.6666666666666,
+   "w": 112,
+   "h": 53.333333333333336,
+   "d": "fore.f5.tone.d.webp",
+   "t": "fore.f5.tone.t.webp",
+   "dw": 84,
+   "dh": 40,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.6
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f6.tone",
+   "group": "fore.f6",
+   "layer": "fore",
+   "z": 514,
+   "x": 6570.666666666667,
+   "y": 906.6666666666666,
+   "w": 277.3333333333333,
+   "h": 112,
+   "d": "fore.f6.tone.d.webp",
+   "t": "fore.f6.tone.t.webp",
+   "dw": 208,
+   "dh": 84,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.6
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f7.tone",
+   "group": "fore.f7",
+   "layer": "fore",
+   "z": 514,
+   "x": 7530.666666666667,
+   "y": 954.6666666666666,
+   "w": 138.66666666666666,
+   "h": 64,
+   "d": "fore.f7.tone.d.webp",
+   "t": "fore.f7.tone.t.webp",
+   "dw": 104,
+   "dh": 48,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.6
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f1.moss",
+   "group": "fore.f1",
+   "layer": "fore",
+   "z": 516,
+   "x": 517.3333333333334,
+   "y": 906.6666666666666,
+   "w": 218.66666666666666,
+   "h": 96,
+   "d": "fore.f1.moss.d.webp",
+   "t": "fore.f1.moss.t.webp",
+   "dw": 164,
+   "dh": 72,
+   "tint": "mossDeep",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f4.moss",
+   "group": "fore.f4",
+   "layer": "fore",
+   "z": 516,
+   "x": 4181.333333333333,
+   "y": 933.3333333333334,
+   "w": 208,
+   "h": 64,
+   "d": "fore.f4.moss.d.webp",
+   "t": "fore.f4.moss.t.webp",
+   "dw": 156,
+   "dh": 48,
+   "tint": "mossDeep",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f6.moss",
+   "group": "fore.f6",
+   "layer": "fore",
+   "z": 516,
+   "x": 6634.666666666667,
+   "y": 944,
+   "w": 202.66666666666666,
+   "h": 53.333333333333336,
+   "d": "fore.f6.moss.d.webp",
+   "t": "fore.f6.moss.t.webp",
+   "dw": 152,
+   "dh": 40,
+   "tint": "mossDeep",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f1.ink",
+   "group": "fore.f1",
+   "layer": "fore",
+   "z": 517,
+   "x": 342.4,
+   "y": 854.4,
+   "w": 438.4,
+   "h": 153.6,
+   "d": "fore.f1.ink.d.webp",
+   "t": "fore.f1.ink.t.webp",
+   "dw": 548,
+   "dh": 192,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f2.ink",
+   "group": "fore.f2",
+   "layer": "fore",
+   "z": 517,
+   "x": 1814.4,
+   "y": 870.4,
+   "w": 192,
+   "h": 137.6,
+   "d": "fore.f2.ink.d.webp",
+   "t": "fore.f2.ink.t.webp",
+   "dw": 240,
+   "dh": 172,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f3.ink",
+   "group": "fore.f3",
+   "layer": "fore",
+   "z": 517,
+   "x": 2864,
+   "y": 944,
+   "w": 217.6,
+   "h": 73.6,
+   "d": "fore.f3.ink.d.webp",
+   "t": "fore.f3.ink.t.webp",
+   "dw": 272,
+   "dh": 92,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f4.ink",
+   "group": "fore.f4",
+   "layer": "fore",
+   "z": 517,
+   "x": 4121.6,
+   "y": 857.6,
+   "w": 300.8,
+   "h": 153.6,
+   "d": "fore.f4.ink.d.webp",
+   "t": "fore.f4.ink.t.webp",
+   "dw": 376,
+   "dh": 192,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f5.ink",
+   "group": "fore.f5",
+   "layer": "fore",
+   "z": 517,
+   "x": 5216,
+   "y": 889.6,
+   "w": 156.8,
+   "h": 121.6,
+   "d": "fore.f5.ink.d.webp",
+   "t": "fore.f5.ink.t.webp",
+   "dw": 196,
+   "dh": 152,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f6.ink",
+   "group": "fore.f6",
+   "layer": "fore",
+   "z": 517,
+   "x": 6476.8,
+   "y": 876.8,
+   "w": 371.2,
+   "h": 131.2,
+   "d": "fore.f6.ink.d.webp",
+   "t": "fore.f6.ink.t.webp",
+   "dw": 464,
+   "dh": 164,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  },
+  {
+   "id": "fore.f7.ink",
+   "group": "fore.f7",
+   "layer": "fore",
+   "z": 517,
+   "x": 7481.6,
+   "y": 867.2,
+   "w": 188.8,
+   "h": 140.8,
+   "d": "fore.f7.ink.d.webp",
+   "t": "fore.f7.ink.t.webp",
+   "dw": 236,
+   "dh": 176,
+   "tint": "ink",
+   "seq": [
+    0.2,
+    1
+   ],
+   "soft": 0.12
+  }
+ ]
+}

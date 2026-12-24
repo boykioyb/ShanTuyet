@@ -1,0 +1,1382 @@
+{
+ "world": {
+  "w": 8000,
+  "h": 1000
+ },
+ "paper": {
+  "src": "paper.webp",
+  "size": 1024
+ },
+ "sprites": [
+  {
+   "id": "sky-wash-0",
+   "group": "sky.wash",
+   "layer": "sky",
+   "z": 0,
+   "x": 312,
+   "y": 60,
+   "w": 1176,
+   "h": 220,
+   "d": "sky-wash-0.d.webp",
+   "t": "sky-wash-0.t.webp",
+   "dw": 588,
+   "dh": 112,
+   "tint": "mist",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.5
+  },
+  {
+   "id": "sky-wash-1",
+   "group": "sky.wash",
+   "layer": "sky",
+   "z": 0,
+   "x": 2200,
+   "y": 20,
+   "w": 1400,
+   "h": 220,
+   "d": "sky-wash-1.d.webp",
+   "t": "sky-wash-1.t.webp",
+   "dw": 700,
+   "dh": 112,
+   "tint": "mist",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.5
+  },
+  {
+   "id": "sky-wash-2",
+   "group": "sky.wash",
+   "layer": "sky",
+   "z": 0,
+   "x": 4556,
+   "y": 80,
+   "w": 1288,
+   "h": 220,
+   "d": "sky-wash-2.d.webp",
+   "t": "sky-wash-2.t.webp",
+   "dw": 644,
+   "dh": 112,
+   "tint": "mist",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.5
+  },
+  {
+   "id": "sky-wash-3",
+   "group": "sky.wash",
+   "layer": "sky",
+   "z": 0,
+   "x": 6712,
+   "y": 40,
+   "w": 1176,
+   "h": 220,
+   "d": "sky-wash-3.d.webp",
+   "t": "sky-wash-3.t.webp",
+   "dw": 588,
+   "dh": 112,
+   "tint": "mist",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.5
+  },
+  {
+   "id": "far~0",
+   "group": "far.ridge",
+   "layer": "far",
+   "z": 100,
+   "x": -200,
+   "y": 150,
+   "w": 1400,
+   "h": 640,
+   "d": "far~0.d.webp",
+   "t": "far~0.t.webp",
+   "dw": 1052,
+   "dh": 480,
+   "tint": "mist",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "seam": true
+  },
+  {
+   "id": "far~1",
+   "group": "far.ridge",
+   "layer": "far",
+   "z": 100,
+   "x": 1200,
+   "y": 150,
+   "w": 1400,
+   "h": 640,
+   "d": "far~1.d.webp",
+   "t": "far~1.t.webp",
+   "dw": 1052,
+   "dh": 480,
+   "tint": "mist",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "seam": true
+  },
+  {
+   "id": "far~2",
+   "group": "far.ridge",
+   "layer": "far",
+   "z": 100,
+   "x": 2600,
+   "y": 150,
+   "w": 1400,
+   "h": 640,
+   "d": "far~2.d.webp",
+   "t": "far~2.t.webp",
+   "dw": 1052,
+   "dh": 480,
+   "tint": "mist",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "seam": true
+  },
+  {
+   "id": "far~3",
+   "group": "far.ridge",
+   "layer": "far",
+   "z": 100,
+   "x": 4000,
+   "y": 150,
+   "w": 1400,
+   "h": 640,
+   "d": "far~3.d.webp",
+   "t": "far~3.t.webp",
+   "dw": 1052,
+   "dh": 480,
+   "tint": "mist",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "seam": true
+  },
+  {
+   "id": "far~4",
+   "group": "far.ridge",
+   "layer": "far",
+   "z": 100,
+   "x": 5400,
+   "y": 150,
+   "w": 1400,
+   "h": 640,
+   "d": "far~4.d.webp",
+   "t": "far~4.t.webp",
+   "dw": 1052,
+   "dh": 480,
+   "tint": "mist",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "seam": true
+  },
+  {
+   "id": "far~5",
+   "group": "far.ridge",
+   "layer": "far",
+   "z": 100,
+   "x": 6800,
+   "y": 150,
+   "w": 1200,
+   "h": 640,
+   "d": "far~5.d.webp",
+   "t": "far~5.t.webp",
+   "dw": 900,
+   "dh": 480,
+   "tint": "mist",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "seam": true
+  },
+  {
+   "id": "mid~0",
+   "group": "mid.ridge",
+   "layer": "mid",
+   "z": 200,
+   "x": -200,
+   "y": 420,
+   "w": 1400,
+   "h": 500,
+   "d": "mid~0.d.webp",
+   "t": "mid~0.t.webp",
+   "dw": 1400,
+   "dh": 500,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "seam": true
+  },
+  {
+   "id": "mid~1",
+   "group": "mid.ridge",
+   "layer": "mid",
+   "z": 200,
+   "x": 1200,
+   "y": 420,
+   "w": 1400,
+   "h": 500,
+   "d": "mid~1.d.webp",
+   "t": "mid~1.t.webp",
+   "dw": 1400,
+   "dh": 500,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "seam": true
+  },
+  {
+   "id": "mid~2",
+   "group": "mid.ridge",
+   "layer": "mid",
+   "z": 200,
+   "x": 2600,
+   "y": 420,
+   "w": 1400,
+   "h": 500,
+   "d": "mid~2.d.webp",
+   "t": "mid~2.t.webp",
+   "dw": 1400,
+   "dh": 500,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "seam": true
+  },
+  {
+   "id": "mid~3",
+   "group": "mid.ridge",
+   "layer": "mid",
+   "z": 200,
+   "x": 4000,
+   "y": 420,
+   "w": 1400,
+   "h": 500,
+   "d": "mid~3.d.webp",
+   "t": "mid~3.t.webp",
+   "dw": 1400,
+   "dh": 500,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "seam": true
+  },
+  {
+   "id": "mid~4",
+   "group": "mid.ridge",
+   "layer": "mid",
+   "z": 200,
+   "x": 5400,
+   "y": 420,
+   "w": 1400,
+   "h": 500,
+   "d": "mid~4.d.webp",
+   "t": "mid~4.t.webp",
+   "dw": 1400,
+   "dh": 500,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "seam": true
+  },
+  {
+   "id": "mid~5",
+   "group": "mid.ridge",
+   "layer": "mid",
+   "z": 200,
+   "x": 6800,
+   "y": 420,
+   "w": 1200,
+   "h": 500,
+   "d": "mid~5.d.webp",
+   "t": "mid~5.t.webp",
+   "dw": 1200,
+   "dh": 500,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1,
+   "seam": true
+  },
+  {
+   "id": "near-ridge-0",
+   "group": "near.ridge",
+   "layer": "near",
+   "z": 300,
+   "x": 60,
+   "y": 560,
+   "w": 940,
+   "h": 380,
+   "d": "near-ridge-0.d.webp",
+   "t": "near-ridge-0.t.webp",
+   "dw": 1176,
+   "dh": 476,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near-ridge-1",
+   "group": "near.ridge",
+   "layer": "near",
+   "z": 300,
+   "x": 1500,
+   "y": 560,
+   "w": 750,
+   "h": 380,
+   "d": "near-ridge-1.d.webp",
+   "t": "near-ridge-1.t.webp",
+   "dw": 936,
+   "dh": 476,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near-ridge-2",
+   "group": "near.ridge",
+   "layer": "near",
+   "z": 300,
+   "x": 4200,
+   "y": 560,
+   "w": 1300,
+   "h": 380,
+   "d": "near-ridge-2.d.webp",
+   "t": "near-ridge-2.t.webp",
+   "dw": 1624,
+   "dh": 476,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near-ridge-3",
+   "group": "near.ridge",
+   "layer": "near",
+   "z": 300,
+   "x": 6300,
+   "y": 560,
+   "w": 700,
+   "h": 380,
+   "d": "near-ridge-3.d.webp",
+   "t": "near-ridge-3.t.webp",
+   "dw": 876,
+   "dh": 476,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.1
+  },
+  {
+   "id": "near-pine-0",
+   "group": "near.pine",
+   "layer": "near",
+   "z": 300,
+   "x": 650,
+   "y": 570,
+   "w": 220,
+   "h": 220,
+   "d": "near-pine-0.d.webp",
+   "t": "near-pine-0.t.webp",
+   "dw": 276,
+   "dh": 276,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    760,
+    760
+   ],
+   "sway": 0.5
+  },
+  {
+   "id": "near-pine-1",
+   "group": "near.pine",
+   "layer": "near",
+   "z": 300,
+   "x": 770,
+   "y": 595,
+   "w": 220,
+   "h": 220,
+   "d": "near-pine-1.d.webp",
+   "t": "near-pine-1.t.webp",
+   "dw": 276,
+   "dh": 276,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    880,
+    785
+   ],
+   "sway": 0.5
+  },
+  {
+   "id": "near-pine-2",
+   "group": "near.pine",
+   "layer": "near",
+   "z": 300,
+   "x": 1640,
+   "y": 605,
+   "w": 220,
+   "h": 220,
+   "d": "near-pine-2.d.webp",
+   "t": "near-pine-2.t.webp",
+   "dw": 276,
+   "dh": 276,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    1750,
+    795
+   ],
+   "sway": 0.5
+  },
+  {
+   "id": "near-pine-3",
+   "group": "near.pine",
+   "layer": "near",
+   "z": 300,
+   "x": 1890,
+   "y": 615,
+   "w": 220,
+   "h": 220,
+   "d": "near-pine-3.d.webp",
+   "t": "near-pine-3.t.webp",
+   "dw": 276,
+   "dh": 276,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    2000,
+    805
+   ],
+   "sway": 0.5
+  },
+  {
+   "id": "ground~0",
+   "group": "ground.line",
+   "layer": "main",
+   "z": 400,
+   "x": 0,
+   "y": 720,
+   "w": 1000,
+   "h": 120,
+   "d": "ground~0.d.webp",
+   "t": "ground~0.t.webp",
+   "dw": 2000,
+   "dh": 240,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "seam": true
+  },
+  {
+   "id": "ground~1",
+   "group": "ground.line",
+   "layer": "main",
+   "z": 400,
+   "x": 1000,
+   "y": 720,
+   "w": 1000,
+   "h": 120,
+   "d": "ground~1.d.webp",
+   "t": "ground~1.t.webp",
+   "dw": 2000,
+   "dh": 240,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "seam": true
+  },
+  {
+   "id": "ground~2",
+   "group": "ground.line",
+   "layer": "main",
+   "z": 400,
+   "x": 2000,
+   "y": 720,
+   "w": 1000,
+   "h": 120,
+   "d": "ground~2.d.webp",
+   "t": "ground~2.t.webp",
+   "dw": 2000,
+   "dh": 240,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "seam": true
+  },
+  {
+   "id": "ground~3",
+   "group": "ground.line",
+   "layer": "main",
+   "z": 400,
+   "x": 3000,
+   "y": 720,
+   "w": 1000,
+   "h": 120,
+   "d": "ground~3.d.webp",
+   "t": "ground~3.t.webp",
+   "dw": 2000,
+   "dh": 240,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "seam": true
+  },
+  {
+   "id": "ground~4",
+   "group": "ground.line",
+   "layer": "main",
+   "z": 400,
+   "x": 4000,
+   "y": 720,
+   "w": 1000,
+   "h": 120,
+   "d": "ground~4.d.webp",
+   "t": "ground~4.t.webp",
+   "dw": 2000,
+   "dh": 240,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "seam": true
+  },
+  {
+   "id": "ground~5",
+   "group": "ground.line",
+   "layer": "main",
+   "z": 400,
+   "x": 5000,
+   "y": 720,
+   "w": 1000,
+   "h": 120,
+   "d": "ground~5.d.webp",
+   "t": "ground~5.t.webp",
+   "dw": 2000,
+   "dh": 240,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "seam": true
+  },
+  {
+   "id": "ground~6",
+   "group": "ground.line",
+   "layer": "main",
+   "z": 400,
+   "x": 6000,
+   "y": 720,
+   "w": 1000,
+   "h": 120,
+   "d": "ground~6.d.webp",
+   "t": "ground~6.t.webp",
+   "dw": 2000,
+   "dh": 240,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "seam": true
+  },
+  {
+   "id": "ground~7",
+   "group": "ground.line",
+   "layer": "main",
+   "z": 400,
+   "x": 7000,
+   "y": 720,
+   "w": 1000,
+   "h": 120,
+   "d": "ground~7.d.webp",
+   "t": "ground~7.t.webp",
+   "dw": 2000,
+   "dh": 240,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "seam": true
+  },
+  {
+   "id": "seed-soil",
+   "group": "seed.soil",
+   "layer": "main",
+   "z": 400,
+   "x": 1980,
+   "y": 740,
+   "w": 660,
+   "h": 220,
+   "d": "seed-soil.d.webp",
+   "t": "seed-soil.t.webp",
+   "dw": 1320,
+   "dh": 440,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "seed-seed",
+   "group": "seed.seed",
+   "layer": "main",
+   "z": 400,
+   "x": 2260,
+   "y": 790,
+   "w": 80,
+   "h": 60,
+   "d": "seed-seed.d.webp",
+   "t": "seed-seed.t.webp",
+   "dw": 160,
+   "dh": 120,
+   "tint": "bronze",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "seed-root",
+   "group": "seed.root",
+   "layer": "main",
+   "z": 400,
+   "x": 2160,
+   "y": 810,
+   "w": 280,
+   "h": 160,
+   "d": "seed-root.d.webp",
+   "t": "seed-root.t.webp",
+   "dw": 560,
+   "dh": 320,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "seed-sprout",
+   "group": "seed.sprout",
+   "layer": "main",
+   "z": 400,
+   "x": 2230,
+   "y": 700,
+   "w": 140,
+   "h": 120,
+   "d": "seed-sprout.d.webp",
+   "t": "seed-sprout.t.webp",
+   "dw": 280,
+   "dh": 240,
+   "tint": "mossDeep",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    2300,
+    812
+   ],
+   "sway": 0.6
+  },
+  {
+   "id": "tree-s2",
+   "group": "tree.s2",
+   "layer": "main",
+   "z": 400,
+   "x": 2257,
+   "y": 678.48,
+   "w": 156,
+   "h": 115.19999999999999,
+   "d": "tree-s2.d.webp",
+   "t": "tree-s2.t.webp",
+   "dw": 312,
+   "dh": 232,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    2335,
+    786
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "tree-s3",
+   "group": "tree.s3",
+   "layer": "main",
+   "z": 400,
+   "x": 2194,
+   "y": 566.72,
+   "w": 312,
+   "h": 232.79999999999998,
+   "d": "tree-s3.d.webp",
+   "t": "tree-s3.t.webp",
+   "dw": 624,
+   "dh": 464,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    2350,
+    784
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "tree-s4",
+   "group": "tree.s4",
+   "layer": "main",
+   "z": 400,
+   "x": 2115,
+   "y": 432.56,
+   "w": 520,
+   "h": 374.4,
+   "d": "tree-s4.d.webp",
+   "t": "tree-s4.t.webp",
+   "dw": 1040,
+   "dh": 748,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    2375,
+    782
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "tree-green",
+   "group": "tree.green",
+   "layer": "main",
+   "z": 400,
+   "x": 2130,
+   "y": 450,
+   "w": 490,
+   "h": 190,
+   "d": "tree-green.d.webp",
+   "t": "tree-green.t.webp",
+   "dw": 980,
+   "dh": 380,
+   "tint": "moss",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.6
+  },
+  {
+   "id": "anc-rock",
+   "group": "ancient.rock",
+   "layer": "main",
+   "z": 400,
+   "x": 3440,
+   "y": 660,
+   "w": 720,
+   "h": 200,
+   "d": "anc-rock.d.webp",
+   "t": "anc-rock.t.webp",
+   "dw": 1440,
+   "dh": 400,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "anc-root",
+   "group": "ancient.root",
+   "layer": "main",
+   "z": 400,
+   "x": 3540,
+   "y": 660,
+   "w": 520,
+   "h": 170,
+   "d": "anc-root.d.webp",
+   "t": "anc-root.t.webp",
+   "dw": 1040,
+   "dh": 340,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "anc-trunk",
+   "group": "ancient.trunk",
+   "layer": "main",
+   "z": 400,
+   "x": 3650,
+   "y": 330,
+   "w": 320,
+   "h": 410,
+   "d": "anc-trunk.d.webp",
+   "t": "anc-trunk.t.webp",
+   "dw": 640,
+   "dh": 820,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    3800,
+    730
+   ],
+   "sway": 0.15
+  },
+  {
+   "id": "anc-branch",
+   "group": "ancient.branch",
+   "layer": "main",
+   "z": 400,
+   "x": 3440,
+   "y": 200,
+   "w": 760,
+   "h": 380,
+   "d": "anc-branch.d.webp",
+   "t": "anc-branch.t.webp",
+   "dw": 1520,
+   "dh": 760,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    3800,
+    730
+   ],
+   "sway": 0.2
+  },
+  {
+   "id": "anc-canopy",
+   "group": "ancient.canopy",
+   "layer": "main",
+   "z": 400,
+   "x": 3300,
+   "y": 130,
+   "w": 1040,
+   "h": 360,
+   "d": "anc-canopy.d.webp",
+   "t": "anc-canopy.t.webp",
+   "dw": 2080,
+   "dh": 720,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.14,
+   "pivot": [
+    3800,
+    730
+   ],
+   "sway": 0.3
+  },
+  {
+   "id": "anc-moss",
+   "group": "ancient.moss",
+   "layer": "main",
+   "z": 400,
+   "x": 3660,
+   "y": 420,
+   "w": 280,
+   "h": 340,
+   "d": "anc-moss.d.webp",
+   "t": "anc-moss.t.webp",
+   "dw": 560,
+   "dh": 680,
+   "tint": "moss",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.6
+  },
+  {
+   "id": "anc-bud",
+   "group": "ancient.bud",
+   "layer": "main",
+   "z": 400,
+   "x": 3420,
+   "y": 160,
+   "w": 820,
+   "h": 260,
+   "d": "anc-bud.d.webp",
+   "t": "anc-bud.t.webp",
+   "dw": 1640,
+   "dh": 520,
+   "tint": "mossDeep",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "people-tree-0",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 400,
+   "x": 4312,
+   "y": 434,
+   "w": 416,
+   "h": 360,
+   "d": "people-tree-0.d.webp",
+   "t": "people-tree-0.t.webp",
+   "dw": 832,
+   "dh": 720,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    0.6
+   ],
+   "soft": 0.08,
+   "pivot": [
+    4520,
+    770
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "people-tree-1",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 400,
+   "x": 4717,
+   "y": 377.04,
+   "w": 546,
+   "h": 429.59999999999997,
+   "d": "people-tree-1.d.webp",
+   "t": "people-tree-1.t.webp",
+   "dw": 1092,
+   "dh": 860,
+   "tint": "ink",
+   "seq": [
+    0.25,
+    0.85
+   ],
+   "soft": 0.08,
+   "pivot": [
+    4990,
+    778
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "people-tree-2",
+   "group": "people.tree",
+   "layer": "main",
+   "z": 400,
+   "x": 5174,
+   "y": 510.24,
+   "w": 312,
+   "h": 297.59999999999997,
+   "d": "people-tree-2.d.webp",
+   "t": "people-tree-2.t.webp",
+   "dw": 624,
+   "dh": 596,
+   "tint": "inkSoft",
+   "seq": [
+    0.5,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    5330,
+    788
+   ],
+   "sway": 0.25
+  },
+  {
+   "id": "people-fig",
+   "group": "people.fig",
+   "layer": "main",
+   "z": 400,
+   "x": 4620,
+   "y": 500,
+   "w": 340,
+   "h": 290,
+   "d": "people-fig.d.webp",
+   "t": "people-fig.t.webp",
+   "dw": 680,
+   "dh": 580,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-house",
+   "group": "craft.house",
+   "layer": "main",
+   "z": 400,
+   "x": 5480,
+   "y": 480,
+   "w": 780,
+   "h": 340,
+   "d": "craft-house.d.webp",
+   "t": "craft-house.t.webp",
+   "dw": 1560,
+   "dh": 680,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-tray",
+   "group": "craft.tray",
+   "layer": "main",
+   "z": 400,
+   "x": 5580,
+   "y": 680,
+   "w": 220,
+   "h": 130,
+   "d": "craft-tray.d.webp",
+   "t": "craft-tray.t.webp",
+   "dw": 440,
+   "dh": 260,
+   "tint": "bronze",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-wok",
+   "group": "craft.wok",
+   "layer": "main",
+   "z": 400,
+   "x": 5750,
+   "y": 650,
+   "w": 200,
+   "h": 170,
+   "d": "craft-wok.d.webp",
+   "t": "craft-wok.t.webp",
+   "dw": 400,
+   "dh": 340,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-fig",
+   "group": "craft.fig",
+   "layer": "main",
+   "z": 400,
+   "x": 5930,
+   "y": 590,
+   "w": 170,
+   "h": 220,
+   "d": "craft-fig.d.webp",
+   "t": "craft-fig.t.webp",
+   "dw": 340,
+   "dh": 440,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "craft-tea",
+   "group": "craft.tea",
+   "layer": "main",
+   "z": 400,
+   "x": 6070,
+   "y": 700,
+   "w": 200,
+   "h": 120,
+   "d": "craft-tea.d.webp",
+   "t": "craft-tea.t.webp",
+   "dw": 400,
+   "dh": 240,
+   "tint": "mossDeep",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "essence-cup",
+   "group": "essence.cup",
+   "layer": "main",
+   "z": 400,
+   "x": 7000,
+   "y": 690,
+   "w": 200,
+   "h": 130,
+   "d": "essence-cup.d.webp",
+   "t": "essence-cup.t.webp",
+   "dw": 400,
+   "dh": 260,
+   "tint": "ink",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08
+  },
+  {
+   "id": "essence-tea",
+   "group": "essence.tea",
+   "layer": "main",
+   "z": 401,
+   "x": 7040,
+   "y": 720,
+   "w": 120,
+   "h": 34,
+   "d": "essence-tea.d.webp",
+   "t": "essence-tea.t.webp",
+   "dw": 240,
+   "dh": 68,
+   "tint": "gold",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.6
+  },
+  {
+   "id": "essence-mountain",
+   "group": "essence.mountain",
+   "layer": "main",
+   "z": 399,
+   "x": 6500,
+   "y": 150,
+   "w": 1200,
+   "h": 460,
+   "d": "essence-mountain.d.webp",
+   "t": "essence-mountain.t.webp",
+   "dw": 2400,
+   "dh": 920,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.18
+  },
+  {
+   "id": "fore-grass-0",
+   "group": "fore.grass",
+   "layer": "fore",
+   "z": 500,
+   "x": 120,
+   "y": 830,
+   "w": 400,
+   "h": 180,
+   "d": "fore-grass-0.d.webp",
+   "t": "fore-grass-0.t.webp",
+   "dw": 600,
+   "dh": 272,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    320,
+    990
+   ],
+   "sway": 0.9
+  },
+  {
+   "id": "fore-grass-1",
+   "group": "fore.grass",
+   "layer": "fore",
+   "z": 500,
+   "x": 2950,
+   "y": 830,
+   "w": 400,
+   "h": 180,
+   "d": "fore-grass-1.d.webp",
+   "t": "fore-grass-1.t.webp",
+   "dw": 600,
+   "dh": 272,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    3150,
+    990
+   ],
+   "sway": 0.9
+  },
+  {
+   "id": "fore-grass-2",
+   "group": "fore.grass",
+   "layer": "fore",
+   "z": 500,
+   "x": 5050,
+   "y": 830,
+   "w": 400,
+   "h": 180,
+   "d": "fore-grass-2.d.webp",
+   "t": "fore-grass-2.t.webp",
+   "dw": 600,
+   "dh": 272,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    5250,
+    990
+   ],
+   "sway": 0.9
+  },
+  {
+   "id": "fore-grass-3",
+   "group": "fore.grass",
+   "layer": "fore",
+   "z": 500,
+   "x": 7450,
+   "y": 830,
+   "w": 400,
+   "h": 180,
+   "d": "fore-grass-3.d.webp",
+   "t": "fore-grass-3.t.webp",
+   "dw": 600,
+   "dh": 272,
+   "tint": "inkSoft",
+   "seq": [
+    0,
+    1
+   ],
+   "soft": 0.08,
+   "pivot": [
+    7650,
+    990
+   ],
+   "sway": 0.9
+  }
+ ]
+}

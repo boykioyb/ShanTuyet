@@ -1,0 +1,569 @@
+{
+  "brand": {
+    "name": "Shanvi",
+    "site": "https://shanvi.vn/",
+    "tagline": "Tinh hoa trà việt",
+    "collection": "Bách Đại Shan",
+    "origin": "Trà Shan Tuyết của Shanvi được hái thủ công từ những cây trà cổ thụ mọc hoang dã trên các đỉnh núi cao hơn 1.000 mét thuộc dãy Tây Côn Lĩnh – Hà Giang.",
+    "contact": {
+      "phone": "0705.146.789",
+      "zalo": null,
+      "email": "info@shanvi.vn",
+      "address": "15 Lê Văn Thiêm, Thanh Xuân, Hà Nội",
+      "facebook": null,
+      "contactPage": "https://shanvi.vn/lien-he/"
+    },
+    "source": {
+      "tagline": "https://shanvi.vn/",
+      "origin": "https://shanvi.vn/gioi-thieu/",
+      "contact": "https://shanvi.vn/lien-he/"
+    }
+  },
+  "products": [
+    {
+      "id": "ngan-bach-shan",
+      "type": "bach",
+      "name": "Ngân Bạch Shan",
+      "kind": "Bạch trà",
+      "pluck": "1 tôm",
+      "summary": "Ngân Bạch Shan là dòng bạch trà thượng phẩm, chỉ sử dụng duy nhất những búp non 1 tôm vào đầu xuân – khi nhụy trà còn phủ lớp lông tơ trắng như tuyết bạc.",
+      "taste": "Nước trong vắt ánh trắng ngà, hương thanh tao tựa hoa rừng đầu hạ, vị ngọt tinh khiết, êm dịu kéo dài, để lại cảm giác thanh lọc và khoáng đạt.",
+      "liquor": "Nước trong vắt ánh trắng ngà",
+      "origin": "Trà Shan Tuyết Tây Côn Lĩnh, hái thủ công từ những cây trà cổ thụ hàng trăm năm tuổi ở vùng cao trên 1.500m, nơi khí hậu khắc nghiệt nhưng trong lành, kết tinh linh khí trời đất.",
+      "url": "https://shanvi.vn/pham-tra/ngan-bach-shan/",
+      "photos": [
+        {
+          "src": "/products/ngan-bach-shan/01.webp",
+          "src2x": "/products/ngan-bach-shan/01@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Búp trà trắng bạc Ngân Bạch Shan trên đĩa gốm cầm trên tay",
+          "shows": "leaf"
+        }
+      ],
+      "packs": [
+        {
+          "name": "Hộp giấy",
+          "price": 550000,
+          "regular": 550000,
+          "inStock": false
+        },
+        {
+          "name": "Hộp thiếc",
+          "price": 550000,
+          "regular": 550000,
+          "inStock": false
+        },
+        {
+          "name": "Túi zip 100gr",
+          "price": 520000,
+          "regular": 520000,
+          "inStock": false
+        }
+      ],
+      "priceFrom": 520000,
+      "onSale": false,
+      "source": "https://shanvi.vn/pham-tra/ngan-bach-shan/"
+    },
+    {
+      "id": "ngoc-bach-shan",
+      "type": "bach",
+      "name": "Ngọc Bạch Shan",
+      "kind": "Bạch trà",
+      "pluck": "1 búp 1 lá",
+      "summary": "Ngọc Bạch Shan là dòng bạch trà mẫu đơn – loại trà được ví như đóa hoa trắng giữa núi rừng Tây Côn Lĩnh. Tên gọi “Ngọc Bạch” gợi sự thanh khiết, trong trẻo, tựa viên ngọc sáng giữa sương mù miền cao.",
+      "taste": "Nước trà ánh vàng nhạt pha sắc xanh ngọc, hương thoảng hoa dại và cỏ non, vị ngọt dịu mát, thanh thanh, càng uống càng thấy vị ngọt thấm dần, để lại cảm giác nhẹ bẫng như mây núi.",
+      "liquor": "Nước trà ánh vàng nhạt pha sắc xanh ngọc",
+      "origin": "Thu hái từ những cây trà Shan Tuyết cổ thụ hàng trăm năm tuổi trên dãy Tây Côn Lĩnh, chế biến thủ công bởi nghệ nhân bản địa, giữ trọn hương vị tinh khôi của núi rừng Hà Giang.",
+      "url": "https://shanvi.vn/pham-tra/ngoc-bach-shan/",
+      "photos": [
+        {
+          "src": "/products/ngoc-bach-shan/01.webp",
+          "src2x": "/products/ngoc-bach-shan/01@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Hộp giấy màu kem Ngọc Bạch Shan, nhãn Shanvi Premium White Tea",
+          "shows": "box"
+        },
+        {
+          "src": "/products/ngoc-bach-shan/07.webp",
+          "src2x": "/products/ngoc-bach-shan/07@2x.webp",
+          "w": 640,
+          "h": 471,
+          "alt": "Hộp Ngọc Bạch Shan nhìn từ mặt minh họa người hái trà và mã QR",
+          "shows": "box"
+        },
+        {
+          "src": "/products/ngoc-bach-shan/02.webp",
+          "src2x": "/products/ngoc-bach-shan/02@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Trà khô Ngọc Bạch Shan và thìa gỗ trên vải trắng",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/ngoc-bach-shan/03.webp",
+          "src2x": "/products/ngoc-bach-shan/03@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Đống trà khô Ngọc Bạch Shan với thìa gỗ",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/ngoc-bach-shan/04.webp",
+          "src2x": "/products/ngoc-bach-shan/04@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Cận cảnh búp và lá trà khô Ngọc Bạch Shan",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/ngoc-bach-shan/05.webp",
+          "src2x": "/products/ngoc-bach-shan/05@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Trà khô Ngọc Bạch Shan bên thìa gỗ, chụp ngang",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/ngoc-bach-shan/06.webp",
+          "src2x": "/products/ngoc-bach-shan/06@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Trà khô Ngọc Bạch Shan trong bát gốm với thìa gỗ, bên cành lá xanh",
+          "shows": "leaf"
+        }
+      ],
+      "packs": [
+        {
+          "name": "Hộp giấy",
+          "price": 630000,
+          "regular": 630000,
+          "inStock": false
+        },
+        {
+          "name": "Hộp thiếc",
+          "price": 550000,
+          "regular": 630000,
+          "inStock": false
+        },
+        {
+          "name": "Túi zip 100gr",
+          "price": 550000,
+          "regular": 610000,
+          "inStock": false
+        }
+      ],
+      "priceFrom": 550000,
+      "onSale": true,
+      "source": "https://shanvi.vn/pham-tra/ngoc-bach-shan/"
+    },
+    {
+      "id": "bach-luc-shan",
+      "type": "luc",
+      "name": "Bách Lục Shan",
+      "kind": "Lục trà",
+      "pluck": "1 búp 1 lá",
+      "summary": "Bách Lục Shan là dòng lục trà cao cấp được chế biến từ trà Shan Tuyết cổ thụ, mang đến hương vị tinh tế và sắc nước thanh khiết.",
+      "taste": "Nước trà xanh ngọc ánh vàng, hương cốm non, vị chát nhẹ nơi đầu lưỡi rồi dần chuyển thành hậu ngọt mát dịu, mang lại cảm giác sảng khoái và thư thái.",
+      "liquor": "Nước trà xanh ngọc ánh vàng",
+      "origin": "Trà Shan Tuyết Tây Côn Lĩnh, thu hái thủ công từ những cây trà hàng trăm năm tuổi trên độ cao hơn 1.200m, quanh năm sương phủ, khí hậu trong lành.",
+      "url": "https://shanvi.vn/pham-tra/bach-luc-shan/",
+      "photos": [
+        {
+          "src": "/products/bach-luc-shan/01.webp",
+          "src2x": "/products/bach-luc-shan/01@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Hộp giấy xanh Bách Lục Shan, nhãn Shanvi Premium Green Tea",
+          "shows": "box"
+        },
+        {
+          "src": "/products/bach-luc-shan/08.webp",
+          "src2x": "/products/bach-luc-shan/08@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Năm hộp Bách Lục Shan xếp chồng ngoài trời",
+          "shows": "box"
+        },
+        {
+          "src": "/products/bach-luc-shan/02.webp",
+          "src2x": "/products/bach-luc-shan/02@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Trà khô Bách Lục Shan rải trên nền trắng",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/bach-luc-shan/03.webp",
+          "src2x": "/products/bach-luc-shan/03@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Trà khô Bách Lục Shan với thìa gỗ",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/bach-luc-shan/04.webp",
+          "src2x": "/products/bach-luc-shan/04@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Cận cảnh trà khô Bách Lục Shan và thìa gỗ",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/bach-luc-shan/05.webp",
+          "src2x": "/products/bach-luc-shan/05@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Bát gốm đầy trà Bách Lục Shan bên cành lá xanh",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/bach-luc-shan/06.webp",
+          "src2x": "/products/bach-luc-shan/06@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Bát trà Bách Lục Shan và cành lá trên nền trắng",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/bach-luc-shan/07.webp",
+          "src2x": "/products/bach-luc-shan/07@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Bát trà Bách Lục Shan với thìa gỗ, nhìn từ trên xuống",
+          "shows": "leaf"
+        }
+      ],
+      "packs": [
+        {
+          "name": "Hộp giấy",
+          "price": 430000,
+          "regular": 450000,
+          "inStock": false
+        },
+        {
+          "name": "Hộp thiếc",
+          "price": 430000,
+          "regular": 450000,
+          "inStock": false
+        },
+        {
+          "name": "Túi zip 100gr",
+          "price": 390000,
+          "regular": 450000,
+          "inStock": false
+        },
+        {
+          "name": "Túi zip 200gr",
+          "price": 750000,
+          "regular": 900000,
+          "inStock": false
+        }
+      ],
+      "priceFrom": 390000,
+      "onSale": true,
+      "source": "https://shanvi.vn/pham-tra/bach-luc-shan/"
+    },
+    {
+      "id": "thanh-luc-shan",
+      "type": "luc",
+      "name": "Thanh Lục Shan",
+      "kind": "Lục trà",
+      "pluck": "1 búp 2 lá",
+      "summary": "Thanh Lục Shan là dòng lục trà Shan Tuyết mang tính cân bằng, dễ uống, được ưa chuộng bởi hương vị hài hòa và tinh thần mộc mạc.",
+      "taste": "Nước vàng xanh ánh mật ong, hương lá non dịu nhẹ, vị chát thanh thoát, hậu vị ngọt trong trẻo kéo dài, đem lại sự cân đối giữa đậm đà và tinh tế.",
+      "liquor": "Nước vàng xanh ánh mật ong",
+      "origin": "Trà Shan Tuyết Tây Côn Lĩnh, thu hái thủ công từ các gốc trà lâu năm mọc trên núi cao, kết tinh linh khí đất trời và sự chăm sóc khéo léo của người dân địa phương.",
+      "url": "https://shanvi.vn/pham-tra/thanh-luc-shan/",
+      "photos": [
+        {
+          "src": "/products/thanh-luc-shan/01.webp",
+          "src2x": "/products/thanh-luc-shan/01@2x.webp",
+          "w": 640,
+          "h": 463,
+          "alt": "Đĩa trà khô Thanh Lục Shan trên nền trà, nhìn từ trên xuống",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/thanh-luc-shan/02.webp",
+          "src2x": "/products/thanh-luc-shan/02@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Thìa gỗ xúc trà khô Thanh Lục Shan",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/thanh-luc-shan/03.webp",
+          "src2x": "/products/thanh-luc-shan/03@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Bát trắng đựng trà Thanh Lục Shan giữa lớp trà khô",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/thanh-luc-shan/04.webp",
+          "src2x": "/products/thanh-luc-shan/04@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Bát trà Thanh Lục Shan bên cành lá xanh",
+          "shows": "leaf"
+        }
+      ],
+      "packs": [
+        {
+          "name": "Hộp giấy",
+          "price": 370000,
+          "regular": 370000,
+          "inStock": false
+        },
+        {
+          "name": "Hộp thiếc",
+          "price": 350000,
+          "regular": 370000,
+          "inStock": false
+        },
+        {
+          "name": "Túi zip 100gr",
+          "price": 310000,
+          "regular": 350000,
+          "inStock": false
+        },
+        {
+          "name": "Túi zip 200gr",
+          "price": 590000,
+          "regular": 700000,
+          "inStock": false
+        }
+      ],
+      "priceFrom": 310000,
+      "onSale": true,
+      "source": "https://shanvi.vn/pham-tra/thanh-luc-shan/"
+    },
+    {
+      "id": "tra-shan-tuyet-ha-giang",
+      "type": "luc",
+      "name": "Trà shan tuyết Hà Giang",
+      "kind": "Lục trà",
+      "pluck": "1 búp 2–3 lá",
+      "summary": "Lục trà shan tuyết 1 búp 2-3 lá là sản phẩm phổ thông nhất của Trà Shan Tuyết",
+      "taste": "Khi thưởng thức bạn sẽ cảm nhận được độ đắng, độ chát nhẹ và cuối cùng là vị ngọt hậu đọng lại trong khoang miệng.",
+      "liquor": "Nước trà thường có màu xanh nhạt hoặc vàng nhẹ.",
+      "origin": "Sản phẩm của núi rừng Hà Giang.",
+      "url": "https://shanvi.vn/pham-tra/tra-shan-tuyet-ha-giang/",
+      "photos": [
+        {
+          "src": "/products/tra-shan-tuyet-ha-giang/01.webp",
+          "src2x": "/products/tra-shan-tuyet-ha-giang/01@2x.webp",
+          "w": 640,
+          "h": 640,
+          "alt": "Túi Trà Shan Tuyết Hà Giang đứng trên bàn gỗ bên giỏ mây",
+          "shows": "box"
+        }
+      ],
+      "packs": [
+        {
+          "name": "200Gr",
+          "price": null,
+          "regular": null,
+          "inStock": false
+        },
+        {
+          "name": "500Gr",
+          "price": null,
+          "regular": null,
+          "inStock": false
+        },
+        {
+          "name": "100Gr (gói dùng thử)",
+          "price": null,
+          "regular": null,
+          "inStock": false
+        }
+      ],
+      "priceFrom": 250000,
+      "onSale": false,
+      "source": "https://shanvi.vn/pham-tra/tra-shan-tuyet-ha-giang/"
+    },
+    {
+      "id": "bach-hong-shan",
+      "type": "hong",
+      "name": "Bách Hồng Shan",
+      "kind": "Hồng trà",
+      "pluck": "1 búp 1 lá",
+      "summary": "Bách Hồng Shan – Hồng trà Shan Tuyết cổ thụ 1 búp 1 lá là một tác phẩm trà, được tạo nên từ bàn tay khéo léo của nghệ nhân và sự kỳ diệu của thiên nhiên.",
+      "taste": "Khởi đầu với hương mật ong rừng, quyện cùng hương mận chín, thoáng hương hoa dại. Khi trà nguội, còn vương lại hương cốm ngọt nhẹ. Đầu lưỡi thoáng chút chát dịu, ngay sau đó vị ngọt bền bỉ lan tỏa nơi cuống họng, kéo dài bất tận.",
+      "liquor": "Khi pha, trà cho nước màu hổ phách đỏ đồng, ánh sáng lung linh như ráng chiều trên đỉnh Tây Côn Lĩnh.",
+      "origin": "Tây Côn Lĩnh – nóc nhà Đông Bắc Việt Nam – là vùng đất nơi trời và đất giao hòa, nơi sương mù và mây trắng bao phủ quanh năm. Ở độ cao trên 1.200 mét, những cây trà Shan Tuyết cổ thụ đứng hiên ngang giữa núi rừng, vỏ xù xì, rêu phong phủ kín, cành lá vươn mình hứng trọn nắng gió.",
+      "url": "https://shanvi.vn/pham-tra/bach-hong-shan/",
+      "photos": [
+        {
+          "src": "/products/bach-hong-shan/01.webp",
+          "src2x": "/products/bach-hong-shan/01@2x.webp",
+          "w": 640,
+          "h": 426,
+          "alt": "Hộp giấy đỏ Bách Hồng Shan, nhãn Shanvi Premium Black Tea",
+          "shows": "box"
+        },
+        {
+          "src": "/products/bach-hong-shan/05.webp",
+          "src2x": "/products/bach-hong-shan/05@2x.webp",
+          "w": 640,
+          "h": 428,
+          "alt": "Hộp Bách Hồng Shan nhìn thẳng, chụp ngoài trời",
+          "shows": "box"
+        },
+        {
+          "src": "/products/bach-hong-shan/06.webp",
+          "src2x": "/products/bach-hong-shan/06@2x.webp",
+          "w": 640,
+          "h": 468,
+          "alt": "Mặt bên hộp Bách Hồng Shan in hướng dẫn pha trà",
+          "shows": "box"
+        },
+        {
+          "src": "/products/bach-hong-shan/02.webp",
+          "src2x": "/products/bach-hong-shan/02@2x.webp",
+          "w": 640,
+          "h": 471,
+          "alt": "Đống trà khô Bách Hồng Shan sẫm màu trên nền trắng",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/bach-hong-shan/03.webp",
+          "src2x": "/products/bach-hong-shan/03@2x.webp",
+          "w": 640,
+          "h": 452,
+          "alt": "Trà khô Bách Hồng Shan có sợi vàng nâu trên nền trắng",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/bach-hong-shan/04.webp",
+          "src2x": "/products/bach-hong-shan/04@2x.webp",
+          "w": 640,
+          "h": 480,
+          "alt": "Cận cảnh trà khô Bách Hồng Shan trên khay gỗ",
+          "shows": "leaf"
+        }
+      ],
+      "packs": [
+        {
+          "name": "Hộp giấy",
+          "price": 450000,
+          "regular": 470000,
+          "inStock": false
+        },
+        {
+          "name": "Hộp thiếc",
+          "price": 470000,
+          "regular": 470000,
+          "inStock": false
+        },
+        {
+          "name": "Túi zip 100gr",
+          "price": 430000,
+          "regular": 450000,
+          "inStock": false
+        },
+        {
+          "name": "Túi zip 200gr",
+          "price": 790000,
+          "regular": 900000,
+          "inStock": false
+        }
+      ],
+      "priceFrom": 430000,
+      "onSale": true,
+      "source": "https://shanvi.vn/pham-tra/bach-hong-shan/"
+    },
+    {
+      "id": "hong-diep-shan",
+      "type": "hong",
+      "name": "Hồng Diệp Shan",
+      "kind": "Hồng trà",
+      "pluck": "1 búp 2–3 lá",
+      "summary": "Hồng Diệp Shan là dòng hồng trà từ 1 búp 2–3 lá, mang hương vị gần gũi và dễ thưởng thức.",
+      "taste": "Nước trà đỏ nâu trong trẻo, hương mật mía và gỗ rừng thoảng nhẹ, vị đậm đà hơn nhưng hậu vị ngọt thanh, đem lại sự ấm áp và thư giãn cho người thưởng trà.",
+      "liquor": "Nước trà đỏ nâu trong trẻo",
+      "origin": "Trà Shan Tuyết Tây Côn Lĩnh, được hái từ những cây trà cổ thụ mọc trên núi cao, chăm sóc bởi bàn tay người dân vùng cao Hà Giang, kết tinh tinh hoa tự nhiên và truyền thống.",
+      "url": "https://shanvi.vn/pham-tra/hong-diep-shan/",
+      "photos": [
+        {
+          "src": "/products/hong-diep-shan/01.webp",
+          "src2x": "/products/hong-diep-shan/01@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Bát trắng đầy trà khô Hồng Diệp Shan",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/hong-diep-shan/02.webp",
+          "src2x": "/products/hong-diep-shan/02@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Bát trà Hồng Diệp Shan bên cành lá xanh",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/hong-diep-shan/03.webp",
+          "src2x": "/products/hong-diep-shan/03@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Đĩa trà Hồng Diệp Shan giữa lớp trà khô, nhìn từ trên xuống",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/hong-diep-shan/04.webp",
+          "src2x": "/products/hong-diep-shan/04@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Trà khô Hồng Diệp Shan rải quanh đĩa tròn",
+          "shows": "leaf"
+        },
+        {
+          "src": "/products/hong-diep-shan/05.webp",
+          "src2x": "/products/hong-diep-shan/05@2x.webp",
+          "w": 640,
+          "h": 427,
+          "alt": "Thìa gỗ xúc trà khô Hồng Diệp Shan",
+          "shows": "leaf"
+        }
+      ],
+      "packs": [
+        {
+          "name": "Hộp giấy",
+          "price": 470000,
+          "regular": 470000,
+          "inStock": false
+        },
+        {
+          "name": "Hộp thiếc",
+          "price": 470000,
+          "regular": 470000,
+          "inStock": false
+        },
+        {
+          "name": "Túi zip 100gr",
+          "price": 450000,
+          "regular": 450000,
+          "inStock": false
+        },
+        {
+          "name": "Túi zip 200gr",
+          "price": 870000,
+          "regular": 900000,
+          "inStock": false
+        },
+        {
+          "name": "Túi Zip 50Gr",
+          "price": 230000,
+          "regular": 250000,
+          "inStock": false
+        }
+      ],
+      "priceFrom": 230000,
+      "onSale": true,
+      "source": "https://shanvi.vn/pham-tra/hong-diep-shan/"
+    }
+  ]
+}

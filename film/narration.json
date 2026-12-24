@@ -1,0 +1,15 @@
+{
+  "voice": { "provider": "7labx", "voiceId": "mai", "speed": 0.85, "numStep": 32 },
+  "note": "`say` is what the voice reads (brand name spelled the Vietnamese way so the voice pronounces it); `show` is the wording for any on-screen text.",
+  "lines": [
+    { "id": "s1", "scene": "chapter-1", "show": "Trên dãy Tây Côn Lĩnh, Hà Giang, mây chưa bao giờ rời đi. Ở đó, đất trời giữ lại cho trà một khoảng lặng.", "say": "Trên dãy Tây Côn Lĩnh, Hà Giang, mây chưa bao giờ rời đi. Ở đó, đất trời giữ lại cho trà một khoảng lặng." },
+    { "id": "s2", "scene": "chapter-2", "show": "Một hạt trà nằm yên trong lòng đất ẩm. Rễ tìm xuống, chồi tìm lên — sự sống bắt đầu bằng một nét rất khẽ.", "say": "Một hạt trà nằm yên trong lòng đất ẩm. Rễ tìm xuống, chồi tìm lên. Sự sống bắt đầu bằng một nét rất khẽ." },
+    { "id": "s3", "scene": "chapter-3", "show": "Mưa đến rồi đi, sương tan rồi tụ. Qua từng mùa, cây trà lặng lẽ dày thêm tán lá, sâu thêm gốc rễ.", "say": "Mưa đến rồi đi, sương tan rồi tụ. Qua từng mùa, cây trà lặng lẽ dày thêm tán lá, sâu thêm gốc rễ." },
+    { "id": "s4", "scene": "chapter-4", "show": "Cùng trên sườn núi ấy, có những cây trà đã đứng qua nhiều thế hệ. Thân phủ rêu, rễ ôm đá — di sản mà núi gìn giữ.", "say": "Cùng trên sườn núi ấy, có những cây trà đã đứng qua nhiều thế hệ. Thân phủ rêu, rễ ôm đá. Đó là di sản mà núi gìn giữ." },
+    { "id": "s5", "scene": "chapter-5", "show": "Sớm tinh sương, người vùng cao trèo lên từng cành, hái từng búp một tôm hai lá. Đôi tay ấy hiểu cây như hiểu người thân.", "say": "Sớm tinh sương, người vùng cao trèo lên từng cành, hái từng búp một tôm hai lá. Đôi tay ấy hiểu cây như hiểu người thân." },
+    { "id": "s6", "scene": "chapter-6", "show": "Héo, sao, vò, sấy — lửa vừa đủ, tay vừa độ. Mỗi mẻ trà là một lần lắng nghe lá.", "say": "Héo, sao, vò, sấy. Lửa vừa đủ, tay vừa độ. Mỗi mẻ trà là một lần lắng nghe lá." },
+    { "id": "s7", "scene": "chapter-7", "show": "Núi, mây, năm tháng và bàn tay người — tất cả lắng lại trong một chén trà.", "say": "Núi, mây, năm tháng và bàn tay người, tất cả lắng lại trong một chén trà." },
+    { "id": "s8", "scene": "teas", "show": "Bạch trà · Lục trà · Hồng trà · Hồng trà quýt", "say": "Bạch trà. Lục trà. Hồng trà. Và hồng trà quýt. Mỗi loại là một cách núi rừng kể chuyện." },
+    { "id": "s9", "scene": "end-card", "show": "Shanvi — Tinh hoa trà Việt", "say": "San Vi. Tinh hoa trà Việt.", "caption": "Shanvi. Tinh hoa trà Việt." }
+  ]
+}

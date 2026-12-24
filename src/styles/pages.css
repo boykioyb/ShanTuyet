@@ -1,0 +1,79 @@
+/* the two reading pages: the shop and the craft */
+@import '@fontsource/cormorant-garamond/latin-500.css';
+@import '@fontsource/cormorant-garamond/vietnamese-500.css';
+@import '@fontsource/eb-garamond/latin-400.css';
+@import '@fontsource/eb-garamond/vietnamese-400.css';
+@import './tokens.css';
+@import './chrome.css';
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html {
+  background-color: #f1eada;
+  background-image: url(/shop/paper.webp);
+  background-image: image-set(url(/shop/paper.webp) 1x, url(/shop/paper@2x.webp) 2x);
+  background-size: 512px 512px;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  --rule: color-mix(in srgb, var(--mist) 38%, transparent);
+  position: relative;
+  color: var(--ink);
+  font: 400 1.125rem/1.7 var(--font-body);
+  text-rendering: optimizeLegibility;
+}
+img { display: block; max-width: 100%; height: auto; }
+ul, ol { list-style: none; }
+h1, h2, h3 { font-family: var(--font-title); font-weight: 500; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(2.1rem, 4.6vw, 3.8rem); }
+h2 { font-size: clamp(2rem, 3.4vw, 2.8rem); }
+p, dd { text-wrap: pretty; }
+
+main { max-width: 77rem; margin-inline: auto; padding: 0 var(--edge-x); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[id] { scroll-margin-top: 1rem; }
+
+/* the footer's left edge is the header logo's */
+.site-foot {
+  display: flex; flex-wrap: wrap; align-items: flex-end; column-gap: 2.5rem; row-gap: 1rem;
+  margin: 0 var(--edge-x); padding: 2rem 0 var(--edge-y); border-top: 1px solid var(--rule);
+}
+.site-foot-logo { display: block; flex: 0 0 100%; }
+.site-foot-logo img { height: 32px; width: auto; aspect-ratio: 886 / 424; object-fit: contain; }
+.site-foot p { font-size: .9rem; line-height: 1.6; color: var(--ink-soft); margin-right: auto; }
+.site-foot nav { display: flex; flex-wrap: wrap; column-gap: 1.5rem; font: 500 .8rem/1.6 var(--font-title); letter-spacing: .18em; text-transform: uppercase; }
+.site-foot nav a { color: var(--ink); text-decoration: none; white-space: nowrap; margin-right: -.18em; }
+.site-foot nav a[aria-current] { text-decoration: underline 1px var(--bronze); text-underline-offset: .45em; }
+
+.intro { padding: clamp(7rem, 20vh, 12rem) 0 clamp(3rem, 8vh, 5rem); text-align: center; }
+/* capitals in Cormorant: EB Garamond sets the grave of À beside the letter */
+.eyebrow { font: 500 .85rem/1.7 var(--font-title); letter-spacing: .34em; margin-right: -.34em; text-transform: uppercase; color: var(--bronze); }
+.intro h1 { margin: 1rem auto 1.25rem; max-width: 20ch; }
+.lead { max-width: 44ch; margin-inline: auto; color: var(--ink-soft); text-wrap: balance; }
+
+.more {
+  color: var(--ink); text-underline-offset: .4em; text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, var(--bronze) 65%, transparent);
+  transition: text-decoration-color .3s ease;
+}
+.more:hover { text-decoration-color: var(--bronze); }
+a:focus-visible { outline: 1px solid var(--bronze); outline-offset: .3em; }
+
+.closing { text-align: center; padding: clamp(4rem, 14vh, 8rem) 0; }
+.closing .action { display: flex; justify-content: center; margin: 2rem 0 1.5rem; }
+.closing p:first-child { font: 500 clamp(1.5rem, 2.6vw, 2rem)/1.35 var(--font-title); text-wrap: balance; margin-bottom: 1rem; }
+
+/* ink soaking into the paper; lines settle one after another. Without JS or with reduced motion: all there */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-reveal] .ink {
+    opacity: 0;
+    -webkit-mask: linear-gradient(90deg, #000 40%, transparent 60%) 100% 0 / 260% 100% no-repeat;
+    mask: linear-gradient(90deg, #000 40%, transparent 60%) 100% 0 / 260% 100% no-repeat;
+    transition: opacity .9s ease, mask-position .9s cubic-bezier(.3, .6, .3, 1), -webkit-mask-position .9s cubic-bezier(.3, .6, .3, 1);
+  }
+  .js [data-reveal].in .ink { opacity: 1; -webkit-mask-position: 0 0; mask-position: 0 0; }
+  .js [data-reveal] .line {
+    opacity: 0; translate: 0 8px;
+    transition: opacity .7s ease calc(var(--i, 0) * 80ms), translate .7s ease calc(var(--i, 0) * 80ms);
+  }
+  .js [data-reveal].in .line { opacity: 1; translate: 0 0; }
+}

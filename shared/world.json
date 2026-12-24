@@ -1,0 +1,35 @@
+{
+  "world": { "w": 8000, "h": 1000, "horizon": 540 },
+  "palette": {
+    "paper": "#F1EADB",
+    "paperDeep": "#E4D9C3",
+    "ink": "#1B1A17",
+    "inkSoft": "#3B3A35",
+    "mist": "#727C7D",
+    "moss": "#56643B",
+    "mossDeep": "#3D4A2B",
+    "gold": "#A8834A",
+    "bronze": "#7B5A30"
+  },
+  "layers": {
+    "sky":  { "z": 0,   "parallax": 0.80, "zoomK": 0.35, "ppu": 0.5 },
+    "far":  { "z": 100, "parallax": 0.86, "zoomK": 0.50, "ppu": 0.75 },
+    "mid":  { "z": 200, "parallax": 0.92, "zoomK": 0.70, "ppu": 1.0 },
+    "near": { "z": 300, "parallax": 0.97, "zoomK": 0.88, "ppu": 1.25 },
+    "main": { "z": 400, "parallax": 1.0,  "zoomK": 1.0,  "ppu": 2.0 },
+    "fore": { "z": 500, "parallax": 1.05, "zoomK": 1.08, "ppu": 1.5 }
+  },
+  "groundProfile": [
+    [0, 800], [800, 792], [1600, 772], [2300, 780], [3000, 762], [3800, 742],
+    [4600, 766], [5400, 800], [5900, 806], [6500, 792], [7100, 776], [8000, 790]
+  ],
+  "chapters": [
+    { "n": 1, "id": "mountain", "en": "The Mountain",      "vi": "Nơi mây ngàn hội tụ",            "focus": [1300, 480] },
+    { "n": 2, "id": "seed",     "en": "The Beginning",     "vi": "Khởi nguồn từ một hạt mầm",      "focus": [2300, 780] },
+    { "n": 3, "id": "years",    "en": "The Years",         "vi": "Năm tháng nuôi dưỡng",           "focus": [2300, 600] },
+    { "n": 4, "id": "ancient",  "en": "The Ancient Trees", "vi": "Di sản của núi rừng",            "focus": [3800, 440] },
+    { "n": 5, "id": "people",   "en": "The People",        "vi": "Người giữ hồn trà",              "focus": [4700, 560] },
+    { "n": 6, "id": "craft",    "en": "The Craft",         "vi": "Tinh hoa trong từng công đoạn",  "focus": [5900, 690] },
+    { "n": 7, "id": "essence",  "en": "The Essence",       "vi": "Tinh hoa đọng lại trong chén trà","focus": [7100, 600] }
+  ]
+}

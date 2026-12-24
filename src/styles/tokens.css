@@ -1,0 +1,22 @@
+/* shared by all three pages; the palette mirrors shared/world.json */
+:root {
+  --paper: #F1EADB;
+  --paper-deep: #E4D9C3;
+  --ink: #1B1A17;
+  --ink-soft: #3B3A35;
+  --mist: #727C7D;
+  --moss: #56643B;
+  --moss-deep: #3D4A2B;
+  --gold: #A8834A;
+  --bronze: #7B5A30;
+  --font-title: 'Cormorant Garamond', 'EB Garamond', serif;
+  --font-body: 'EB Garamond', Georgia, serif;
+  /* the sheet's margins, shared by the logo (top left) and the colophon (bottom left) */
+  --edge-x: clamp(1rem, 3vw, 2.5rem);
+  --edge-y: clamp(.9rem, 2.6vh, 1.8rem);
+  --foot-size: .75rem;
+  --logo-h: 40px;
+}
+@media (max-width: 700px) {
+  :root { --logo-h: 34px; }
+}
