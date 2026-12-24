@@ -1,6 +1,7 @@
 node_modules/
 dist/
 .DS_Store
+__pycache__/
 
 # evidence and renders, rebuilt by the scripts
 shots/

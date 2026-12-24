@@ -4,9 +4,9 @@
       "id": "bach", "slug": "bach-tra", "name": "Bạch trà",
       "tagline": "Tối giản để giữ nguyên.",
       "description": "Búp non đầu xuân được hong khô và sấy nhẹ theo cách truyền thống. Không sao, không vò, để giữ nguyên dáng búp và lớp lông tuyết trắng bạc.",
-      "craft": "Ít công đoạn nhất: hái, hong khô, sấy nhẹ.",
+      "craft": "Ít công đoạn cầu kỳ: hái, hong khô, sấy nhẹ.",
       "path": [
-        { "step": "hai", "note": "Chỉ hái búp non đầu xuân, khi còn phủ lớp lông tơ trắng bạc. Người hái lên núi từ tinh mơ." },
+        { "step": "hai", "note": "Ngân Bạch Shan chỉ hái búp non đầu xuân, khi còn phủ lớp lông tơ trắng bạc; Ngọc Bạch Shan hái một búp kèm một lá non. Người hái lên núi từ tinh mơ." },
         { "step": "phoi", "note": "Búp trà được hong khô theo cách truyền thống. Không sao, không vò." },
         { "step": "say", "name": "Sấy nhẹ", "note": "Sấy nhẹ để giữ búp nguyên vẹn cùng màu trắng bạc của lớp lông tuyết." }
       ]
@@ -15,7 +15,7 @@
       "id": "luc", "slug": "luc-tra", "name": "Lục trà",
       "tagline": "Sao sớm để giữ màu xanh của lá.",
       "description": "Lá héo nhẹ được sao diệt men để ngăn oxy hoá, rồi vò thủ công và sấy hoàn thiện. Trà được sao sấy trong vòng hai tiếng kể từ khi hái.",
-      "craft": "Sao diệt men ngay sau khi hái để lá ở lại với màu xanh.",
+      "craft": "Sao diệt men sớm, trong vòng hai tiếng kể từ khi hái, để lá ở lại với màu xanh.",
       "path": [
         { "step": "hai" },
         { "step": "heo", "name": "Héo nhẹ", "note": "Héo nhẹ để búp và lá mềm, dậy hương." },
@@ -26,7 +26,7 @@
     },
     {
       "id": "hong", "slug": "hong-tra", "name": "Hồng trà",
-      "tagline": "Lá chuyển màu trọn vẹn, rồi ủ trong chum sành.",
+      "tagline": "Lá chuyển dần sang đỏ nâu, rồi ủ trong chum sành.",
       "description": "Lá héo trong bóng râm được vò rồi lên men cho tới khi chuyển màu đỏ nâu, sau đó sao sấy nhiều lần. Hồng trà của Shanvi còn được ủ trong chum gốm, chum sành từ vài tháng đến một năm.",
       "craft": "Không diệt men sớm: để lá tự chuyển màu, rồi giao cho chum sành và thời gian.",
       "path": [

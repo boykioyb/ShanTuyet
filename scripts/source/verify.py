@@ -22,9 +22,9 @@ def readable(path):
 
 posts = json.loads((SRC / 'blog.json').read_text())
 corpus = [readable(p) for p in SRC.glob('p*-*.md') if p.name != 'process-facts.md']
+# blog.json holds the full text only of the posts listed in FULL in build_pages.py: a post that a facts file
+# quotes must be in that list, so every quote can be checked from the repo alone.
 corpus += [norm(p.get('content', '')) for p in posts]
-# Full text of every post is not stored; pass extra downloaded posts via post-*.md in the CWD.
-corpus += [norm(p.read_text()) for p in Path.cwd().glob('post-*.md')]
 
 cat = json.loads((ROOT / 'shared/catalog.json').read_text())
 keys = 'id type name kind pluck summary taste liquor origin url photos packs priceFrom onSale source'.split()
@@ -65,3 +65,4 @@ sizes = [f.stat().st_size for f in (ROOT / 'public/products').rglob('*.webp') if
 print(f"products {len(cat['products'])}, photos {sum(len(p['photos']) for p in cat['products'])}, "
       f"max 1x {max(sizes)} B, quotes {quotes}, errors {len(errors)}")
 print('\n'.join(errors))
+raise SystemExit(1 if errors else 0)

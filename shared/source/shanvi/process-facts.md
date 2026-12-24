@@ -94,6 +94,7 @@ Im lặng: từng công đoạn.
 > Mục đích là làm rách lớp biểu bì, giải phóng dịch trà bên trong, tạo điều kiện cho quá trình oxy hóa.
 > Quá trình này giúp giữ trọn hương vị, màu sắc và kéo dài tuổi thọ trà.
 > Trong khoảng thời gian ấy, trà được “chín” thêm, hương vị trở nên dịu ngọt, cân bằng, bớt chát gắt, thay vào đó là hậu vị thanh thuần, sâu lắng.
+
 Im lặng (Bách Hồng): nhiệt độ (°C) của héo, oxy hóa, sao sấy; số giờ cụ thể.
 
 ### Bách Hồng Shan trên trang chủ — https://shanvi.vn/
@@ -219,3 +220,7 @@ https://shanvi.vn/hong-tra-ban-giao-huong-do-cua-the-gioi-tra/
 ## Mâu thuẫn — https://shanvi.vn/kham-pha-tinh-hoa-dat-troi-va-ngan-nam-van-hoa-qua-chen-tra/
 
 > Đối với trà xanh hoặc bạch trà, người làm trà phải “diệt men” bằng nhiệt (xào, hấp) để ngăn lá tiếp tục oxy hóa.
+
+Câu trên trái với ba chỗ khác về bạch trà: bài Mẫu Đơn (phần B: không diệt men bằng nhiệt, không vò mạnh), bài Thế giới trà (phần C: chỉ hái, phơi nắng, sấy khô) và trang Ngân Bạch Shan (phần A: sao, vò chỉ được nhắc để nói là không theo).
+
+Mâu thuẫn thứ hai, ngay trong lời Shanvi nói về sản phẩm của mình: trang chủ (mục "Chung mọi loại") nói trà được sao thủ công bằng bếp củi, còn trang Ngân Bạch Shan nói bạch trà không theo các công đoạn sao, vò. Chưa có lời của chủ thương hiệu để phân xử.

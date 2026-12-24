@@ -73,7 +73,8 @@ Sau khi đổi tranh trang chủ, chạy `pnpm posters` (khi `pnpm dev` đang ch
 Nội dung gốc lấy từ shanvi.vn, bản chụp ở `shared/source/shanvi/`. Lưu ý:
 
 - `shared/catalog.json` do `scripts/source/build_catalog.py` sinh ra; chạy lại script sẽ ghi đè phần sửa tay.
-- `python3 -I scripts/source/verify.py` kiểm cấu trúc catalog, file ảnh và việc trích đúng nguyên văn (cần Pillow); script luôn thoát mã 0 nên phải đọc phần lỗi nó in ra.
+- `python3 -I scripts/source/verify.py` kiểm cấu trúc catalog, file ảnh và việc trích đúng nguyên văn (cần Pillow); có lỗi thì in ra và thoát mã 1.
+- Trích thêm câu từ một bài blog vào `brand-facts.md` hoặc `process-facts.md` thì thêm slug bài đó vào danh sách `FULL` trong `scripts/source/build_pages.py`, vì `blog.json` chỉ lưu toàn văn những bài trong danh sách này.
 - Thêm dòng trà hoặc công đoạn mới thì phải vẽ thêm tranh trong `art/shop/` hoặc `art/craft/`; thiếu tranh, ô tranh sẽ để trống.
 - Phim giới thiệu có lời đọc riêng (`film/narration.json`), không tự đổi theo trang.
 

@@ -36,6 +36,9 @@ FULL = [
     'bach-tra-mau-don-net-dep-thanh-khiet-tua-hoa-tra-no-giua-nui-rung',
     'tra-xanh-hanh-trinh-ten-goi-tu-mau-la-den-van-hoa-tra-viet',
     'hanh-trinh-huong-vi-kham-pha-7-dong-tra-tu-xanh-non-den-tram-mac',
+    'kham-pha-tinh-hoa-dat-troi-va-ngan-nam-van-hoa-qua-chen-tra',
+    'the-gioi-tra-hieu-dung-de-thuong-thuc-tron-ven',
+    'hong-tra-ban-giao-huong-do-cua-the-gioi-tra',
 ]
 posts = []
 for p in json.loads((DL / 'posts.json').read_text()):
